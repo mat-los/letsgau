@@ -167,7 +167,9 @@ Merge rules (Phase 3, `src/letsgau/merge.py`):
   pair with the same first day, start time and municipality, or the same start
   time on a later shared day (one date of a series) with similarity ≥ 0.4 (also
   two stored events, so old duplicates get cleaned up). A program item never
-  matches a main event.
+  matches a main event, with one exception: an event without `parent_id` (the crawl does
+  not know the groups the merge made) matches a program item with a clearly equal title
+  (≥ 0.85) that is closer to the item than to its main event; the item keeps its link.
 - **On a match** the stored `id` and `first_seen` stay, texts, schedule, tags
   and status come from the crawl (a single day of a known multi-day event keeps
   the full range), sources are appended.

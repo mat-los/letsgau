@@ -229,13 +229,18 @@ def covers(a: Schedule, b: Schedule) -> bool:
 
 
 def candidate_score(
-    new: Event, old: Event, municipality_of: Mapping[str, str] | None = None
+    new: Event,
+    old: Event,
+    municipality_of: Mapping[str, str] | None = None,
+    *,
+    roles: bool = True,
 ) -> float:
     """Similarity of two events, 0 if date, place, time or role rule them out.
 
-    A program item (``parent_id`` set) never matches a main event and vice versa.
+    A program item (``parent_id`` set) never matches a main event and vice versa
+    (``roles=False`` skips that rule, see :func:`item_score`).
     """
-    if (new.parent_id is None) != (old.parent_id is None):
+    if roles and (new.parent_id is None) != (old.parent_id is None):
         return 0.0
     if not same_place(new, old, municipality_of):
         return 0.0
@@ -251,6 +256,32 @@ def candidate_score(
     places = {new.venue.place, old.venue.place, place_a, place_b}
     places |= {v for v in (new.venue.name, old.venue.name) if v}
     return title_similarity(new.title.de, old.title.de, places)
+
+
+def item_score(
+    event: Event,
+    item: Event,
+    events: Mapping[str, Event],
+    municipality_of: Mapping[str, str] | None = None,
+) -> float:
+    """Score of an event without ``parent_id`` against a stored program item, 0 if no match.
+
+    The merge makes acts of one occasion program items of a main event it adds
+    (:func:`occasion_groups`), but the crawl does not know that link: it reports the act again
+    as an event of its own, under a new id if the title changed. Such a report matches the item
+    if the titles are clearly the same (:data:`CLEAR`) and closer to the item than to the
+    item's main event, so a crawled main event ("Mittelaltermarkt") never lands in one of its
+    items ("Mittelaltermarkt: Band Xy").
+    """
+    if event.parent_id is not None or item.parent_id is None:
+        return 0.0
+    score = candidate_score(event, item, municipality_of, roles=False)
+    if score < CLEAR:
+        return 0.0
+    parent = events.get(item.parent_id)
+    if parent is not None and candidate_score(event, parent, municipality_of, roles=False) >= score:
+        return 0.0
+    return score
 
 
 def clear_by_source(
@@ -733,7 +764,13 @@ def apply(
     for i, old in enumerate(open_events):
         for new in open_events[i + 1 :]:
             score = candidate_score(new, old, municipality_of)
-            if score >= CLEAR or clear_by_source(new, old, municipality_of):
+            as_item = max(
+                item_score(new, old, stored, municipality_of),
+                item_score(old, new, stored, municipality_of),
+            )
+            if as_item:
+                clear_stored.append(Pair(0, new, old, as_item))
+            elif score >= CLEAR or clear_by_source(new, old, municipality_of):
                 clear_stored.append(Pair(0, new, old, score))
             elif score >= UNCLEAR or same_slot(new, old, municipality_of):
                 stored_pairs.append(Pair(len(stored_pairs) + 1, new, old, score))
@@ -755,6 +792,11 @@ def apply(
         if by_source and (best_id is None or best < CLEAR):
             best_id = max(by_source, key=lambda o: candidate_score(event, o, municipality_of)).id
             best = CLEAR
+        if best_id is None or best < CLEAR:
+            items = {o.id: item_score(event, o, pool, municipality_of) for o in pool.values()}
+            item_id = max(items, key=lambda k: items[k], default=None)
+            if item_id is not None and items[item_id]:
+                best_id, best = item_id, items[item_id]
         if best_id is not None and best >= CLEAR:
             target[i] = best_id
         else:

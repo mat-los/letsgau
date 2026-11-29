@@ -338,6 +338,44 @@ def test_legacy_unconfirmed_and_misses_are_migrated() -> None:
     assert cancelled.status is EventStatus.CANCELLED
 
 
+def test_act_reported_again_lands_in_its_program_item() -> None:
+    """The merge grouped an act under a main event; the crawl reports it again on its own,
+    under a new id (seen live: Overhead Compartment at the Juze anniversary)."""
+    main = ev("Jubiläumskonzert 40 Jahre Juze", "2026-12-12", time="20:00")
+    item = ev(
+        "Overhead Compartment – 40 Jahre Juze Jubiläum",
+        "2026-12-12",
+        time="20:00",
+        parent_id=main.id,
+    ).model_copy(update={"id": "2026-12-12-40-jahre-juze-jubilaeum-schongau"})
+    stored, _ = run(None, [main, item], DAY1)
+    again = ev(
+        "Overhead Compartment – 40 Jahre Juze Jubiläum", "2026-12-12", time="20:00", seen=DAY2
+    )
+    assert again.id != item.id and again.parent_id is None
+    merged, _ = run(stored, [again], DAY2)
+    by_id = {e.id: e for e in merged.events}
+    assert set(by_id) == {main.id, item.id}
+    assert by_id[item.id].parent_id == main.id
+
+    # a duplicate that is already stored is merged into the item, which keeps its link
+    dup = again.model_copy(update={"first_seen": DAY2})
+    cleaned, report = run(
+        EventsFile(updated_at=stored.updated_at, events=[*stored.events, dup]), [], DAY2
+    )
+    assert {e.id for e in cleaned.events} == {main.id, item.id}
+    assert report.merged_fuzzy == [(dup.id, item.id)]
+    assert next(e for e in cleaned.events if e.id == item.id).parent_id == main.id
+
+
+def test_main_event_never_lands_in_one_of_its_items() -> None:
+    market = ev("Mittelaltermarkt", "2026-11-28", end="2026-11-29")
+    band = ev("Mittelaltermarkt: Band Xy", "2026-11-28", time="18:00", parent_id=market.id)
+    stored, _ = run(None, [market, band], DAY1)
+    again = ev("Mittelaltermarkt", "2026-11-28", end="2026-11-29", seen=DAY2)
+    assert merge.item_score(again, band, {e.id: e for e in stored.events}) == 0.0
+
+
 def test_program_items_point_to_the_stored_parent() -> None:
     market = ev("Mittelaltermarkt", "2026-11-28", end="2026-11-29")
     stored, _ = run(None, [market], DAY1)
