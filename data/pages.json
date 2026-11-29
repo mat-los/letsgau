@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-26T10:47:10Z",
+  "updated_at": "2026-11-29T16:15:07Z",
   "pages": {
     "https://www.schongau.de/veranstaltungen": {
       "mode": "agent",
@@ -8,7 +8,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -19,7 +19,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -30,7 +30,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -41,7 +41,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -52,7 +52,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -63,7 +63,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -74,7 +74,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -85,7 +85,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -96,7 +96,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -107,7 +107,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -206,7 +206,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -217,7 +217,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -228,7 +228,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -239,7 +239,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -250,7 +250,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -269,12 +269,56 @@
     "https://veranstaltungen.pfaffen-winkel.de/schongau/": {
       "mode": "text",
       "reason": "",
-      "sha256": "c4a5733848b5533fc17dfe68d269dc080fce5584c40f7b257d1ffdb0a27840d1",
+      "sha256": "22dc834888ba3f24ec491734ad49d0a4495399fb555c4874ea3ebe7cc9d8ffba",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-26",
-      "events": [],
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "events": [
+        {
+          "ref": "e1",
+          "parent_ref": null,
+          "title": {
+            "de": "Weibsdeifi-Markt in Schongau (Samstag)",
+            "en": "Weibsdeifi Market in Schongau (Saturday)"
+          },
+          "description": {
+            "de": "Second-Hand-Flohmarkt für und von Frauen in der Passage in der Münzstraße.",
+            "en": "Second-hand flea market by and for women in the passage on Münzstraße."
+          },
+          "venue": {
+            "name": "Weibsdeifi-Markt",
+            "place": "Schongau",
+            "address": "Münzstr. 9 - Passage, 86952 Schongau"
+          },
+          "schedule": {
+            "start_date": "2026-12-05",
+            "end_date": null,
+            "start_time": "10:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "market-festival",
+          "tags": [
+            "market-festival"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
+              "primary": true
+            },
+            {
+              "url": "http://veranstaltungen.pfaffen-winkel.de/schongau/weibsdeifi-markt-in-schongau-ee4e1b077c8038060a039447674e18753.html",
+              "primary": false
+            }
+          ]
+        }
+      ],
       "seen": [
         {
           "id": "2026-11-13-weibsdeifi-markt-freitag-schongau",
@@ -286,22 +330,6 @@
         },
         {
           "id": "2026-11-13-wochenmarkt-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
-          "kind": "event"
-        },
-        {
-          "id": "2026-11-27-themenfuehrung-in-s-licht-gerueckt-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
-          "kind": "event"
-        },
-        {
-          "id": "2026-11-27-weihnachtsbasteln-mit-buechern-fuer-erwachsene-schongau",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -339,17 +367,25 @@
           "start_time": null,
           "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
           "kind": "event"
+        },
+        {
+          "id": "2026-11-27-themenfuehrung-in-s-licht-gerueckt-schongau",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
+          "kind": "event"
         }
       ]
     },
     "https://veranstaltungen.pfaffen-winkel.de/altenstadt/": {
       "mode": "text",
       "reason": "",
-      "sha256": "83ef417aeef9972e9dc92949538734d7100bcf9fd76229c9f961f61ebdc92d4e",
+      "sha256": "3f1f0c37969a762be10cb1f72788ad61cad1099a2a5de78159c848b34fa0eee3",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-26",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [],
       "seen": [
         {
@@ -368,7 +404,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-24",
       "events": [],
       "seen": []
@@ -379,7 +415,7 @@
       "sha256": "25f1d84314cf4b4983de036a332509dd792702925a7b8746dbbabbc9c0ef3468",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-23",
       "events": [],
       "seen": [
@@ -460,21 +496,58 @@
     "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982": {
       "mode": "text",
       "reason": "",
-      "sha256": "1d03b424ea06c7a13265b7e49aa86824c9dcb99ce8629e05076dd2b9f90cc286",
+      "sha256": "94414ec96a0c7d076f280e3263b83807850dc058f26e768adec3fd469e37fcb5",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-24",
-      "events": [],
-      "seen": [
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "events": [
         {
-          "id": "2026-11-26-gemeindenachmittag-woher-kommt-unser-trinkwasser-schongau",
+          "ref": "e1",
+          "parent_ref": null,
+          "title": {
+            "de": "Irische Weihnacht – Besinnliches und Beschwingliches zur Weihnachtszeit",
+            "en": "Irish Christmas – Reflective and Lively Music for Christmas"
+          },
+          "description": {
+            "de": "Weihnachtliches Konzert mit besinnlicher und beschwingter Musik in der Dreifaltigkeitskirche Schongau.",
+            "en": "Christmas concert with reflective and lively music in the Dreifaltigkeitskirche Schongau."
+          },
+          "venue": {
+            "name": "Dreifaltigkeitskirche Schongau",
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2026-12-17",
+            "end_date": null,
+            "start_time": "19:30",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "concert",
+          "tags": [
+            "concert",
+            "religion"
+          ],
           "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
-          "kind": "event"
-        },
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
+              "primary": true
+            },
+            {
+              "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8330714.html?popup=3",
+              "primary": false
+            }
+          ]
+        }
+      ],
+      "seen": [
         {
           "id": "2026-12-01-singkreis-schongau",
           "status": "scheduled",
@@ -505,7 +578,7 @@
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
-          "kind": "event"
+          "kind": "course"
         },
         {
           "id": "2026-12-05-cafe-kaffeekanne-kinderworkshop-peiting",
@@ -555,7 +628,7 @@
       "sha256": "f86dd66b3eec9c7843b1ebc66121e1eda721f1ecaf0aea8edda61ca560a53a0e",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-26",
       "events": [],
       "seen": []
@@ -566,7 +639,7 @@
       "sha256": "4c1ffaed806d342a994a4cc91091508beef92d68b15ef1a97c4889a75cdfda01",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-19",
       "events": [],
       "seen": [
@@ -602,7 +675,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-14",
       "events": [],
       "seen": []
@@ -610,37 +683,37 @@
     "https://www.pg-schongau.com/": {
       "mode": "text",
       "reason": "",
-      "sha256": "d744ad0b5a6036f7149b38de0e932492185f019dd08e5e218756a7d7486dfed5",
+      "sha256": "a4e74f0ab3e870321ba7853c21027bc01e762a04f6d1b435bc7c5a368af9f560",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-26",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [],
       "seen": []
     },
     "https://www.schwarz-gelb-schongau.de": {
       "mode": "text",
       "reason": "",
-      "sha256": "494741e19fd1a4febadace756fff6a5d02d366371fe1a3eaeac53b8e2b31cbcb",
+      "sha256": "034cd117f4051015f21927fc7f868b0490ce6f3fb0eab6c4ba53808b217d428a",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-24",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [],
       "seen": []
     },
     "https://www.schongau-mammuts.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "e639b1ed8c3a16e1af9c168b8e67dfb0edd7a6fbc835b6f6a0eb5b8bae5afdee",
+      "sha256": "592ae30bc6fbe93641547b0a15c9b2e9eefd2a7622579a4231af436ad2c99e8c",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-24",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [],
       "seen": [
         {
-          "id": "2026-11-27-ea-schongau-esc-dorfen",
+          "id": "2026-11-29-ea-schongau-esv-burgau",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -648,7 +721,7 @@
           "kind": "event"
         },
         {
-          "id": "2026-11-29-ea-schongau-esv-burgau",
+          "id": "2026-12-06-ea-schongau-ersc-amberg",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -660,29 +733,103 @@
     "https://www.schongau-evangelisch.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "d15a33805010aafea90a01a811880e31b3c4b00ea3167b1e1b16e735ae3ca640",
+      "sha256": "c2043d56405733ecf72852963d7c07db91b5ca9163f1cb523c6435d649729c3c",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-23",
-      "events": [],
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "events": [
+        {
+          "ref": "e1",
+          "parent_ref": null,
+          "title": {
+            "de": "Kirchenkonzert \"Irische Weihnacht\"",
+            "en": "Church concert \"Irish Christmas\""
+          },
+          "description": {
+            "de": "Das irisch-bayrische Susan Coleman-Trio spielt weihnachtliche Lieder auf Englisch und Gälisch.",
+            "en": "The Irish-Bavarian Susan Coleman Trio plays Christmas songs in English and Gaelic."
+          },
+          "venue": {
+            "name": "Dreifaltigkeitskirche Schongau",
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2026-12-17",
+            "end_date": null,
+            "start_time": "19:30",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "concert",
+          "tags": [
+            "concert",
+            "religion"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.schongau-evangelisch.de/",
+              "primary": true
+            },
+            {
+              "url": "https://www.schongau-evangelisch.de/kirchenkonzert-irische-weihnacht",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "e2",
+          "parent_ref": null,
+          "title": {
+            "de": "Gemeindenachmittag im Advent",
+            "en": "Parish afternoon in Advent"
+          },
+          "description": {
+            "de": "Adventsnachmittag mit Musik von Till Twardy und Schülerinnen, Kaffeetafel und besinnlichen Texten.",
+            "en": "Advent afternoon with music by Till Twardy and pupils, coffee and reflective texts."
+          },
+          "venue": {
+            "name": "Gemeindehaus Schongau",
+            "place": "Schongau",
+            "address": "Blumenstr. 5"
+          },
+          "schedule": {
+            "start_date": "2026-12-17",
+            "end_date": null,
+            "start_time": "15:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "religion",
+          "tags": [
+            "religion",
+            "seniors",
+            "concert"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.schongau-evangelisch.de/",
+              "primary": true
+            },
+            {
+              "url": "https://www.schongau-evangelisch.de/gemeindenachmittag-im-advent",
+              "primary": false
+            }
+          ]
+        }
+      ],
       "seen": [
-        {
-          "id": "2026-11-14-kirchekreativ-gemeinsames-malen-mit-acrylfarben-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.schongau-evangelisch.de/",
-          "kind": "course"
-        },
-        {
-          "id": "2026-11-26-gemeindenachmittag-woher-kommt-unser-trinkwasser-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.schongau-evangelisch.de/",
-          "kind": "event"
-        },
         {
           "id": "2026-12-01-kirchenkonzert-swing-im-advent-schongau",
           "status": "scheduled",
@@ -700,17 +847,17 @@
           "kind": "event"
         },
         {
-          "id": "2027-01-13-offene-trauergruppe-schongau",
+          "id": "2026-11-14-kirchekreativ-gemeinsames-malen-mit-acrylfarben-schongau",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.schongau-evangelisch.de/",
-          "kind": "routine"
+          "kind": "event"
         },
         {
           "id": "2027-01-30-r-auszeit-morgenrunde-im-forchetwald",
           "status": "scheduled",
-          "start_date": null,
+          "start_date": "2026-12-05",
           "start_time": null,
           "source_url": "https://www.schongau-evangelisch.de/",
           "kind": "event"
@@ -723,7 +870,7 @@
       "sha256": "d0214d6629e4a8aad3671ff2dec498849dc025070b2bb0b36a5b804f2041bae5",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": [
@@ -763,7 +910,7 @@
       "sha256": "f38c52c734482b1b0fbb819b30798caf99bb7c71e6513febb7348949891cd25d",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-23",
       "events": [
         {
@@ -907,7 +1054,7 @@
       "sha256": "d7ac07bfb0122dce7efa5b74b5e164d2ed6b383d39264cb4c67da1ae15205619",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": [
@@ -933,7 +1080,7 @@
       "sha256": "75e46cd33a9c292f2cf7516c8ce61b7d702bde3e5c58e5c6a39b5a6c8a12b6cb",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": [
@@ -959,7 +1106,7 @@
       "sha256": "8855166e7896fba192ecbe8f99551065d1b81c5fe1d9332496362983541719f8",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-26",
       "events": [
         {
@@ -1065,7 +1212,7 @@
       "sha256": "f33bd92827b0917e93a5c7f4aa845bf17948ca5b06d0bd9cee8bb5b914548982",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": [
@@ -1079,30 +1226,15 @@
       ]
     },
     "https://vivace-schongau.de/?page_id=83": {
-      "mode": "text",
-      "reason": "",
-      "sha256": "8318aa3e052387ac89208299237919b71c2ab513b6aeacfd54c0e1e4d562fcc6",
+      "mode": "agent",
+      "reason": "download failed: The read operation timed out",
+      "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-13",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [],
-      "seen": [
-        {
-          "id": "2026-11-25-gottesdienst-mit-vivace-oekumenischer-chor-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://vivace-schongau.de/?page_id=83"
-        },
-        {
-          "id": "2026-11-28-konzert-in-der-stadtpfarrkirche-mariae-himmelfahrt-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://vivace-schongau.de/?page_id=83"
-        }
-      ]
+      "seen": []
     },
     "https://www.orchester-schongau.de/": {
       "mode": "text",
@@ -1118,22 +1250,22 @@
     "https://krencky24.de/troedelmarkt-flohmarkt_plzgebiet_869.html": {
       "mode": "text",
       "reason": "",
-      "sha256": "5e211983b22246b592cfc2d54baf5409555731f97cc935e4b79c28ad9a1792fe",
+      "sha256": "cff251003c20b42c7e30ed3f45e7314c3864f03e148184e179296cc09b098154",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-23",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [
         {
           "ref": "e1",
           "parent_ref": null,
           "title": {
             "de": "Peitinger Weihnachtsmarkt am Rathausplatz",
-            "en": "Peiting Christmas Market at the Town Hall Square"
+            "en": "Peiting Christmas Market at Rathausplatz"
           },
           "description": {
-            "de": "Weihnachtsmarkt der Tourist-Information Peiting am Rathausplatz an drei Tagen.",
-            "en": "Christmas market organised by the Peiting tourist information on the town hall square over three days."
+            "de": "Weihnachtsmarkt am Rathausplatz in Peiting, veranstaltet von der Tourist-Information Peiting.",
+            "en": "Christmas market at the Rathausplatz in Peiting, organised by the Peiting tourist information."
           },
           "venue": {
             "name": "Rathausplatz",
@@ -1141,62 +1273,7 @@
             "address": "Hauptplatz 2"
           },
           "schedule": {
-            "start_date": "2026-11-27",
-            "end_date": "2026-11-29",
-            "start_time": null,
-            "end_time": null,
-            "all_day": false,
-            "dates": [
-              "2026-11-27",
-              "2026-11-28",
-              "2026-11-29"
-            ],
-            "opening_hours": null
-          },
-          "primary_tag": "market-festival",
-          "tags": [
-            "market-festival"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://krencky24.de/troedelmarkt-flohmarkt_plzgebiet_869.html",
-              "primary": true
-            },
-            {
-              "url": "https://krencky24.de/troedelmarkt-flohmarkt_27-11-2026_peiting_23879291.html",
-              "primary": false
-            },
-            {
-              "url": "https://krencky24.de/troedelmarkt-flohmarkt_28-11-2026_peiting_23879292.html",
-              "primary": false
-            },
-            {
-              "url": "https://krencky24.de/troedelmarkt-flohmarkt_29-11-2026_peiting_23879293.html",
-              "primary": false
-            }
-          ]
-        },
-        {
-          "ref": "e2",
-          "parent_ref": null,
-          "title": {
-            "de": "Altstadtflohmarkt in Schongau",
-            "en": "Old Town Flea Market in Schongau"
-          },
-          "description": {
-            "de": "Flohmarkt in der Fußgängerzone und Bürgersteigflohmarkt für Jedermann, veranstaltet vom Flohmarkt-Pfaffenwinkel.",
-            "en": "Flea market in the pedestrian zone and on the pavements, open to everyone, run by Flohmarkt-Pfaffenwinkel."
-          },
-          "venue": {
-            "name": "Marienplatz",
-            "place": "Schongau",
-            "address": "Marienplatz"
-          },
-          "schedule": {
-            "start_date": "2027-05-15",
+            "start_date": "2026-11-29",
             "end_date": null,
             "start_time": null,
             "end_time": null,
@@ -1217,57 +1294,7 @@
               "primary": true
             },
             {
-              "url": "https://krencky24.de/troedelmarkt-flohmarkt_15-05-2027_schongau_23872848.html",
-              "primary": false
-            }
-          ]
-        },
-        {
-          "ref": "e3",
-          "parent_ref": null,
-          "title": {
-            "de": "2-Tages-Flohmarkt in Herzogsägmühle / Peiting",
-            "en": "Two-day flea market in Herzogsägmühle / Peiting"
-          },
-          "description": {
-            "de": "Flohmarkt für Jedermann auf dem Dorfplatz, veranstaltet vom Flohmarkt-Pfaffenwinkel.",
-            "en": "Flea market for everyone on the village square, run by Flohmarkt-Pfaffenwinkel."
-          },
-          "venue": {
-            "name": "Dorfplatz",
-            "place": "Herzogsägmühle",
-            "address": "Dorfplatz"
-          },
-          "schedule": {
-            "start_date": "2027-05-08",
-            "end_date": "2027-05-09",
-            "start_time": null,
-            "end_time": null,
-            "all_day": false,
-            "dates": [
-              "2027-05-08",
-              "2027-05-09"
-            ],
-            "opening_hours": null
-          },
-          "primary_tag": "market-festival",
-          "tags": [
-            "market-festival"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://krencky24.de/troedelmarkt-flohmarkt_plzgebiet_869.html",
-              "primary": true
-            },
-            {
-              "url": "https://krencky24.de/troedelmarkt-flohmarkt_08-05-2027_herzogsaegmuehle_23872841.html",
-              "primary": false
-            },
-            {
-              "url": "https://krencky24.de/troedelmarkt-flohmarkt_09-05-2027_herzogsaegmuehle_23872842.html",
+              "url": "https://krencky24.de/troedelmarkt-flohmarkt_29-11-2026_peiting_23879293.html",
               "primary": false
             }
           ]
@@ -1284,6 +1311,22 @@
         },
         {
           "id": "2027-03-27-flohmarkt-schongau-festplatz",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://krencky24.de/troedelmarkt-flohmarkt_plzgebiet_869.html",
+          "kind": "event"
+        },
+        {
+          "id": "2027-05-08-2-tages-flohmarkt-in-peiting-herzogsaegmuehle",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://krencky24.de/troedelmarkt-flohmarkt_plzgebiet_869.html",
+          "kind": "event"
+        },
+        {
+          "id": "2027-05-15-altstadtflohmarkt-in-schongau",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -1309,7 +1352,7 @@
       "sha256": "6517d1b4dbfb382a2a695410bd2cc40eea6600a842e0791d19b2e143c2a94d4d",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-25",
       "events": [],
       "seen": [
@@ -1329,7 +1372,7 @@
       "sha256": "49eb37c3966e68fad8789513905c88209067e6c67f3cd3e69c26605ad0b3e3bf",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": [
@@ -1345,19 +1388,99 @@
     "https://www.wieskonzerte.de": {
       "mode": "text",
       "reason": "",
-      "sha256": "71c2b785db65e1d4d0f2329102f15d3e9b3f96f19484b5c0915cf398a1c0e2dc",
+      "sha256": "ae05819ddd5e4554e0ec8408d2553e51f7e3e6cbf199e8715017f824d7534160",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-13",
-      "events": [],
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "events": [
+        {
+          "ref": "e1",
+          "parent_ref": null,
+          "title": {
+            "de": "Konzert in der Passion",
+            "en": "Concert in the Passion"
+          },
+          "description": {
+            "de": "Konzert der Reihe Festlicher Sommer in der Wies in der Basilika Altenstadt (Vorschau 2027).",
+            "en": "Concert of the Festlicher Sommer in der Wies series in the Altenstadt basilica (2027 preview)."
+          },
+          "venue": {
+            "name": "Basilika Altenstadt",
+            "place": "Altenstadt",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-02-28",
+            "end_date": null,
+            "start_time": null,
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "concert",
+          "tags": [
+            "concert"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.wieskonzerte.de",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e2",
+          "parent_ref": null,
+          "title": {
+            "de": "Eröffnungskonzert",
+            "en": "Opening Concert"
+          },
+          "description": {
+            "de": "Eröffnungskonzert des Festlichen Sommers in der Wies im Ballenhaus Schongau (Vorschau 2027).",
+            "en": "Opening concert of the Festlicher Sommer in der Wies at the Ballenhaus Schongau (2027 preview)."
+          },
+          "venue": {
+            "name": "Ballenhaus",
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-04-18",
+            "end_date": null,
+            "start_time": null,
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "concert",
+          "tags": [
+            "concert"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.wieskonzerte.de",
+              "primary": true
+            }
+          ]
+        }
+      ],
       "seen": [
         {
           "id": "2026-12-20-ein-weihnachtsoratorium-festlich-barocke-schongau",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
-          "source_url": "https://www.wieskonzerte.de"
+          "source_url": "https://www.wieskonzerte.de",
+          "kind": "event"
         }
       ]
     },
@@ -1378,7 +1501,7 @@
       "sha256": "613cf91b5f0a87f14dfd4e4c11233d75a496a802da09a25634b8aae6c6713884",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": [
@@ -1408,7 +1531,7 @@
       "sha256": "dc766e27263d2deb0154c56d5994902029ccfd8418f919a5ec58917a62358342",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": [
@@ -1501,11 +1624,11 @@
     "https://meine-flohmarkt-termine.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "96934c804ee876efb47cfd6f35fc49e9c6b87fc1c1ab2e0e5ad5cf984aec0538",
+      "sha256": "6c6ec87af88c0edd8cdc5772f85394fba1cb9caaf90193937f07f88328a81819",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-26",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [],
       "seen": []
     },
@@ -1515,7 +1638,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -1570,7 +1693,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -1633,60 +1756,61 @@
     "https://veranstaltungen.pfaffen-winkel.de/peiting/": {
       "mode": "text",
       "reason": "",
-      "sha256": "6e727e91db2df5d2a21e19ddd2f78dc3b26c393e0fe3a6af0953659aab236cd7",
+      "sha256": "b8b09b3e25641263d39cca7736ea473da3e145d8837f2a341dc1a04845aebf55",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-26",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [
         {
-          "ref": "e1",
+          "ref": "e2",
           "parent_ref": null,
           "title": {
-            "de": "Museum im Klösterle – ein Ausflug in die Vergangenheit",
-            "en": "Museum im Klösterle – a trip into the past"
+            "de": "Jazz Jam Session",
+            "en": "Jazz Jam Session"
           },
           "description": {
-            "de": "Öffnungszeit des kleinen Museums im Klösterle mit historischen Exponaten, mittwochs ab 14:00 Uhr.",
-            "en": "Opening time of the small Klösterle museum with historical exhibits, Wednesdays from 14:00."
+            "de": "Offene Session für Musikerinnen und Musiker im Grünen Salon, jeden 2. Donnerstag im Monat.",
+            "en": "Open jam session for musicians at the Grüner Salon, every second Thursday of the month."
           },
           "venue": {
-            "name": "Museum im Klösterle",
+            "name": "Grüner Salon",
             "place": "Peiting",
-            "address": "Kapellenstr. 1, 86971 Peiting"
+            "address": "Bahnhofstr. 6, 86971 Peiting"
           },
           "schedule": {
-            "start_date": "2026-12-02",
-            "end_date": "2026-12-23",
-            "start_time": "14:00",
+            "start_date": "2026-12-10",
+            "end_date": null,
+            "start_time": "19:00",
             "end_time": null,
             "all_day": false,
             "dates": [
-              "2026-12-02",
-              "2026-12-09",
-              "2026-12-16",
-              "2026-12-23"
+              "2026-12-10"
             ],
             "opening_hours": null
           },
-          "primary_tag": "art-culture",
+          "primary_tag": "concert",
           "tags": [
-            "art-culture"
+            "concert"
           ],
           "status": "scheduled",
-          "kind": "offer",
+          "kind": "routine",
           "postponed_to_date": null,
           "sources": [
             {
               "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
               "primary": true
+            },
+            {
+              "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/jazz-jam-session-ea4d57c420abdd5dffda67f8da214630e.html",
+              "primary": false
             }
           ]
         }
       ],
       "seen": [
         {
-          "id": "2026-11-26-handarbeiten-im-cafe-anderl-peiting",
+          "id": "2026-11-29-allgemeiner-lauf-in-der-peitinger-eishalle",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -1694,7 +1818,7 @@
           "kind": "routine"
         },
         {
-          "id": "2026-11-26-eva-karl-faltermeier-ding-dong-peiting",
+          "id": "2026-11-29-heimspiel-ec-peiting-heilbronner-ec-falken",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -1718,15 +1842,7 @@
           "kind": "event"
         },
         {
-          "id": "2026-11-29-allgemeiner-lauf-in-der-peitinger-eishalle",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
-          "kind": "routine"
-        },
-        {
-          "id": "2026-11-29-heimspiel-ec-peiting-heilbronner-ec-falken",
+          "id": "2026-12-02-kinder-kino-weihnachten-im-zaubereulenwald-peiting",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -1734,7 +1850,79 @@
           "kind": "event"
         },
         {
-          "id": "2026-12-02-kinder-kino-weihnachten-im-zaubereulenwald-peiting",
+          "id": "2026-12-04-peitinger-bauernmarkt-nikolausmarkt",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
+          "kind": "event"
+        },
+        {
+          "id": "2026-12-06-heimspiel-ec-peiting-deggendorfer-sc",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
+          "kind": "event"
+        },
+        {
+          "id": "2026-12-10-einladung-zum-gemeinsamen-mittagessen-peiting",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
+          "kind": "routine"
+        },
+        {
+          "id": "2026-11-26-handarbeiten-im-cafe-anderl-peiting",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
+          "kind": "routine"
+        },
+        {
+          "id": "2026-12-11-heimspiel-ec-peiting-hoechstadt-alligators",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
+          "kind": "event"
+        },
+        {
+          "id": "2026-12-20-heimspiel-ec-peiting-selber-woelfe",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
+          "kind": "event"
+        },
+        {
+          "id": "2026-12-26-heimspiel-ec-peiting-esv-kaufbeuren",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
+          "kind": "event"
+        },
+        {
+          "id": "2026-12-30-heimspiel-ec-peiting-ehf-passau-black-hawks",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
+          "kind": "event"
+        },
+        {
+          "id": "2027-04-13-harry-g-obacht-peiting",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
+          "kind": "event"
+        },
+        {
+          "id": "2027-04-23-14-lange-museumsnacht-im-kloesterle-peiting",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -1749,7 +1937,7 @@
       "sha256": "e39b28390d5a2e421c12cd35c2a748866a9a695e5b1ba330dee9dc115a7dfe85",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-23",
       "events": [
         {
@@ -1817,7 +2005,7 @@
       "sha256": "75b9c18f8c36b5ff540d3db62486d483334ae92dee32802031a46dbfdd92fe16",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [
         {
@@ -1942,28 +2130,20 @@
     "https://www.svhohenfurch.de/sportverein": {
       "mode": "text",
       "reason": "",
-      "sha256": "f953208ad82bf0230c64548d3a63c014bd24c42460e95c037b97c78ad28c9718",
+      "sha256": "3245b0bcff6cdd7a28776e73235d07afdad975160a1bee00cef73f9673ec7845",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-23",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [],
       "seen": [
-        {
-          "id": "2026-11-26-walk-in-den-advent-hohenfurch",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.svhohenfurch.de/sportverein",
-          "kind": "event"
-        },
         {
           "id": "2027-01-02-skikurs-hohenfurch",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.svhohenfurch.de/sportverein",
-          "kind": "course"
+          "kind": "event"
         },
         {
           "id": "2027-01-29-kinderfasching-hohenfurch",
@@ -1997,7 +2177,7 @@
       "sha256": "265f19784666d827becef88517a33a03c6812adea006eb08cbf0690176a17b5f",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-26",
       "events": [
         {
@@ -2083,101 +2263,13 @@
     "https://xaver-peiting.de/events/": {
       "mode": "text",
       "reason": "",
-      "sha256": "f4e5f7c19c763e94d87f59e74a34d62113b399a978959065b7fc2da187dddbfb",
+      "sha256": "710946cb7076cb094936848fd6edb1ff5d8131f41638504dff912c5b8a11e52a",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-23",
-      "events": [
-        {
-          "ref": "e1",
-          "parent_ref": null,
-          "title": {
-            "de": "Lotto 7 aus 49",
-            "en": "Lotto 7 out of 49 Whisky Tasting"
-          },
-          "description": {
-            "de": "Whisky-Tasting im Lotto-Stil mit 49 nummerierten Flaschen in der Xaver Bar.",
-            "en": "Lotto-style whisky tasting with 49 numbered bottles at the Xaver Bar."
-          },
-          "venue": {
-            "name": "Xaver Bar",
-            "place": "Peiting",
-            "address": "Ammergauer Straße 11+16, Peiting"
-          },
-          "schedule": {
-            "start_date": "2027-05-21",
-            "end_date": null,
-            "start_time": "20:00",
-            "end_time": "23:00",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "food-drink",
-          "tags": [
-            "food-drink",
-            "party"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://xaver-peiting.de/events/",
-              "primary": true
-            }
-          ]
-        },
-        {
-          "ref": "e2",
-          "parent_ref": null,
-          "title": {
-            "de": "Whisky Dinner",
-            "en": "Whisky Dinner"
-          },
-          "description": {
-            "de": "Sechs-Gänge-Menü mit passenden Whiskys im Hotel Restaurant Dragoner und in der Xaver Bar.",
-            "en": "Six-course dinner paired with whiskies at Hotel Restaurant Dragoner and the Xaver Bar."
-          },
-          "venue": {
-            "name": "Xaver Bar",
-            "place": "Peiting",
-            "address": "Ammergauer Straße 11+16, Peiting"
-          },
-          "schedule": {
-            "start_date": "2027-05-22",
-            "end_date": null,
-            "start_time": "18:00",
-            "end_time": "22:00",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "food-drink",
-          "tags": [
-            "food-drink"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://xaver-peiting.de/events/",
-              "primary": true
-            }
-          ]
-        }
-      ],
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "events": [],
       "seen": [
-        {
-          "id": "2026-11-28-scotch-malt-whisky-society-tasting-peiting",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://xaver-peiting.de/events/",
-          "kind": "event"
-        },
         {
           "id": "2026-12-11-white-label-tasting-age-matters-peiting",
           "status": "scheduled",
@@ -2297,6 +2389,22 @@
           "start_time": null,
           "source_url": "https://xaver-peiting.de/events/",
           "kind": "event"
+        },
+        {
+          "id": "2027-05-21-lotto-7-aus-49-peiting",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://xaver-peiting.de/events/",
+          "kind": "event"
+        },
+        {
+          "id": "2027-05-22-whisky-dinner-peiting",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://xaver-peiting.de/events/",
+          "kind": "event"
         }
       ]
     },
@@ -2325,55 +2433,22 @@
     "https://www.knappschaftskapelle.de": {
       "mode": "text",
       "reason": "",
-      "sha256": "bd9a64230a6d3b75c7963b7d5c5a3f1d6f395e78988763553d13a31df3953cda",
+      "sha256": "10db03f05c9f1f0b8844270fb59c947bb1583c40431a21043e2c9833ae7b67ca",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-13",
-      "events": [
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "events": [],
+      "seen": [
         {
-          "ref": "e14",
-          "parent_ref": null,
-          "title": {
-            "de": "Weihnachtskonzert der Knappschafts- und Trachtenkapelle Peiting",
-            "en": "Christmas Concert of the Knappschafts- und Trachtenkapelle Peiting"
-          },
-          "description": {
-            "de": "Traditionelle Weihnachtskonzerte der Knappschafts- und Trachtenkapelle am 4. Advent und am 1. Weihnachtsfeiertag.",
-            "en": "Traditional Christmas concerts by the Knappschaftskapelle on 4th Advent and Christmas Day."
-          },
-          "venue": {
-            "name": null,
-            "place": "Peiting",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-20",
-            "end_date": "2026-12-25",
-            "start_time": null,
-            "end_time": null,
-            "all_day": false,
-            "dates": [
-              "2026-12-20",
-              "2026-12-25"
-            ],
-            "opening_hours": null
-          },
-          "primary_tag": "concert",
-          "tags": [
-            "concert"
-          ],
+          "id": "2026-12-20-weihnachtskonzert-der-knappschafts-und-peiting",
           "status": "scheduled",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.knappschaftskapelle.de",
-              "primary": true
-            }
-          ]
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://www.knappschaftskapelle.de",
+          "kind": "event"
         }
-      ],
-      "seen": []
+      ]
     },
     "https://www.trachtenverein-hohenfurch.de/startseite": {
       "mode": "text",
@@ -2425,7 +2500,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -2433,45 +2508,13 @@
     "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12": {
       "mode": "text",
       "reason": "",
-      "sha256": "3b3d2ec2df9241311c538a05512a264144f2ab65476b3af8e1b1cf1a3a844588",
+      "sha256": "595ecb69405f24975e06f84603c97e1c7d6c704f1fbc77bd2aa9c6a03b10cc12",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-26",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [],
       "seen": [
-        {
-          "id": "2026-12-04-peitinger-bauernmarkt-nikolausmarkt",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12",
-          "kind": "event"
-        },
-        {
-          "id": "2026-12-06-heimspiel-ec-peiting-deggendorfer-sc",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12",
-          "kind": "event"
-        },
-        {
-          "id": "2026-12-10-einladung-zum-gemeinsamen-mittagessen-peiting",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12",
-          "kind": "routine"
-        },
-        {
-          "id": "2026-12-11-heimspiel-ec-peiting-hoechstadt-alligators",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12",
-          "kind": "event"
-        },
         {
           "id": "2026-12-19-im-reich-der-wildtiere-spuren-lesen-und-peiting",
           "status": "scheduled",
@@ -2489,15 +2532,7 @@
           "kind": "event"
         },
         {
-          "id": "2026-12-20-heimspiel-ec-peiting-selber-woelfe",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12",
-          "kind": "event"
-        },
-        {
-          "id": "2026-12-26-heimspiel-ec-peiting-esv-kaufbeuren",
+          "id": "2027-01-06-baeume-im-winter-gehoelze-auch-ohne-blaetter-peiting",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -2509,37 +2544,13 @@
     "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24": {
       "mode": "text",
       "reason": "",
-      "sha256": "a0e3f066b243a69b0d14ed63f405461ba41a658c9cc4aa82afef4188cd6d6c81",
+      "sha256": "610b5b6ce833aa6cccd4a0dce91110c4d33636539f88b699a2e63b2a5f555555",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-26",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [],
       "seen": [
-        {
-          "id": "2026-11-26-eva-karl-faltermeier-ding-dong-peiting",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24",
-          "kind": "event"
-        },
-        {
-          "id": "2026-11-27-herzogsaegmuehle-weihnachtsmarkt",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24",
-          "kind": "event"
-        },
-        {
-          "id": "2026-11-27-herzogsaegmuehler-weihnachtsmarkt",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24",
-          "kind": "event"
-        },
         {
           "id": "2026-11-29-heimspiel-ec-peiting-heilbronner-ec-falken",
           "status": "scheduled",
@@ -2589,14 +2600,6 @@
           "kind": "event"
         },
         {
-          "id": "2027-01-06-baeume-im-winter-gehoelze-auch-ohne-blaetter-peiting",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24",
-          "kind": "event"
-        },
-        {
           "id": "2027-04-13-harry-g-obacht-peiting",
           "status": "scheduled",
           "start_date": null,
@@ -2625,176 +2628,52 @@
     "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=36": {
       "mode": "text",
       "reason": "",
-      "sha256": "e38e15e8c084e76e532188eca783f5a1ced09bad8cbca1a34673e041aefa7291",
+      "sha256": "ce70ff646563f87f27cd20b114c8a78abdb6408af5f45476b59de14cf9c8a35c",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-26",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [],
-      "seen": []
+      "seen": [
+        {
+          "id": "2026-11-27-herzogsaegmuehle-weihnachtsmarkt",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=36",
+          "kind": "event"
+        },
+        {
+          "id": "2026-11-27-herzogsaegmuehler-weihnachtsmarkt",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=36",
+          "kind": "event"
+        }
+      ]
     },
     "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=48": {
       "mode": "text",
       "reason": "",
-      "sha256": "675279822f2ab6f891180296611f51a4632bc5bb048ceab3f10cc106638c1af9",
+      "sha256": "5edb4d87e6d93507d75f5839be192daa5e5d3652a3d3af122c376677b7c27ae9",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-26",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [],
       "seen": []
     },
     "https://www.evangelische-termine.de/veranstaltungen?vid=1940": {
       "mode": "text",
       "reason": "",
-      "sha256": "45395726c96917c0e1ac7a2c83e8acfe16c920d2c4dc96aec29ba2e3f095a39c",
+      "sha256": "2317eda2d4564f56f66f8f67955d931d411506911f4a7be682364b2976bf2b75",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-26",
-      "events": [
-        {
-          "ref": "e1",
-          "parent_ref": null,
-          "title": {
-            "de": "Kirchenkonzert – Swing im Advent",
-            "en": "Church Concert – Swing in Advent"
-          },
-          "description": {
-            "de": "Adventliches Kirchenkonzert mit Swing in der Dreifaltigkeitskirche Schongau.",
-            "en": "Advent church concert with swing music at the Dreifaltigkeitskirche in Schongau."
-          },
-          "venue": {
-            "name": "Dreifaltigkeitskirche Schongau",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-01",
-            "end_date": null,
-            "start_time": "19:30",
-            "end_time": null,
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "concert",
-          "tags": [
-            "concert",
-            "religion"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-              "primary": true
-            },
-            {
-              "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8308103.html?popup=3",
-              "primary": false
-            }
-          ]
-        },
-        {
-          "ref": "e2",
-          "parent_ref": null,
-          "title": {
-            "de": "(R)Auszeit: Eine Stunde Morgenrunde – Mikro-Pilgern im Forchetwald",
-            "en": "(R)Auszeit: One-hour morning round – micro-pilgrimage in Forchetwald"
-          },
-          "description": {
-            "de": "Mikro-Pilgern im Forchetwald, rund eine Stunde auf Wald- und Feldwegen. Treffpunkt Parkplatz Forchetwald (Ecke Säulingstr./Zugspitzstr.).",
-            "en": "Micro-pilgrimage of about one hour on forest and field paths. Meet at the Forchetwald car park."
-          },
-          "venue": {
-            "name": "Parkplatz Forchetwald Schongau",
-            "place": "Schongau",
-            "address": "Ecke Säulingstr./Zugspitzstr."
-          },
-          "schedule": {
-            "start_date": "2026-12-05",
-            "end_date": null,
-            "start_time": "09:00",
-            "end_time": null,
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "outdoor",
-          "tags": [
-            "outdoor",
-            "religion"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-              "primary": true
-            },
-            {
-              "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8303487.html?popup=3",
-              "primary": false
-            }
-          ]
-        },
-        {
-          "ref": "e3",
-          "parent_ref": null,
-          "title": {
-            "de": "Kirche Kunterbunt – Café Kunterbunt Adventswerkstatt",
-            "en": "Kirche Kunterbunt – Café Kunterbunt Advent Workshop"
-          },
-          "description": {
-            "de": "Adventswerkstatt für Familien bei der Freien evang. Gemeinde in Schongau.",
-            "en": "Advent workshop for families at the Freie evang. Gemeinde in Schongau."
-          },
-          "venue": {
-            "name": "Freie evang. Gemeinde FEG",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-05",
-            "end_date": null,
-            "start_time": "15:00",
-            "end_time": "18:00",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "family-kids",
-          "tags": [
-            "family-kids",
-            "religion"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-              "primary": true
-            },
-            {
-              "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8303768.html?popup=3",
-              "primary": false
-            }
-          ]
-        }
-      ],
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "events": [],
       "seen": [
-        {
-          "id": "2026-11-26-gemeindenachmittag-woher-kommt-unser-trinkwasser-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-          "kind": "event"
-        },
         {
           "id": "2026-12-01-seniorentreff-ein-wuerdevoller-abschied-peiting",
           "status": "scheduled",
@@ -2802,14 +2681,6 @@
           "start_time": null,
           "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
           "kind": "routine"
-        },
-        {
-          "id": "2026-12-05-cafe-kaffeekanne-kinderworkshop-peiting",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-          "kind": "event"
         },
         {
           "id": "2026-12-09-oekumenisches-bibelgespraech-peiting",
@@ -2890,7 +2761,7 @@
       "sha256": "eac6decb00de7b925df7689aca7b0813c33688c531c5d0be353de0d11da956db",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-26",
       "events": [],
       "seen": []
@@ -2898,11 +2769,11 @@
     "http://www.judo-peiting.de": {
       "mode": "text",
       "reason": "",
-      "sha256": "6173495df63ae29b3fe9b3e54e6685f80f307ff6163fa2eb7811505ffedbfab4",
+      "sha256": "b92b3be23fce9b825613874c03a7b6985364350f8348902c7464c6e51f6e53ca",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-26",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [],
       "seen": []
     },
@@ -2920,11 +2791,11 @@
     "https://feuerwehr-peiting.de/termine/": {
       "mode": "text",
       "reason": "",
-      "sha256": "c5670eaed8325cafa01c0b8a61d489a33fc445d9b7149c027ef14c6b1aa94254",
+      "sha256": "b5aac865596305fe169582493544c776cd840e3dd6c146332d98d7b0b5e85afc",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-26",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [],
       "seen": [
         {
@@ -2951,57 +2822,21 @@
     "https://www.herzogsaegmuehle.de/einkehren": {
       "mode": "text",
       "reason": "",
-      "sha256": "7a70d56b06e87eefb31cc99fcb66a4615c5171608f1dcb9ec26d64bcdacc5c57",
+      "sha256": "3b25fcba56358031319adc102ff52e3c4f11e8c48c8aba97108f8af60a389e34",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-23",
-      "events": [
-        {
-          "ref": "e1",
-          "parent_ref": null,
-          "title": {
-            "de": "Weihnachtsmarkt Herzogsägmühle",
-            "en": "Christmas Market Herzogsägmühle"
-          },
-          "description": {
-            "de": "Weihnachtsmarkt in Herzogsägmühle; das Café und Wirtshaus Herzog hat dazu 11–17 Uhr geöffnet und bietet eine eigene Weihnachtsmarkt-Speisekarte.",
-            "en": "Christmas market in Herzogsägmühle; the Café Herzog is open 11–17 with a special market menu."
-          },
-          "venue": {
-            "name": "Herzogsägmühle",
-            "place": "Herzogsägmühle",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-11-27",
-            "end_date": "2026-11-29",
-            "start_time": null,
-            "end_time": null,
-            "all_day": false,
-            "dates": [
-              "2026-11-27",
-              "2026-11-28",
-              "2026-11-29"
-            ],
-            "opening_hours": null
-          },
-          "primary_tag": "market-festival",
-          "tags": [
-            "market-festival"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.herzogsaegmuehle.de/einkehren",
-              "primary": true
-            }
-          ]
-        }
-      ],
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
+      "events": [],
       "seen": [
+        {
+          "id": "2026-11-27-herzogsaegmuehle-weihnachtsmarkt",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://www.herzogsaegmuehle.de/einkehren",
+          "kind": "event"
+        },
         {
           "id": "2027-02-12-burgerabend-im-cafe-und-wirtshaus-herzog-herzogsaegmuehle",
           "status": "scheduled",
@@ -3026,7 +2861,7 @@
       "sha256": "3761800d26965afb9591280ef7c5c3a370163c5b63d8ee4625d1dd37523705af",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "last_changed": "2026-11-13",
       "events": [
         {
@@ -3392,42 +3227,40 @@
     "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/": {
       "mode": "text",
       "reason": "",
-      "sha256": "5b48c9ad344961b938d117f27fb3603568ea6dd7b20a1dcf792ca45a81df6cdd",
+      "sha256": "703a190410b78f340158a0bcd0da01cc9eb805c25b99817149c1958a28a3fac3",
       "version": 1,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-26",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [
         {
-          "ref": "e1",
+          "ref": "e3",
           "parent_ref": null,
           "title": {
-            "de": "Kinder-Kino: Weihnachten im Zaubereulenwald",
-            "en": "Kids' Cinema: Weihnachten im Zaubereulenwald"
+            "de": "Peitinger Bauernmarkt – Nikolausmarkt",
+            "en": "Peiting farmers' market – Nicholas market"
           },
           "description": {
-            "de": "Kinderkino im katholischen Pfarrsaal Peiting mit dem Film Weihnachten im Zaubereulenwald, Beginn 15 Uhr.",
-            "en": "Children's cinema in the Catholic parish hall in Peiting showing a Christmas film, starting at 3 pm."
+            "de": "Bauernmarkt am oberen Hauptplatz bei der Pfarrkirche St. Michael als Nikolausmarkt.",
+            "en": "Farmers' market on the upper main square by St. Michael church, as a Nicholas market."
           },
           "venue": {
-            "name": "Katholischer Pfarrsaal",
+            "name": "Hauptplatz bei der Pfarrkirche St. Michael",
             "place": "Peiting",
-            "address": "Pfarrweg 3, 86971 Peiting"
+            "address": null
           },
           "schedule": {
-            "start_date": "2026-12-02",
+            "start_date": "2026-12-04",
             "end_date": null,
-            "start_time": "15:00",
+            "start_time": "08:00",
             "end_time": null,
             "all_day": false,
             "dates": null,
             "opening_hours": null
           },
-          "primary_tag": "family-kids",
+          "primary_tag": "market-festival",
           "tags": [
-            "family-kids",
-            "theatre-cinema",
-            "religion"
+            "market-festival"
           ],
           "status": "scheduled",
           "kind": "event",
@@ -3438,31 +3271,122 @@
               "primary": true
             },
             {
-              "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/kinder-kino-weihnachten-im-zaubereulenwald-e4cd445604836fd4cb2f56fa48ebdf4b6.html",
+              "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/peitinger-bauernmarkt-nikolausmarkt-e71add28a847d92bfb6f3682efb828028.html",
               "primary": false
             }
           ]
         },
         {
-          "ref": "e2",
+          "ref": "e4",
           "parent_ref": null,
           "title": {
-            "de": "Heimspiel EC Peiting – ESV Kaufbeuren",
-            "en": "Home game EC Peiting – ESV Kaufbeuren"
+            "de": "Gemeinsames Mittagessen des Seniorenteams",
+            "en": "Seniors' team shared lunch"
           },
           "description": {
-            "de": "Oberliga-Süd-Heimspiel des EC Peiting gegen den ESV Kaufbeuren in der Eissporthalle.",
-            "en": "Oberliga Süd home game of EC Peiting against ESV Kaufbeuren at the ice rink."
+            "de": "Das Peitinger Seniorenteam lädt zum gemeinsamen Mittagessen im Gasthof Keppeler ein.",
+            "en": "The Peiting seniors' team invites to a shared lunch at Gasthof Keppeler."
+          },
+          "venue": {
+            "name": "Gasthof Keppeler",
+            "place": "Peiting",
+            "address": "Hauptplatz 15"
+          },
+          "schedule": {
+            "start_date": "2026-12-10",
+            "end_date": null,
+            "start_time": "11:30",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2026-12-10"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "seniors",
+          "tags": [
+            "seniors",
+            "food-drink"
+          ],
+          "status": "scheduled",
+          "kind": "routine",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
+              "primary": true
+            },
+            {
+              "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/einladung-zum-gemeinsamen-mittagessen-ef081c446fe6d7efae5fa559a08c8c109.html",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "e5",
+          "parent_ref": null,
+          "title": {
+            "de": "Jazz Jam Session",
+            "en": "Jazz Jam Session"
+          },
+          "description": {
+            "de": "Monatliche Jam Session im Grünen Salon für Musikerinnen und Musiker.",
+            "en": "Monthly jam session at the Grüner Salon for musicians."
+          },
+          "venue": {
+            "name": "Grüner Salon",
+            "place": "Peiting",
+            "address": "Bahnhofstr. 6"
+          },
+          "schedule": {
+            "start_date": "2026-12-10",
+            "end_date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2026-12-10"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "concert",
+          "tags": [
+            "concert"
+          ],
+          "status": "scheduled",
+          "kind": "routine",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
+              "primary": true
+            },
+            {
+              "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/jazz-jam-session-ea4d57c420abdd5dffda67f8da214630e.html",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "e6",
+          "parent_ref": null,
+          "title": {
+            "de": "Heimspiel EC Peiting – EHF Passau Black Hawks",
+            "en": "EC Peiting home game vs. EHF Passau Black Hawks"
+          },
+          "description": {
+            "de": "Oberliga-Süd-Heimspiel des EC Peiting in der Eissporthalle.",
+            "en": "Oberliga Süd home game of EC Peiting at the ice rink."
           },
           "venue": {
             "name": "Eissporthalle Peiting",
             "place": "Peiting",
-            "address": "Alfons-Peter-Str. 4, 86971 Peiting"
+            "address": "Alfons-Peter-Str. 4"
           },
           "schedule": {
-            "start_date": "2026-12-26",
+            "start_date": "2026-12-30",
             "end_date": null,
-            "start_time": "18:00",
+            "start_time": "19:30",
             "end_time": null,
             "all_day": false,
             "dates": null,
@@ -3481,7 +3405,93 @@
               "primary": true
             },
             {
-              "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/heimspiel-ec-peiting-esvkaufbeuren-e1636aea46eaaea5603075d322e16fa29.html",
+              "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/heimspiel-ec-peiting-ehf-passau-black-hawks-efc18799528b97796b9d44b8f7ba77878.html",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "e7",
+          "parent_ref": null,
+          "title": {
+            "de": "Harry G: Obacht",
+            "en": "Harry G: Obacht"
+          },
+          "description": {
+            "de": "Comedy-Programm \"Obacht\" von Harry G in der Schlossberghalle.",
+            "en": "Comedy show \"Obacht\" by Harry G at the Schlossberghalle."
+          },
+          "venue": {
+            "name": "Schlossberghalle",
+            "place": "Peiting",
+            "address": "Münchener Strasse 13"
+          },
+          "schedule": {
+            "start_date": "2027-04-13",
+            "end_date": null,
+            "start_time": "20:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "theatre-cinema",
+          "tags": [
+            "theatre-cinema"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/?suche&spezial=1",
+              "primary": true
+            },
+            {
+              "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/harry-g-obacht-ebde901202930a47c12d6cd724bb5e3fd.html",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "e8",
+          "parent_ref": null,
+          "title": {
+            "de": "14. Lange Museumsnacht im Klösterle",
+            "en": "14th Long Museum Night at the Klösterle"
+          },
+          "description": {
+            "de": "Museumsnacht mit breit gefächertem Programm im Museum im Klösterle.",
+            "en": "Museum night with a varied programme at the Museum im Klösterle."
+          },
+          "venue": {
+            "name": "Museum im Klösterle",
+            "place": "Peiting",
+            "address": "Kapellenstr. 1"
+          },
+          "schedule": {
+            "start_date": "2027-04-23",
+            "end_date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "art-culture",
+          "tags": [
+            "art-culture"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/?suche&spezial=1",
+              "primary": true
+            },
+            {
+              "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/14-lange-museumsnacht-im-kloesterle-e7e32449d21db4ae9eccf111f9e81f6ed.html",
               "primary": false
             }
           ]
@@ -3489,15 +3499,7 @@
       ],
       "seen": [
         {
-          "id": "2026-11-26-handarbeiten-im-cafe-anderl-peiting",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
-          "kind": "routine"
-        },
-        {
-          "id": "2026-11-26-eva-karl-faltermeier-ding-dong-peiting",
+          "id": "2026-11-27-herzogsaegmuehler-weihnachtsmarkt",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -3509,14 +3511,6 @@
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
-          "kind": "event"
-        },
-        {
-          "id": "2026-11-27-herzogsaegmuehler-weihnachtsmarkt",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": "17:00",
           "source_url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
           "kind": "event"
         },
@@ -3537,12 +3531,28 @@
           "kind": "event"
         },
         {
+          "id": "2026-12-02-kinder-kino-weihnachten-im-zaubereulenwald-peiting",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
+          "kind": "event"
+        },
+        {
           "id": "2026-12-06-heimspiel-ec-peiting-deggendorfer-sc",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/?suche&spezial=1",
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
           "kind": "event"
+        },
+        {
+          "id": "2026-11-26-handarbeiten-im-cafe-anderl-peiting",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
+          "kind": "routine"
         },
         {
           "id": "2026-12-11-heimspiel-ec-peiting-hoechstadt-alligators",
@@ -3559,17 +3569,25 @@
           "start_time": null,
           "source_url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/?suche&spezial=1",
           "kind": "event"
+        },
+        {
+          "id": "2026-12-26-heimspiel-ec-peiting-esv-kaufbeuren",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/?suche&spezial=1",
+          "kind": "event"
         }
       ]
     },
     "https://feuerwehr-peiting.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "ff0059b9f86d17ed27addf04dee163fd696f011c57bffa180428ec063c8c75c6",
+      "sha256": "7f192eea968c1b2046038c7397b8c700ae9d1f68464b0bf5c4efb3d8bbad9734",
       "version": 1,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-26",
-      "last_changed": "2026-11-26",
+      "last_seen": "2026-11-29",
+      "last_changed": "2026-11-29",
       "events": [],
       "seen": []
     },
