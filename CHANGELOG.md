@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Merge: an act that the merge had grouped as a program item and that the crawl reports
+  again on its own (under a new id) now lands in the item instead of showing up twice
+  (Overhead Compartment at the Juze anniversary). Duplicates already stored are merged on
+  the next events run.
 - Bundled instance: Instagram account `bijoucaferose` (Bijou Café, Schongau) added.
 - Link preview of the start page matches the printed card: title "Eventkalender für
   Schongau", description "Konzerte, Märkte, Sport und Kultur in Schongau und Umgebung. Ohne
