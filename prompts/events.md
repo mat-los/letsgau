@@ -185,7 +185,8 @@ These are in the calendar already. When you find one of them again, do not write
 "events": list it in "known_seen" with its id (the first value of the line), "status" scheduled or
 cancelled, "start_date" or "start_time" only if they changed (otherwise null), "source_url" the
 page where you saw it{% if mode == "pages" %} ("file": the page){% endif %}, and its "kind" (see the rules; "offer"
-removes it from the calendar). Write out in "events" only events that are
+removes it from the calendar). "parent_ref": the id of a known multi-day event (listed in the
+rules) if the source says this event is a part of it, otherwise null. Write out in "events" only events that are
 not in this list, and a postponed one (with status "postponed" and "postponed_to_date", plus a
 separate entry at its new date).
 {% for event in known_events %}
