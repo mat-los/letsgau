@@ -801,6 +801,7 @@ def content_context(config: Config, lang: str | None = None) -> dict[str, Any]:
         "repo_url": f"https://github.com/{repo}",
         "feedback_endpoint": config.site.feedback_form_endpoint,
         "instagram_posts": config.instagram.posts_per_account,
+        "instagram_max_age_days": config.instagram.max_post_age_days,
         "goatcounter": config.site.goatcounter,
     }
 

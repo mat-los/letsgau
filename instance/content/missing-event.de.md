@@ -13,11 +13,12 @@ kommt deine Veranstaltung am sichersten in den Kalender:
 2. **Bei Instagram zwei Fallen beachten:** Ein gemeinsamer Beitrag („Konto A und
    Konto B“) gehört nur dem zuerst genannten Konto, und nur dort können wir ihn
    lesen. Und wir schauen pro Suche nur die neuesten {{ instagram_posts }} Beiträge
-   eines Kontos an: Wer viel postet, sollte die Ankündigung kurz vorher noch einmal
-   posten.
+   eines Kontos an, und keine, die älter als {{ instagram_max_age_days }} Tage sind:
+   Wer viel postet oder früh ankündigt, sollte die Ankündigung kurz vorher noch
+   einmal posten.
 3. **Alles Wichtige als Text schreiben:** den Titel, Datum, Uhrzeit, Ort und ein,
-   zwei Sätze, worum es geht. Nicht nur auf einem Plakat oder Flyer-Bild, denn ein
-   Bild kann die KI nicht zuverlässig lesen.
+   zwei Sätze, worum es geht. Nicht nur auf einem Plakat oder Flyer-Bild: Flyer
+   liest die Seite nur auf manchen Seiten, und Text ist zuverlässiger.
 4. **Früh veröffentlichen**, am besten mindestens eine Woche vorher. Gesucht wird
    zweimal pro Woche, bis zu vier Wochen im Voraus.
 5. **Ein öffentlicher Kalender hilft, wenn man ihn lesen kann:** Trag die

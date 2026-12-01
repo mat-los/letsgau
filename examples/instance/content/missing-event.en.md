@@ -10,8 +10,8 @@ surest way to get your event into the calendar:
    do not allow their pages to be read automatically. An event that is only
    posted there is missing here.
 2. **Write everything important as text:** the title, date, time, place and a
-   sentence or two about what it is. Not only on a poster or flyer image, because
-   the AI cannot read images reliably.
+   sentence or two about what it is. Not only on a poster or flyer image: the
+   site reads flyers only on some pages, and text is more reliable.
 3. **Publish early**, ideally at least a week before. The search runs twice a
    week, up to four weeks ahead.
 4. **A public calendar helps if it can be read:** also add the event to the event

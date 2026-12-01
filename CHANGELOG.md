@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Content: the about page explains duplicates, cancellations, moved dates and the
+  monthly search for new sources; the missing-event page no longer says the AI cannot read
+  flyers at all and mentions that Instagram posts older than `max_post_age_days` are not read
+  (new content variable `{{ instagram_max_age_days }}`).
 - Instance: 4 new Instagram candidates for the profile check.
 - Instance: 1 new Instagram candidate for the profile check.
 - Instance: 3 new Instagram candidates for the profile check.
