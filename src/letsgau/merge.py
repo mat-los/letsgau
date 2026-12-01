@@ -143,7 +143,7 @@ def _minutes(value: str | None) -> int | None:
     return int(hours) * 60 + int(minutes)
 
 
-def _all_days(s: Schedule) -> set[date]:
+def all_days(s: Schedule) -> set[date]:
     """Every day of a schedule: its ``dates``, or each day of the range."""
     if s.dates:
         return set(s.dates)
@@ -153,7 +153,7 @@ def _all_days(s: Schedule) -> set[date]:
 def _shared_days(a: Event, b: Event) -> set[date]:
     if a.schedule.start_date > b.schedule.last_date or b.schedule.start_date > a.schedule.last_date:
         return set()
-    return _all_days(a.schedule) & _all_days(b.schedule)
+    return all_days(a.schedule) & all_days(b.schedule)
 
 
 def _start_on(event: Event, day: date) -> int | None:
@@ -225,7 +225,7 @@ def days_overlap(a: Schedule, b: Schedule) -> bool:
 def covers(a: Schedule, b: Schedule) -> bool:
     """True if every day of ``b`` is a day of ``a`` and ``a`` has more days."""
 
-    return _all_days(b) < _all_days(a)
+    return all_days(b) < all_days(a)
 
 
 def candidate_score(
@@ -282,6 +282,28 @@ def item_score(
     if parent is not None and candidate_score(event, parent, municipality_of, roles=False) >= score:
         return 0.0
     return score
+
+
+def adopt_score(
+    item: Event,
+    event: Event,
+    events: Mapping[str, Event],
+    municipality_of: Mapping[str, str] | None = None,
+) -> float:
+    """Score of a crawled programme item against a stored event without ``parent_id``, 0 if
+    no match: the crawl links an act to a known main event ("Kinderchor auf dem
+    Weihnachtsmarkt" under "Schongauer Weihnachtszauber") that an earlier run stored as an
+    event of its own. It matches if the titles are clearly the same (:data:`CLEAR`) and the
+    stored event is a single-day event that is neither the item's main event nor a main event
+    of other items; the stored event then becomes the item."""
+    if item.parent_id is None or event.parent_id is not None or event.id == item.parent_id:
+        return 0.0
+    if all_days(event.schedule) != {event.schedule.start_date}:
+        return 0.0
+    if any(e.parent_id == event.id for e in events.values()):
+        return 0.0
+    score = candidate_score(item, event, municipality_of, roles=False)
+    return score if score >= CLEAR else 0.0
 
 
 def clear_by_source(
@@ -793,7 +815,13 @@ def apply(
             best_id = max(by_source, key=lambda o: candidate_score(event, o, municipality_of)).id
             best = CLEAR
         if best_id is None or best < CLEAR:
-            items = {o.id: item_score(event, o, pool, municipality_of) for o in pool.values()}
+            items = {
+                o.id: max(
+                    item_score(event, o, pool, municipality_of),
+                    adopt_score(event, o, pool, municipality_of),
+                )
+                for o in pool.values()
+            }
             item_id = max(items, key=lambda k: items[k], default=None)
             if item_id is not None and items[item_id]:
                 best_id, best = item_id, items[item_id]

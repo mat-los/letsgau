@@ -29,6 +29,7 @@ from letsgau.models import (
     EventKind,
     EventsFile,
     EventStatus,
+    LocalizedText,
     Place,
     PlacesFile,
     State,
@@ -1183,3 +1184,94 @@ def test_known_events_with_an_excluded_title_are_not_added_again(config: Config)
     found, rejected = crawl.seen_events(items, known, config=patterns, blocked=[], today=TODAY)
     assert [e.id for e in found] == [concert.id]
     assert [r.reason for r in rejected] == [r"known_seen: excluded title pattern '\\bkegeln\\b'"]
+
+
+# --- acts of a known multi-day event -------------------------------------------------------
+
+
+def _act(ref: str, title: str, day: str, parent_ref: str, venue: str | None = None) -> dict:
+    return {
+        "ref": ref,
+        "parent_ref": parent_ref,
+        "title": {"de": title, "en": title},
+        "description": {"de": "Auftritt.", "en": "Performance."},
+        "venue": {"name": venue, "place": "Schongau", "address": None},
+        "schedule": {"start_date": day, "start_time": "17:00"},
+        "primary_tag": "concert",
+        "tags": ["concert"],
+        "kind": "event",
+        "sources": [{"url": "https://musikschule.example/termine", "primary": True}],
+    }
+
+
+def _market(config: Config) -> tuple[Event, PlaceIndex]:
+    index = PlaceIndex(
+        [Place(name=n, osm_id="node/1", place_type="village", lat=0, lon=0) for n in PLACE_NAMES]
+    )
+    events, _ = crawl.events_from_answer(
+        _answer(), config=config, places=index, blocked=[], today=TODAY
+    )
+    market = next(e for e in events if e.title.de == "Schongauer Christkindlmarkt")
+    return market, index
+
+
+def test_an_act_on_another_source_joins_a_known_multi_day_event(config: Config) -> None:
+    """Live case: "Kinderchor auf dem Weihnachtsmarkt" (music school calendar) and
+    "Weihnachtsmarkt Schongau (Auftritt Blaskapelle)" (a band's date list, no venue) stayed
+    events of their own next to the stored Christmas market."""
+    market, index = _market(config)
+    day = market.schedule.start_date.isoformat()
+    answer = {
+        "events": [
+            _act("e1", "Kinderchor auf dem Weihnachtsmarkt", day, market.id, "Marienplatz"),
+            _act("e2", "Weihnachtsmarkt Schongau (Auftritt Blaskapelle)", day, market.id),
+            _act("e3", "Konzert", "2026-11-10", market.id),  # before the market
+            _act("e4", "Lesung", day, "no-such-id"),
+        ]
+    }
+    events, rejected = crawl.events_from_answer(
+        answer,
+        config=config,
+        places=index,
+        blocked=[],
+        today=TODAY,
+        mains={market.id: market},
+    )
+    by_title = {e.title.de: e for e in events}
+    assert not rejected
+    assert by_title["Kinderchor auf dem Weihnachtsmarkt"].parent_id == market.id
+    band = by_title["Weihnachtsmarkt Schongau (Auftritt Blaskapelle)"]
+    assert band.parent_id == market.id and band.venue == market.venue  # the market's venue
+    assert by_title["Konzert"].parent_id is None and by_title["Lesung"].parent_id is None
+
+    # an act the previous run stored as an event of its own becomes the item
+    alone = by_title["Kinderchor auf dem Weihnachtsmarkt"].model_copy(
+        update={
+            "id": "2026-11-27-kinderchor-schongau",
+            "parent_id": None,
+            "title": LocalizedText(de="Kinderchor", en="Choir"),
+        }
+    )
+    stored = merge.apply(None, [market, alone], today=TODAY)
+    item = by_title["Kinderchor auf dem Weihnachtsmarkt"]
+    after = {e.id: e for e in merge.apply(stored, [item], today=TODAY).events}
+    assert after[alone.id].parent_id == market.id
+    assert item.id not in after  # no duplicate
+
+
+def test_known_multi_day_events_are_listed_in_the_prompt(config: Config) -> None:
+    market, _ = _market(config)
+    single = market.model_copy(
+        update={
+            "id": "x",
+            "schedule": market.schedule.model_copy(update={"end_date": None, "dates": None}),
+        }
+    )
+    assert crawl.main_events([market, single], TODAY, date(2026, 12, 7)) == [market]
+    places = [
+        Place(name=n, osm_id="node/1", place_type="village", lat=0, lon=0) for n in PLACE_NAMES
+    ]
+    batch = make_batches(crawl.group_places(places), 6, [], [market, single])[0]
+    prompt = crawl.render_prompt(config, batch, today=TODAY, blocked=[], max_searches=5)
+    assert f"  - {market.id} | {market.schedule.start_date} to" in prompt
+    assert "Kinderchor auf dem Weihnachtsmarkt" in prompt

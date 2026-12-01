@@ -96,6 +96,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Crawl: an act found on another source (a choir "auf dem Weihnachtsmarkt" in a music school calendar, a band's date list) becomes a programme item of the known multi-day event it is part of: the crawl prompt lists the known multi-day events and `parent_ref` may name one; the merge turns a previously stored standalone entry into that item.
 - A stored event that `excluded_title_patterns` removes is no longer added back by the
   crawl's `known_seen` answer (a bowling league match survived a live run that way).
 
