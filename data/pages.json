@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T10:53:57Z",
+  "updated_at": "2026-12-01T14:43:49Z",
   "pages": {
     "https://www.schongau.de/veranstaltungen": {
       "mode": "agent",
@@ -2674,57 +2674,12 @@
     "https://www.evangelische-termine.de/veranstaltungen?vid=1940": {
       "mode": "text",
       "reason": "",
-      "sha256": "b535497f83a1a76668371804267a0e7d66a6a99774349fe277c6709867e11427",
+      "sha256": "b40acda19d3060afa5fc783e619c35f9fb7fb952b4c7b1d71c536045d3b90ab3",
       "version": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-12-01",
-      "last_changed": "2026-11-30",
-      "events": [
-        {
-          "ref": "e2",
-          "parent_ref": null,
-          "title": {
-            "de": "Seniorentreff: Weihnachtsfeier mit Überraschungsgästen",
-            "en": "Seniors' meeting: Christmas party with surprise guests"
-          },
-          "description": {
-            "de": "Weihnachtsfeier des Seniorentreffs im Kirchenstüberl der Christuskirche.",
-            "en": "Christmas party of the seniors' meeting in the Kirchenstüberl of the Christuskirche."
-          },
-          "venue": {
-            "name": "Kirchenstüberl in der Christuskirche",
-            "place": "Peiting",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-15",
-            "end_date": null,
-            "start_time": "14:00",
-            "end_time": "16:00",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "seniors",
-          "tags": [
-            "seniors",
-            "religion"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-              "primary": true
-            },
-            {
-              "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8026980.html?popup=3",
-              "primary": false
-            }
-          ]
-        }
-      ],
+      "last_changed": "2026-12-01",
+      "events": [],
       "seen": [
         {
           "id": "2026-12-01-seniorentreff-ein-wuerdevoller-abschied-peiting",
@@ -2776,6 +2731,14 @@
         },
         {
           "id": "2026-12-12-adventskonzert-mit-der-chorinitiative-peiting",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
+          "kind": "event"
+        },
+        {
+          "id": "2026-12-15-seniorentreff-weihnachtsfeier-mit-peiting",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -2842,11 +2805,11 @@
     "https://www.sv-peiting.de/Termine/": {
       "mode": "text",
       "reason": "",
-      "sha256": "eac6decb00de7b925df7689aca7b0813c33688c531c5d0be353de0d11da956db",
+      "sha256": "cdff947ecfcb6d440da7ed3b4f19984fdab27e4d4ff23b3ddf3f4d08d5a4f77b",
       "version": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-12-01",
-      "last_changed": "2026-11-26",
+      "last_changed": "2026-12-01",
       "events": [],
       "seen": []
     },

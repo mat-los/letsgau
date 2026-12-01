@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T10:54:40Z",
+  "updated_at": "2026-12-01T14:44:38Z",
   "events": [
     {
       "id": "2026-11-12-spielenachmittag-der-awo-schongau",
@@ -509,7 +509,7 @@
           "url": "https://allevents.in/schongau/all",
           "primary": true,
           "first_seen": "2026-11-09",
-          "last_seen": "2026-11-14"
+          "last_seen": "2026-12-01"
         },
         {
           "url": "https://allevents.in/schongau/lumora-das-weihnachtsmärchen/200029783260824",
@@ -525,7 +525,7 @@
         }
       ],
       "first_seen": "2026-11-09",
-      "last_verified": "2026-11-14"
+      "last_verified": "2026-12-01"
     },
     {
       "id": "2026-11-14-kirchekreativ-gemeinsames-malen-mit-acrylfarben-schongau",
@@ -1362,50 +1362,6 @@
       "last_verified": "2026-12-01"
     },
     {
-      "id": "2026-12-01-bergsteigerchor-mit-birklaender-blaeserensemble-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Bergsteigerchor mit Birkländer Bläserensemble",
-        "en": "Bergsteigerchor with Birkländer Bläserensemble"
-      },
-      "description": {
-        "de": "Auftritt auf dem Schongauer Weihnachtsmarkt am Marienplatz.",
-        "en": "Performance at the Schongau Christmas market on Marienplatz."
-      },
-      "venue": {
-        "name": "Marienplatz",
-        "place": "Schongau",
-        "address": "Marienplatz, Schongau"
-      },
-      "schedule": {
-        "start_date": "2026-12-01",
-        "end_date": null,
-        "start_time": "16:00",
-        "end_time": "18:00",
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "concert",
-      "tags": [
-        "concert",
-        "market-festival"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://musikschule-pfaffenwinkel.de/termine/",
-          "primary": true,
-          "first_seen": "2026-12-01",
-          "last_seen": "2026-12-01"
-        }
-      ],
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
-    },
-    {
       "id": "2026-12-01-kids-on-ice-day-schnuppertraining-eishockey-schongau",
       "parent_id": null,
       "title": {
@@ -1506,27 +1462,30 @@
         "en": "Singing circle"
       },
       "description": {
-        "de": "Offener Singkreis im Evangelischen Gemeindehaus Schongau unter Leitung von Till Twardy.",
-        "en": "Singing circle in the Protestant parish hall in Schongau, led by Till Twardy."
+        "de": "Offener Singkreis im Evangelischen Gemeindehaus Schongau.",
+        "en": "Open singing circle at the Protestant parish hall in Schongau."
       },
       "venue": {
-        "name": "Evang. Gemeindehaus Schongau (Saal)",
+        "name": "Evang. Gemeindehaus (Saal)",
         "place": "Schongau",
         "address": null
       },
       "schedule": {
         "start_date": "2026-12-01",
-        "end_date": null,
+        "end_date": "2026-12-01",
         "start_time": "18:30",
         "end_time": null,
         "all_day": false,
-        "dates": null,
+        "dates": [
+          "2026-12-01"
+        ],
         "opening_hours": null
       },
-      "primary_tag": "art-culture",
+      "primary_tag": "concert",
       "tags": [
-        "art-culture",
-        "religion"
+        "concert",
+        "religion",
+        "art-culture"
       ],
       "status": "scheduled",
       "kind": "routine",
@@ -1543,6 +1502,12 @@
           "primary": false,
           "first_seen": "2026-11-16",
           "last_seen": "2026-11-16"
+        },
+        {
+          "url": "https://veranstaltungen.meinestadt.de/schongau/alle/alle",
+          "primary": false,
+          "first_seen": "2026-12-01",
+          "last_seen": "2026-12-01"
         }
       ],
       "first_seen": "2026-11-16",
@@ -1933,6 +1898,75 @@
       "last_verified": "2026-11-25"
     },
     {
+      "id": "2026-12-04-film-kommissar-jennerwein-hochsaison-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Film: Kommissar Jennerwein – Hochsaison",
+        "en": "Film: Kommissar Jennerwein – Hochsaison"
+      },
+      "description": {
+        "de": "Kinovorführung der Krimikomödie im Lagerhaus-Kino Schongau.",
+        "en": "Screening of the crime comedy at the Lagerhaus cinema in Schongau."
+      },
+      "venue": {
+        "name": "Lagerhaus-Kino",
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-04",
+        "end_date": "2026-12-07",
+        "start_time": null,
+        "end_time": null,
+        "all_day": false,
+        "dates": [
+          "2026-12-04",
+          "2026-12-05",
+          "2026-12-06",
+          "2026-12-07"
+        ],
+        "opening_hours": [
+          {
+            "days": "2026-12-04",
+            "from": "20:00",
+            "to": "20:00"
+          },
+          {
+            "days": "2026-12-05",
+            "from": "18:00",
+            "to": "18:00"
+          },
+          {
+            "days": "2026-12-06",
+            "from": "20:00",
+            "to": "20:00"
+          },
+          {
+            "days": "2026-12-07",
+            "from": "20:00",
+            "to": "20:00"
+          }
+        ]
+      },
+      "primary_tag": "theatre-cinema",
+      "tags": [
+        "theatre-cinema"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://lagerhauskino.pfaffenwinkel.net",
+          "primary": true,
+          "first_seen": "2026-12-01",
+          "last_seen": "2026-12-01"
+        }
+      ],
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
       "id": "2026-12-04-schongauer-weihnachtszauber",
       "parent_id": null,
       "title": {
@@ -1944,7 +1978,7 @@
         "en": "Christmas market in Schongau's old town with daily stage program, crafts, kids' train, Perchten show, St. Nicholas visit, carriage rides, family and senior afternoons."
       },
       "venue": {
-        "name": "Marienplatz",
+        "name": "Altstadt / Marienplatz",
         "place": "Schongau",
         "address": null
       },
@@ -1999,6 +2033,7 @@
       "primary_tag": "market-festival",
       "tags": [
         "market-festival",
+        "family-kids",
         "art-culture"
       ],
       "status": "scheduled",
@@ -2473,6 +2508,69 @@
       "sources": [
         {
           "url": "https://musikschule-pfaffenwinkel.de/termine/",
+          "primary": true,
+          "first_seen": "2026-12-01",
+          "last_seen": "2026-12-01"
+        }
+      ],
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "2026-12-05-film-frau-winkler-verlaesst-das-haus-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Film: Frau Winkler verlässt das Haus",
+        "en": "Film: Frau Winkler verlässt das Haus"
+      },
+      "description": {
+        "de": "Kinovorführung im Lagerhaus-Kino Schongau.",
+        "en": "Film screening at the Lagerhaus cinema in Schongau."
+      },
+      "venue": {
+        "name": "Lagerhaus-Kino",
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-05",
+        "end_date": "2026-12-08",
+        "start_time": null,
+        "end_time": null,
+        "all_day": false,
+        "dates": [
+          "2026-12-05",
+          "2026-12-06",
+          "2026-12-08"
+        ],
+        "opening_hours": [
+          {
+            "days": "2026-12-05",
+            "from": "20:00",
+            "to": "20:00"
+          },
+          {
+            "days": "2026-12-06",
+            "from": "18:00",
+            "to": "18:00"
+          },
+          {
+            "days": "2026-12-08",
+            "from": "20:00",
+            "to": "20:00"
+          }
+        ]
+      },
+      "primary_tag": "theatre-cinema",
+      "tags": [
+        "theatre-cinema"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://lagerhauskino.pfaffenwinkel.net",
           "primary": true,
           "first_seen": "2026-12-01",
           "last_seen": "2026-12-01"
@@ -3593,7 +3691,7 @@
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": true,
           "first_seen": "2026-11-09",
-          "last_seen": "2026-11-13"
+          "last_seen": "2026-12-01"
         },
         {
           "url": "https://www.instagram.com/p/Df7k5ggET6u/",
@@ -3742,6 +3840,50 @@
         }
       ],
       "first_seen": "2026-11-19",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "2026-12-01-bergsteigerchor-mit-birklaender-blaeserensemble-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Bergsteigerchor mit Birkländer Bläserensemble",
+        "en": "Bergsteigerchor with Birkländer Bläserensemble"
+      },
+      "description": {
+        "de": "Auftritt auf dem Schongauer Weihnachtsmarkt am Marienplatz.",
+        "en": "Performance at the Schongau Christmas market on Marienplatz."
+      },
+      "venue": {
+        "name": "Marienplatz",
+        "place": "Schongau",
+        "address": "Marienplatz, Schongau"
+      },
+      "schedule": {
+        "start_date": "2026-12-09",
+        "end_date": null,
+        "start_time": "16:00",
+        "end_time": "18:00",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "concert",
+      "tags": [
+        "concert",
+        "market-festival"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://musikschule-pfaffenwinkel.de/termine/",
+          "primary": true,
+          "first_seen": "2026-12-01",
+          "last_seen": "2026-12-01"
+        }
+      ],
+      "first_seen": "2026-12-01",
       "last_verified": "2026-12-01"
     },
     {
@@ -4878,7 +5020,7 @@
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-11-13"
+          "last_seen": "2026-12-01"
         },
         {
           "url": "https://www.instagram.com/p/Df7k5ggET6u/",
@@ -6123,17 +6265,17 @@
       "id": "2026-12-19-seniorennachmittag-am-weihnachtszauber-schongau",
       "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
-        "de": "Seniorennachmittag auf dem Weihnachtszauber",
-        "en": "Seniors' afternoon at the Christmas market"
+        "de": "Seniorennachmittag beim Schongauer Weihnachtszauber",
+        "en": "Senior afternoon at the Schongau Weihnachtszauber"
       },
       "description": {
-        "de": "Seniorennachmittag auf dem Schongauer Weihnachtszauber.",
-        "en": "Seniors' afternoon at the Schongau Christmas market."
+        "de": "Seniorennachmittag auf dem Weihnachtszauber am Marienplatz.",
+        "en": "Senior afternoon at the Christmas market on Marienplatz."
       },
       "venue": {
         "name": "Marienplatz",
         "place": "Schongau",
-        "address": "Marienplatz"
+        "address": null
       },
       "schedule": {
         "start_date": "2026-12-19",
@@ -6157,11 +6299,11 @@
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": true,
           "first_seen": "2026-11-11",
-          "last_seen": "2026-11-13"
+          "last_seen": "2026-12-01"
         }
       ],
       "first_seen": "2026-11-11",
-      "last_verified": "2026-11-13"
+      "last_verified": "2026-12-01"
     },
     {
       "id": "2026-12-19-im-reich-der-wildtiere-spuren-lesen-und-peiting",
