@@ -423,22 +423,38 @@ class Occasion:
     description: LocalizedText
 
 
+def _is_single_day(s: Schedule) -> bool:
+    return not s.dates and s.last_date == s.start_date
+
+
 def occasion_groups(events: Iterable[Event]) -> list[list[Event]]:
-    """Candidates for task 4: single-day events at the same named venue on the same day,
-    two or more per group. Programme items, series and cancelled events are left out."""
+    """Candidates for task 4: single-day events at the same named venue on the same day, plus
+    a multi-day event at that venue on that day (a Christmas market, a festival week) that an
+    act may belong to ("Kinderchor auf dem Weihnachtsmarkt", found on another source). Groups
+    with at least one single-day event and two or more entries; programme items, routines,
+    courses and cancelled events are left out."""
     by_key: dict[tuple[date, str, str], list[Event]] = {}
+    spans: list[Event] = []
     for event in events:
         s = event.schedule
         if (
             event.parent_id
             or not event.venue.name
-            or s.dates
-            or s.last_date != s.start_date
             or event.status in (EventStatus.CANCELLED, EventStatus.POSTPONED)
         ):
             continue
+        if not _is_single_day(s):
+            if event.kind in (None, EventKind.EVENT):
+                spans.append(event)
+            continue
         key = (s.start_date, event.venue.place.casefold(), venue_key(event.venue.name))
         by_key.setdefault(key, []).append(event)
+    for span in spans:
+        place, venue = span.venue.place.casefold(), venue_key(span.venue.name)
+        for day in sorted(_all_days(span.schedule)):
+            group = by_key.get((day, place, venue))
+            if group:
+                group.append(span)
     return [group for group in by_key.values() if len(group) >= 2]
 
 
@@ -524,7 +540,10 @@ def render_prompt(
 
 def parse_occasions(items: Iterable[Any], groups: Sequence[Sequence[Event]]) -> list[Occasion]:
     """The model's occasions that name two or more ids of one candidate group."""
-    group_of = {e.id: i for i, group in enumerate(groups) for e in group}
+    group_of: dict[str, set[int]] = {}  # a multi-day event can be in several groups
+    for i, group in enumerate(groups):
+        for e in group:
+            group_of.setdefault(e.id, set()).add(i)
     found: list[Occasion] = []
     for item in items:
         if not isinstance(item, dict):
@@ -536,7 +555,7 @@ def parse_occasions(items: Iterable[Any], groups: Sequence[Sequence[Event]]) -> 
         ]
         if len(ids) < 2 or not all(texts) or any(i not in group_of for i in ids):
             continue
-        if len({group_of[i] for i in ids}) != 1:
+        if not set.intersection(*(group_of[i] for i in ids)):
             continue
         found.append(
             Occasion(
@@ -670,9 +689,10 @@ def fold_lone_items(events: dict[str, Event]) -> list[tuple[str, str]]:
 
 def group_occasion(events: dict[str, Event], occasion: Occasion) -> tuple[str, list[str]] | None:
     """Make the acts of ``occasion`` programme items of a main event (in place). An act that
-    already is a main event (has programme items) stays the main event; otherwise one is
-    added with the occasion's texts, the acts' earliest start time, their most common tags
-    and their sources. Returns (main id, item ids) or ``None`` if nothing was grouped."""
+    already is a main event (has programme items), or else a multi-day event of the group (the
+    market the act is part of), stays the main event; otherwise one is added with the
+    occasion's texts, the acts' earliest start time, their most common tags and their sources.
+    Returns (main id, item ids) or ``None`` if nothing was grouped."""
     from letsgau.crawl import event_id  # crawl imports this module
 
     members = [events[i] for i in occasion.ids if i in events and not events[i].parent_id]
@@ -680,6 +700,9 @@ def group_occasion(events: dict[str, Event], occasion: Occasion) -> tuple[str, l
         return None
     parents = {e.parent_id for e in events.values() if e.parent_id}
     main = next((m for m in members if m.id in parents), None)
+    spans = [m for m in members if not _is_single_day(m.schedule)]
+    if main is None and spans:  # the longest: a market, not an act on two of its days
+        main = max(spans, key=lambda m: len(_all_days(m.schedule)))
     if main is None:
         first = members[0]
         day = first.schedule.start_date

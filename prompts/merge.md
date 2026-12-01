@@ -87,15 +87,19 @@ one occasion (the same anniversary, festival, concert evening or party night), a
 "occasions": their ids, and a title and a short description (one or two sentences, naming the
 acts) of the whole occasion in German ("title_de", "description_de") and English ("title_en",
 "description_en"), e.g. "40 Jahre Juze – Jubiläumskonzert". If an entry of the group already is
-the main event of that occasion, include its id. Unrelated events at the same venue (an
-afternoon market and an evening concert, two separate film screenings) are not one occasion.
+the main event of that occasion, include its id. A group can contain a multi-day event (marked
+"several days", e.g. a Christmas market or a festival week); an act that takes place as part of
+it ("Kinderchor auf dem Weihnachtsmarkt", a band on the festival stage) is one occasion with it:
+answer both ids, and the multi-day event stays the main event. Unrelated events at the same venue
+(a weekly market and an evening concert in the hall next to it, two separate film screenings) are
+not one occasion.
 Two entries that both describe the whole occasion (not single acts) are duplicates, not acts:
 leave them out here.
 When in doubt, leave the group out.
 {% for group in groups %}
 Group {{ loop.index }}:
 {%- for event in group %}
-- {{ event.id }} | {{ event.title.de }}{% if event.schedule.start_time %} | {{ event.schedule.start_time }}{% endif %} | {{ event.venue.name }}, {{ event.venue.place }} | {{ event.description.de }}
+- {{ event.id }} | {{ event.title.de }}{% if event.schedule.dates or event.schedule.last_date != event.schedule.start_date %} | several days: {{ event.schedule.start_date }} to {{ event.schedule.last_date }}{% elif event.schedule.start_time %} | {{ event.schedule.start_time }}{% endif %} | {{ event.venue.name }}, {{ event.venue.place }} | {{ event.description.de }}
 {%- endfor %}
 {% endfor %}
 {%- else %}

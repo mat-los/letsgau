@@ -878,6 +878,57 @@ def test_occasion_groups_and_answers_are_checked() -> None:
     assert "Task 4: acts of one occasion" in prompt and a.id in prompt
 
 
+def at_marienplatz(event: Event) -> Event:
+    return event.model_copy(
+        update={"venue": event.venue.model_copy(update={"name": "Marienplatz"})}
+    )
+
+
+def test_an_act_joins_the_multi_day_market_it_is_part_of() -> None:
+    """Live case: "Kinderchor auf dem Weihnachtsmarkt" (music school calendar, 14.12.) stayed
+    an event of its own next to "Schongauer Weihnachtszauber" (04.-20.12.), because only
+    single-day events were grouped."""
+    two_days = at_marienplatz(ev("Alphorn auf dem Weihnachtsmarkt", "2026-12-14", end="2026-12-15"))
+    market = at_marienplatz(ev("Schongauer Weihnachtszauber", "2026-12-04", end="2026-12-20"))
+    act = at_marienplatz(ev("Kinderchor auf dem Weihnachtsmarkt", "2026-12-14", time="17:00"))
+    other_day = at_marienplatz(ev("Bigband auf dem Weihnachtsmarkt", "2026-12-07", time="19:00"))
+    outside = at_marienplatz(ev("Silvesterkonzert", "2026-12-31", time="19:00"))
+    groups = merge.occasion_groups([market, act, other_day, outside])
+    assert sorted(sorted(e.id for e in g) for g in groups) == [
+        sorted([market.id, other_day.id]),
+        sorted([market.id, act.id]),
+    ]  # the market joins every day with an act; a lone act outside its days is no group
+    prompt = merge.render_prompt([], [], [], groups=groups)
+    assert "several days: 2026-12-04 to 2026-12-20" in prompt
+
+    def decide(pairs: Any, events: Any, classify: Any = (), groups: Any = ()) -> Decisions:
+        occasions = [
+            merge.Occasion(
+                [e.id for e in g],
+                merge.LocalizedText(de="Weihnachtszauber", en="Christmas market"),
+                merge.LocalizedText(de="Markt.", en="Market."),
+            )
+            for g in groups
+        ]
+        return Decisions(occasions=occasions)
+
+    stored = EventsFile(updated_at="2026-11-10T00:00:00Z", events=[two_days, market, other_day])
+    result = apply(stored, [act], decide=decide, today=DAY1)
+    by_id = {e.id: e for e in result.events}
+    assert (
+        len(by_id) == 4 and by_id[two_days.id].parent_id == market.id
+    )  # no new main event: the market is the main event
+    assert by_id[act.id].parent_id == market.id and by_id[other_day.id].parent_id == market.id
+    assert by_id[market.id].parent_id is None
+    assert by_id[market.id].title.de == "Schongauer Weihnachtszauber"
+
+
+def test_a_weekly_routine_is_no_occasion() -> None:
+    market = at_marienplatz(ev("Wochenmarkt", "2026-12-04", end="2026-12-18", kind="routine"))
+    act = at_marienplatz(ev("Kinderchor", "2026-12-11", time="17:00"))
+    assert merge.occasion_groups([market, act]) == []
+
+
 def test_merge_without_ai_ignores_occasion_groups() -> None:
     """The default decider takes the groups argument too (a crash in a local check)."""
     acts = [band("Streumix"), band("Yokio")]
