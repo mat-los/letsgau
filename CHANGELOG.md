@@ -9,10 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Instance: `letsgau.de` (this site) is blacklisted so it is never read as a source.
 - Content: the about page explains duplicates, cancellations, moved dates and the
-  monthly search for new sources; the missing-event page no longer says the AI cannot read
-  flyers at all and mentions that Instagram posts older than `max_post_age_days` are not read
-  (new content variable `{{ instagram_max_age_days }}`).
+  search for new sources; the missing-event page no longer says the AI cannot read
+  flyers at all and mentions that older Instagram posts are not read. Both pages describe
+  timings only vaguely (no exact crawl or discovery schedule).
 - Instance: 4 new Instagram candidates for the profile check.
 - Instance: 1 new Instagram candidate for the profile check.
 - Instance: 3 new Instagram candidates for the profile check.

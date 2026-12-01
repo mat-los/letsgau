@@ -14,8 +14,7 @@ layout by `letsgau run --job build`:
 The first line `# Title` is the page title. Values from `config.yaml` are filled
 in automatically: `{{ site_name }}`, `{{ region_label }}`, `{{ municipalities }}`,
 `{{ display_days }}`, `{{ contact_email }}`, `{{ base_url }}`, `{{ repo_url }}`,
-`{{ instagram_posts }}` (posts read per Instagram account and run),
-`{{ instagram_max_age_days }}` (older Instagram posts are not read).
+`{{ instagram_posts }}` (posts read per Instagram account and run).
 `{{ mail_link() }}` (or `{{ mail_link('Subject') }}`) shows `contact_email` as a link that
 simple scrapers do not find: the HTML holds only the parts of the address, and
 `static/mail.js` turns them into a normal mailto link in the browser. `{{ imprint_name }}`

@@ -12,13 +12,13 @@ surest way to get your event into the calendar:
 2. **Mind two Instagram traps:** a collaboration post ("account A and account
    B") belongs only to the account named first, and only there can we read it.
    And we only look at the latest {{ instagram_posts }} posts of an account on each
-   run, and none older than {{ instagram_max_age_days }} days: if you post a lot or
-   announce early, post the announcement again shortly before the event.
+   run, and no older ones: if you post a lot or announce early, post the
+   announcement again shortly before the event.
 3. **Write everything important as text:** the title, date, time, place and a
    sentence or two about what it is. Not only on a poster or flyer image: the
    site reads flyers only on some pages, and text is more reliable.
-4. **Publish early**, ideally at least a week before. The search runs twice a
-   week, up to four weeks ahead.
+4. **Publish early**, ideally a few days before. The search runs regularly,
+   a few weeks ahead.
 5. **A public calendar helps if it can be read:** also add the event to the event
    calendar of your municipality or district. Some calendars only show their
    dates after a click, only in an app or only as an image, and then the site
