@@ -28,13 +28,13 @@ programming. It is hosted on GitHub Pages, and all the code is open source on Gi
 
 ## How it works
 
-Twice a week an AI searches public websites of municipalities, clubs, venues and
+An AI regularly searches public websites of municipalities, clubs, venues and
 regional calendars and summarizes the events briefly in its own words. Every
 event links to its source.
 
 An event announced in several places appears only once. If it is cancelled, it is
-marked as cancelled; if it is moved, it appears on its new date. Once a month the
-AI also looks for new clubs and venues in the area.
+marked as cancelled; if it is moved, it appears on its new date. From time to time
+the AI also looks for new clubs and venues in the area.
 
 **Instagram:** many clubs, cafés and bars announce their events only there. So
 the site also reads the latest posts of Instagram accounts it knows: because a

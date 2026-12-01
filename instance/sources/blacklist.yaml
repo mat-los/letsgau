@@ -2,6 +2,8 @@
 # - { domain, reason }: never used as a source; also blocked for the AI's web access.
 # - { url, reason }: this page (and the pages below it) is not read as a known source,
 #   e.g. another front end of an event database that is already read elsewhere.
+- domain: "letsgau.de"
+  reason: "This site itself; its events must not be read back in as a source."
 - domain: "buehne10.ch"
   reason: "Cultural club in Schongau LU, Switzerland, not Schongau (Bavaria)."
 - domain: "schongau.ch"
