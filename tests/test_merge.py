@@ -755,7 +755,8 @@ def test_the_merge_model_classifies_and_retags_but_never_removes() -> None:
     assert menu.id not in by_id and report.excluded[menu.id] == merge.OFFER
     assert by_id[old.id].kind is EventKind.ROUTINE
     assert by_id[market.id].primary_tag == "market-festival"
-    assert by_id[market.id].tags == ["market-festival", "seniors"]
+    # a demoted "seniors" is dropped, so a later crawl cannot make it primary again
+    assert by_id[market.id].tags == ["market-festival"]
     assert set(report.retagged) == {
         (old.id, "market-festival", "seniors"),
         (market.id, "seniors", "market-festival"),
@@ -772,10 +773,50 @@ def test_the_merge_model_classifies_and_retags_but_never_removes() -> None:
     assert [(e.title.de, e.kind) for e in kept.events] == [("Christkindlmarkt", None)]
     assert "offer" not in merge.KINDS
 
-    # classified events are not asked again
+    # classified events are not asked again, except those with the narrow primary tag
     again = apply(result, [], decide=decide, today=DAY1)
-    assert asked[-1] == set()
+    assert asked[-1] == {old.id}
     assert {e.id: e.kind for e in again.events}[old.id] is EventKind.ROUTINE
+
+
+def test_a_classified_event_with_the_seniors_tag_is_checked_again() -> None:
+    # tagged "seniors" by one extraction and kept by known_seen confirmations since
+    market = ev(
+        "Schongauer Weihnachtszauber",
+        "2026-12-04",
+        primary_tag="seniors",
+        tags=["seniors", "market-festival", "art-culture"],
+        kind="event",
+    )
+    afternoon = ev(
+        "Seniorennachmittag mit Bergsteigerchor",
+        "2026-12-09",
+        primary_tag="seniors",
+        tags=["seniors", "concert"],
+        kind="event",
+    )
+    concert = ev("Adventskonzert", "2026-12-10", primary_tag="concert", tags=["concert"])
+    concert = concert.model_copy(update={"kind": EventKind.EVENT})
+    stored = EventsFile(updated_at="2026-11-30T00:00:00Z", events=[market, afternoon, concert])
+    asked: list[set[str]] = []
+
+    def decide(pairs: Any, events: Any, classify: Any = ()) -> Decisions:
+        asked.append({e.id for e in classify})
+        return Decisions(
+            kinds={market.id: "event", afternoon.id: "event"},
+            primary={market.id: "market-festival", afternoon.id: "seniors"},
+        )
+
+    report = MergeReport()
+    by_id = {e.id: e for e in apply(stored, [], decide=decide, today=DAY1, report=report).events}
+    assert asked == [{market.id, afternoon.id}]
+    assert by_id[market.id].tags == ["market-festival", "art-culture"]
+    assert by_id[afternoon.id].tags == ["seniors", "concert"]
+    assert report.retagged == [(market.id, "seniors", "market-festival")]
+    assert report.classified == []
+    # another primary tag than "seniors" keeps the old one as a secondary tag
+    moved = merge.classify(concert, None, "market-festival")
+    assert moved.tags == ["market-festival", "concert"]
 
 
 def test_combine_keeps_the_stored_kind_when_the_crawl_gives_none() -> None:

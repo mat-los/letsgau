@@ -96,6 +96,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Merge: stored events with the primary tag `seniors` go to the merge model's classification
+  in every run, and a demoted `seniors` tag is dropped, so a wrong tag from one extraction no
+  longer sticks (the Schongauer Weihnachtszauber was listed under "Senioren").
 - A stored event that `excluded_title_patterns` removes is no longer added back by the
   crawl's `known_seen` answer (a bowling league match survived a live run that way).
 

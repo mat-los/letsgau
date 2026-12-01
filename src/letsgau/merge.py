@@ -352,6 +352,14 @@ def merge_hours(old: Schedule, new: Schedule) -> list[OpeningHours] | None:
 
 MAX_TAGS = 3
 
+NARROW_TAG = "seniors"
+"""A tag only for events made for its audience ("Seniorennachmittag"), never for ones it may
+like too (a Christmas market). Stored events with it as primary tag go to the merge model's
+classification again in every run: an extraction that gave a Christmas market this tag once
+kept it through ``known_seen`` confirmations and :func:`merge_tags`. When the merge model
+moves the primary tag away from it, the tag is dropped, so a later crawl cannot promote it
+again."""
+
 
 def merge_tags(new: Event, old: Event) -> list[str]:
     """The fresh tags first (their primary tag stays primary), then stored ones they lack, at
@@ -718,12 +726,13 @@ def group_occasion(events: dict[str, Event], occasion: Occasion) -> tuple[str, l
 
 def classify(event: Event, kind: str | None, primary: str | None) -> Event:
     """Set an unclassified event's kind and move ``primary`` to the front of its tags (at most
-    :data:`MAX_TAGS`)."""
+    :data:`MAX_TAGS`); a demoted :data:`NARROW_TAG` is dropped."""
     update: dict[str, Any] = {}
     if event.kind is None and kind in ("event", "routine", "course"):
         update["kind"] = EventKind(kind)
     if primary and primary != event.primary_tag:
-        tags = [primary, *(t for t in event.tags if t != primary)][:MAX_TAGS]
+        dropped = {primary} | ({NARROW_TAG} if event.primary_tag == NARROW_TAG else set())
+        tags = [primary, *(t for t in event.tags if t not in dropped)][:MAX_TAGS]
         update |= {"primary_tag": primary, "tags": tags}
     return event.model_copy(update=update) if update else event
 
@@ -814,11 +823,12 @@ def apply(
             pool[event.id] = event
 
     # 2. One AI call: unclear pairs, the topic check of new events and the classification
-    #    (kind, primary tag) of new events and of stored events without a kind.
+    #    (kind, primary tag) of new events, of stored events without a kind and of stored
+    #    events with the narrow primary tag (see NARROW_TAG).
     new_events = [e for i, e in enumerate(crawled) if target[i] is None]
     # stored events are checked too, so a topic added to excluded_topics later also removes
     # what is already in the calendar (cheap: one line per event for the merge model)
-    unclassified = [e for e in open_events if e.kind is None]
+    unclassified = [e for e in open_events if e.kind is None or e.primary_tag == NARROW_TAG]
     args = ([*stored_pairs, *pairs], [*new_events, *open_events], [*new_events, *unclassified])
     groups = occasion_groups([*open_events, *new_events])
     decisions = decide(*args, groups) if groups else decide(*args)
