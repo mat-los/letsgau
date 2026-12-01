@@ -17,10 +17,18 @@ Two entries for the same occasion at the same venue on the same day whose titles
 slightly ("25 Jahre Plantsch – Geburtstagsfeier" and "25 Jahre Plantsch – Jubiläumsfeier") are
 the same event even if their start times differ: one source often gives the opening time, the
 other the start of the programme. Answer true.
+Some pairs are two programme items of the same main event (a market or festival) at the same
+time, noted below the pair. They usually come from two sources describing one act: the market's
+own programme and the performer's or organiser's calendar. Answer true if they can be the same
+act (the same band, choir or group under a different name, or one entry naming more of the
+performers); answer false only if they clearly name different performers or activities.
 {% for pair in pairs %}
 Pair {{ pair.number }}:
 - A: {{ pair.new.title.de }} | {{ pair.new.schedule.start_date }}{% if pair.new.schedule.end_date and pair.new.schedule.end_date != pair.new.schedule.start_date %} to {{ pair.new.schedule.end_date }}{% endif %}{% if pair.new.schedule.start_time %} {{ pair.new.schedule.start_time }}{% endif %} | {{ pair.new.venue.name or "" }}, {{ pair.new.venue.place }} | {{ pair.new.description.de }}
 - B: {{ pair.old.title.de }} | {{ pair.old.schedule.start_date }}{% if pair.old.schedule.end_date and pair.old.schedule.end_date != pair.old.schedule.start_date %} to {{ pair.old.schedule.end_date }}{% endif %}{% if pair.old.schedule.start_time %} {{ pair.old.schedule.start_time }}{% endif %} | {{ pair.old.venue.name or "" }}, {{ pair.old.venue.place }} | {{ pair.old.description.de }}
+{%- if pair.main %}
+- Both are programme items of "{{ pair.main.title.de }}" at the same time.
+{%- endif %}
 {%- endfor %}
 
 Answer every pair in "pairs" with its number and "same_event": true or false.

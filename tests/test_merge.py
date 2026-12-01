@@ -957,3 +957,34 @@ def test_a_lone_item_with_nearly_the_same_title_is_folded_into_its_main_event() 
     }
     assert (item.id, main.id) in report.merged_fuzzy
     assert by_id[band_item.id].parent_id == band_main.id  # a real programme item stays
+
+
+def test_two_items_of_one_market_in_one_slot_name_the_market(
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    """Live case: "BigBand auf dem Weihnachtsmarkt" (music school calendar) and "BigBand
+    Welfengymnasium und Musikschule Pfaffenwinkel" (the market's post), both items of the
+    Weihnachtszauber at 19:00, were judged different by the tie-break, which did not know they
+    belong to the same market."""
+    market = ev("Schongauer Weihnachtszauber", "2026-12-04", end="2026-12-20")
+    a = ev("BigBand auf dem Weihnachtsmarkt", "2026-12-07", time="19:00", parent_id=market.id)
+    b = ev(
+        "BigBand Welfengymnasium und Musikschule Pfaffenwinkel",
+        "2026-12-07",
+        time="19:00",
+        parent_id=market.id,
+    )
+    seen: list[Any] = []
+
+    def decide(pairs: Any, events: Any, classify: Any = (), groups: Any = ()) -> Decisions:
+        seen.extend(pairs)
+        return Decisions(same={p.number for p in pairs})
+
+    stored = EventsFile(updated_at="2026-11-10T00:00:00Z", events=[market, a, b])
+    result = apply(stored, [], decide=decide, today=DAY1)
+    assert len(seen) == 1 and seen[0].main is not None and seen[0].main.id == market.id
+    assert len(result.events) == 2  # merged after the AI said "same"
+    prompt = merge.render_prompt(seen, [], [])
+    assert 'Both are programme items of "Schongauer Weihnachtszauber"' in prompt
+    log = capsys.readouterr()
+    assert "tie-break 1: 'BigBand" in log.err + log.out and "same event" in log.err + log.out

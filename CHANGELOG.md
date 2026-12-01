@@ -96,6 +96,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Merge: a tie-break pair of two programme items of the same main event names that event, and the prompt says such items in one slot are usually one act from two sources; the log lists every tie-break decision.
 - Merge: stored events with the primary tag `seniors` go to the merge model's classification
   in every run, and a demoted `seniors` tag is dropped, so a wrong tag from one extraction no
   longer sticks (the Schongauer Weihnachtszauber was listed under "Senioren").

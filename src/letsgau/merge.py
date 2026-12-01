@@ -428,6 +428,9 @@ class Pair:
     new: Event
     old: Event
     score: float
+    main: Event | None = None
+    """The main event both entries are programme items of, if they share one: two items of one
+    market in the same slot are usually one act from two sources (shown to the merge model)."""
 
 
 @dataclass
@@ -857,9 +860,18 @@ def apply(
     # stored events are checked too, so a topic added to excluded_topics later also removes
     # what is already in the calendar (cheap: one line per event for the merge model)
     unclassified = [e for e in open_events if e.kind is None or e.primary_tag == NARROW_TAG]
+    for pair in [*stored_pairs, *pairs]:
+        if pair.new.parent_id and pair.new.parent_id == pair.old.parent_id:
+            pair.main = pool.get(pair.new.parent_id)
     args = ([*stored_pairs, *pairs], [*new_events, *open_events], [*new_events, *unclassified])
     groups = occasion_groups([*open_events, *new_events])
     decisions = decide(*args, groups) if groups else decide(*args)
+    for pair in [*stored_pairs, *pairs]:
+        verdict = "same event" if pair.number in decisions.same else "different"
+        _log(
+            f"tie-break {pair.number}: {pair.new.title.de!r} / {pair.old.title.de!r}"
+            f" ({pair.new.schedule.start_date}): {verdict}"
+        )
     alias: dict[str, str] = {}  # removed stored duplicate -> kept stored event
     for pair in [*clear_stored, *stored_pairs]:
         if pair.number and pair.number not in decisions.same:

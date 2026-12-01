@@ -177,7 +177,9 @@ python -m letsgau run --job events --dry-run --limit-places 3
   one call to the merge model (Haiku) per run; if that call fails, unclear
   pairs stay separate and nothing is reclassified. Only the crawl model removes
   entries as offers (`removed '…': not an event (offer)`): it read the source,
-  the merge model sees one line per event.
+  the merge model sees one line per event. Each unclear pair is logged with the
+  model's answer (`tie-break N: 'A' / 'B' (date): same event|different`); a pair of two
+  programme items of the same main event names that event in the prompt.
   The same call groups acts of one occasion: entries at the same named venue on the
   same day (e.g. a youth centre announcing each band of its anniversary in a post of
   its own) are shown to the model; for the ones it calls one occasion, the merge adds a
