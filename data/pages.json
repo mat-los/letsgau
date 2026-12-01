@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T14:43:49Z",
+  "updated_at": "2026-12-01T15:07:04Z",
   "pages": {
     "https://www.schongau.de/veranstaltungen": {
       "mode": "agent",
@@ -2674,28 +2674,66 @@
     "https://www.evangelische-termine.de/veranstaltungen?vid=1940": {
       "mode": "text",
       "reason": "",
-      "sha256": "b40acda19d3060afa5fc783e619c35f9fb7fb952b4c7b1d71c536045d3b90ab3",
+      "sha256": "0aaafa6ad87e409dd24618a1aa56cebdda7ed4c9f51c2bdb75efd8a538b6d98e",
       "version": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-12-01",
       "last_changed": "2026-12-01",
-      "events": [],
-      "seen": [
+      "events": [
         {
-          "id": "2026-12-01-seniorentreff-ein-wuerdevoller-abschied-peiting",
+          "ref": "e1",
+          "parent_ref": null,
+          "title": {
+            "de": "Irische Weihnacht – Besinnliches und Beschwingliches zur Weihnachtszeit",
+            "en": "Irish Christmas – Reflective and Lively Music for Christmastime"
+          },
+          "description": {
+            "de": "Konzert in der Dreifaltigkeitskirche mit besinnlicher und beschwingter Musik zur Weihnachtszeit.",
+            "en": "Concert in the Dreifaltigkeitskirche with contemplative and lively music for the Christmas season."
+          },
+          "venue": {
+            "name": "Dreifaltigkeitskirche Schongau",
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2026-12-17",
+            "end_date": "2026-12-17",
+            "start_time": "19:30",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "concert",
+          "tags": [
+            "concert",
+            "religion"
+          ],
           "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-          "kind": "event"
-        },
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
+              "primary": true
+            },
+            {
+              "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8330714.html?popup=3",
+              "primary": false
+            }
+          ]
+        }
+      ],
+      "seen": [
         {
           "id": "2026-12-01-kirchenkonzert-swing-im-advent-schongau",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-          "kind": "event"
+          "kind": "event",
+          "parent_ref": null
         },
         {
           "id": "2026-12-05-r-auszeit-mikro-pilgern-im-forchetwald",
@@ -2703,7 +2741,8 @@
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-          "kind": "event"
+          "kind": "event",
+          "parent_ref": null
         },
         {
           "id": "2026-12-05-cafe-kaffeekanne-kinderworkshop-peiting",
@@ -2711,7 +2750,8 @@
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-          "kind": "event"
+          "kind": "event",
+          "parent_ref": null
         },
         {
           "id": "2026-12-05-kirche-kunterbunt-cafe-kunterbunt-adventswerkstatt-schongau",
@@ -2719,7 +2759,8 @@
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-          "kind": "event"
+          "kind": "event",
+          "parent_ref": null
         },
         {
           "id": "2026-12-09-oekumenisches-bibelgespraech-peiting",
@@ -2727,7 +2768,8 @@
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-          "kind": "event"
+          "kind": "event",
+          "parent_ref": null
         },
         {
           "id": "2026-12-12-adventskonzert-mit-der-chorinitiative-peiting",
@@ -2735,7 +2777,8 @@
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-          "kind": "event"
+          "kind": "event",
+          "parent_ref": null
         },
         {
           "id": "2026-12-15-seniorentreff-weihnachtsfeier-mit-peiting",
@@ -2743,7 +2786,8 @@
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-          "kind": "event"
+          "kind": "event",
+          "parent_ref": null
         }
       ]
     },

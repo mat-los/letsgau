@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T14:44:38Z",
+  "updated_at": "2026-12-01T15:07:58Z",
   "events": [
     {
       "id": "2026-11-12-spielenachmittag-der-awo-schongau",
@@ -232,7 +232,7 @@
         "food-drink"
       ],
       "status": "scheduled",
-      "kind": "event",
+      "kind": "routine",
       "postponed_to": null,
       "sources": [
         {
@@ -2460,7 +2460,7 @@
     },
     {
       "id": "2026-12-05-alphornensemble-auf-dem-weihnachtsmarkt-schongau",
-      "parent_id": null,
+      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
         "de": "Alphornensemble auf dem Weihnachtsmarkt",
         "en": "Alphorn ensemble at the Christmas market"
@@ -2831,7 +2831,7 @@
     },
     {
       "id": "2026-12-05-jugendkapelle-auf-dem-weihnachtsmarkt-schongau",
-      "parent_id": null,
+      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
         "de": "Jugendkapelle auf dem Weihnachtsmarkt",
         "en": "Youth band at the Christmas market"
@@ -3705,7 +3705,7 @@
     },
     {
       "id": "2026-12-07-bigband-auf-dem-weihnachtsmarkt-schongau",
-      "parent_id": null,
+      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
         "de": "BigBand auf dem Weihnachtsmarkt",
         "en": "Big band at the Christmas market"
@@ -3844,7 +3844,7 @@
     },
     {
       "id": "2026-12-01-bergsteigerchor-mit-birklaender-blaeserensemble-schongau",
-      "parent_id": null,
+      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
         "de": "Bergsteigerchor mit Birkländer Bläserensemble",
         "en": "Bergsteigerchor with Birkländer Bläserensemble"
@@ -4608,7 +4608,7 @@
     },
     {
       "id": "2026-12-11-saxophonensemble-auf-dem-weihnachtsmarkt-schongau",
-      "parent_id": null,
+      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
         "de": "Saxophonensemble auf dem Weihnachtsmarkt",
         "en": "Saxophone ensemble at the Christmas market"
@@ -5614,7 +5614,7 @@
     },
     {
       "id": "2026-12-14-kinderchor-auf-dem-weihnachtsmarkt-schongau",
-      "parent_id": null,
+      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
         "de": "Kinderchor auf dem Weihnachtsmarkt",
         "en": "Children's choir at the Christmas market"
@@ -5974,7 +5974,8 @@
       },
       "primary_tag": "concert",
       "tags": [
-        "concert"
+        "concert",
+        "family-kids"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -5985,21 +5986,71 @@
           "primary": true,
           "first_seen": "2026-11-23",
           "last_seen": "2026-12-01"
+        },
+        {
+          "url": "https://musikschule-pfaffenwinkel.de/termine/?page=2",
+          "primary": false,
+          "first_seen": "2026-12-01",
+          "last_seen": "2026-12-01"
         }
       ],
       "first_seen": "2026-11-23",
       "last_verified": "2026-12-01"
     },
     {
+      "id": "2026-12-17-lebendiger-adventskalender-mitsingen-mit-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Lebendiger Adventskalender: Mitsingen mit Veeharfenensemble und Gitarrengruppen",
+        "en": "Living Advent Calendar: Sing-along with zither ensemble and guitar groups"
+      },
+      "description": {
+        "de": "Mitsingen mit Veeharfenensemble und Gitarrengruppen der Musikschule. Eintritt frei.",
+        "en": "Sing along with the music school's zither ensemble and guitar groups. Free."
+      },
+      "venue": {
+        "name": "Musikschule, Saal im 3. Stock",
+        "place": "Schongau",
+        "address": "Marienplatz 7, Schongau"
+      },
+      "schedule": {
+        "start_date": "2026-12-17",
+        "end_date": null,
+        "start_time": "18:00",
+        "end_time": "18:45",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "concert",
+      "tags": [
+        "concert",
+        "family-kids"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://musikschule-pfaffenwinkel.de/termine/?page=2",
+          "primary": true,
+          "first_seen": "2026-12-01",
+          "last_seen": "2026-12-01"
+        }
+      ],
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
       "id": "2026-12-17-irische-weihnacht-besinnliches-und-schongau",
       "parent_id": null,
       "title": {
-        "de": "Kirchenkonzert \"Irische Weihnacht\"",
-        "en": "Church concert \"Irish Christmas\""
+        "de": "Irische Weihnacht – Besinnliches und Beschwingliches zur Weihnachtszeit",
+        "en": "Irish Christmas – Reflective and Lively Music for Christmastime"
       },
       "description": {
-        "de": "Das irisch-bayrische Susan Coleman-Trio spielt weihnachtliche Lieder auf Englisch und Gälisch.",
-        "en": "The Irish-Bavarian Susan Coleman Trio plays Christmas songs in English and Gaelic."
+        "de": "Konzert in der Dreifaltigkeitskirche mit besinnlicher und beschwingter Musik zur Weihnachtszeit.",
+        "en": "Concert in the Dreifaltigkeitskirche with contemplative and lively music for the Christmas season."
       },
       "venue": {
         "name": "Dreifaltigkeitskirche Schongau",
@@ -6008,7 +6059,7 @@
       },
       "schedule": {
         "start_date": "2026-12-17",
-        "end_date": null,
+        "end_date": "2026-12-17",
         "start_time": "19:30",
         "end_time": null,
         "all_day": false,
@@ -6047,6 +6098,12 @@
           "primary": false,
           "first_seen": "2026-11-29",
           "last_seen": "2026-11-30"
+        },
+        {
+          "url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
+          "primary": false,
+          "first_seen": "2026-12-01",
+          "last_seen": "2026-12-01"
         }
       ],
       "first_seen": "2026-11-29",
@@ -6918,7 +6975,7 @@
           "url": "https://www.knappschaftskapelle.de/termine/",
           "primary": false,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-11-30"
+          "last_seen": "2026-12-01"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12",
@@ -6934,6 +6991,135 @@
         }
       ],
       "first_seen": "2026-11-13",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "2026-12-21-junge-kuenstler-in-concert-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Junge Künstler in Concert – Peiting",
+        "en": "Young Artists in Concert – Peiting"
+      },
+      "description": {
+        "de": "Schülerkonzert der Musikschule Pfaffenwinkel in der Alfons-Peter-Grundschule. Eintritt frei.",
+        "en": "Music school student concert at the Alfons-Peter primary school. Free."
+      },
+      "venue": {
+        "name": "Alfons-Peter-Grundschule",
+        "place": "Peiting",
+        "address": "Kampfgartenweg 18, Peiting"
+      },
+      "schedule": {
+        "start_date": "2026-12-21",
+        "end_date": null,
+        "start_time": "18:00",
+        "end_time": "19:30",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "concert",
+      "tags": [
+        "concert"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://musikschule-pfaffenwinkel.de/termine/?page=2",
+          "primary": true,
+          "first_seen": "2026-12-01",
+          "last_seen": "2026-12-01"
+        }
+      ],
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "2026-12-22-junge-kuenstler-in-concert-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Junge Künstler in Concert – Schongau",
+        "en": "Young Artists in Concert – Schongau"
+      },
+      "description": {
+        "de": "Schülerkonzert der Musikschule Pfaffenwinkel im Saal der Musikschule. Eintritt frei.",
+        "en": "Music school student concert in the school's hall. Free."
+      },
+      "venue": {
+        "name": "Musikschule, Saal im 3. Stock",
+        "place": "Schongau",
+        "address": "Marienplatz 7, Schongau"
+      },
+      "schedule": {
+        "start_date": "2026-12-22",
+        "end_date": null,
+        "start_time": "18:00",
+        "end_time": "19:30",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "concert",
+      "tags": [
+        "concert"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://musikschule-pfaffenwinkel.de/termine/?page=2",
+          "primary": true,
+          "first_seen": "2026-12-01",
+          "last_seen": "2026-12-01"
+        }
+      ],
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "2026-12-24-lebendiger-adventskalender-trompetenquartett-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Lebendiger Adventskalender: Trompetenquartett",
+        "en": "Living Advent Calendar: Trumpet Quartet"
+      },
+      "description": {
+        "de": "Kurzes Konzert eines Trompetenquartetts der Musikschule auf dem Marienplatz. Eintritt frei.",
+        "en": "Short concert by a music school trumpet quartet on Marienplatz. Free."
+      },
+      "venue": {
+        "name": "Marienplatz",
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-24",
+        "end_date": null,
+        "start_time": "12:00",
+        "end_time": "12:30",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "concert",
+      "tags": [
+        "concert"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://musikschule-pfaffenwinkel.de/termine/?page=2",
+          "primary": true,
+          "first_seen": "2026-12-01",
+          "last_seen": "2026-12-01"
+        }
+      ],
+      "first_seen": "2026-12-01",
       "last_verified": "2026-12-01"
     },
     {
