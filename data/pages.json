@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T11:24:04Z",
+  "updated_at": "2026-12-01T10:53:57Z",
   "pages": {
     "https://www.schongau.de/veranstaltungen": {
       "mode": "agent",
@@ -8,7 +8,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -19,7 +19,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -30,7 +30,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -41,7 +41,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -52,7 +52,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -63,7 +63,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -74,7 +74,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -85,7 +85,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -96,7 +96,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -107,7 +107,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -206,7 +206,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -217,7 +217,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -239,7 +239,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -250,7 +250,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -269,11 +269,11 @@
     "https://veranstaltungen.pfaffen-winkel.de/schongau/": {
       "mode": "text",
       "reason": "",
-      "sha256": "22dc834888ba3f24ec491734ad49d0a4495399fb555c4874ea3ebe7cc9d8ffba",
+      "sha256": "1b98f8a6b3907bd1ccbfdfae4b2a91e37a395ee2f08d7440695bc51c235b61ce",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
-      "last_changed": "2026-11-29",
+      "last_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
       "events": [
         {
           "ref": "e1",
@@ -283,8 +283,8 @@
             "en": "Weibsdeifi Market in Schongau (Saturday)"
           },
           "description": {
-            "de": "Second-Hand-Flohmarkt für und von Frauen in der Passage in der Münzstraße.",
-            "en": "Second-hand flea market by and for women in the passage on Münzstraße."
+            "de": "Second-Hand- und Flohmarkt von Frauen für Frauen in der Passage in der Münzstraße.",
+            "en": "Second-hand and flea market by women for women in the passage on Münzstraße."
           },
           "venue": {
             "name": "Weibsdeifi-Markt",
@@ -317,6 +317,64 @@
               "primary": false
             }
           ]
+        },
+        {
+          "ref": "e2",
+          "parent_ref": null,
+          "title": {
+            "de": "Kindertheater: Die verschwunde Taschenuhr",
+            "en": "Children's Theatre: The Vanished Pocket Watch"
+          },
+          "description": {
+            "de": "Die Kinder- und Jugendgruppe des Theaterstadls Schongau führt das Stück im Pfarrsaal auf.",
+            "en": "The children's and youth group of the Theaterstadl Schongau performs the play in the parish hall."
+          },
+          "venue": {
+            "name": "Pfarrsaal Pfarrei Verklärung Christi",
+            "place": "Schongau",
+            "address": "Schönlinderstr. 39, 86956 Schongau"
+          },
+          "schedule": {
+            "start_date": "2026-12-05",
+            "end_date": "2026-12-06",
+            "start_time": null,
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2026-12-05",
+              "2026-12-06"
+            ],
+            "opening_hours": [
+              {
+                "days": "2026-12-05,2026-12-06",
+                "from": "14:00",
+                "to": "14:00"
+              },
+              {
+                "days": "2026-12-05,2026-12-06",
+                "from": "16:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "primary_tag": "theatre-cinema",
+          "tags": [
+            "theatre-cinema",
+            "family-kids"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
+              "primary": true
+            },
+            {
+              "url": "http://veranstaltungen.pfaffen-winkel.de/schongau/kindertheaterdie-verschwunde-taschenuhr-e4d2ad38aca116baa79cf0b974ffc4c7c.html",
+              "primary": false
+            }
+          ]
         }
       ],
       "seen": [
@@ -330,6 +388,14 @@
         },
         {
           "id": "2026-11-13-wochenmarkt-schongau",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
+          "kind": "event"
+        },
+        {
+          "id": "2026-11-27-themenfuehrung-in-s-licht-gerueckt-schongau",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -367,14 +433,6 @@
           "start_time": null,
           "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
           "kind": "event"
-        },
-        {
-          "id": "2026-11-27-themenfuehrung-in-s-licht-gerueckt-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
-          "kind": "event"
         }
       ]
     },
@@ -384,7 +442,7 @@
       "sha256": "12143c3d50400e9c50b061850c4ba7184de82000af22bb555273b44704265d5f",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-30",
       "events": [
         {
@@ -535,7 +593,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-24",
       "events": [],
       "seen": []
@@ -546,7 +604,7 @@
       "sha256": "25f1d84314cf4b4983de036a332509dd792702925a7b8746dbbabbc9c0ef3468",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-23",
       "events": [],
       "seen": [
@@ -630,7 +688,7 @@
       "sha256": "94414ec96a0c7d076f280e3263b83807850dc058f26e768adec3fd469e37fcb5",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-29",
       "events": [
         {
@@ -759,7 +817,7 @@
       "sha256": "f86dd66b3eec9c7843b1ebc66121e1eda721f1ecaf0aea8edda61ca560a53a0e",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-26",
       "events": [],
       "seen": []
@@ -767,11 +825,11 @@
     "http://www.kolpingsfamilie-schongau.de/termine": {
       "mode": "text",
       "reason": "",
-      "sha256": "4c1ffaed806d342a994a4cc91091508beef92d68b15ef1a97c4889a75cdfda01",
+      "sha256": "c92c45167c542b57a5f95e5092629b71db59c4192b438479950438a989573901",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
-      "last_changed": "2026-11-19",
+      "last_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
       "events": [],
       "seen": [
         {
@@ -806,7 +864,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-14",
       "events": [],
       "seen": []
@@ -817,7 +875,7 @@
       "sha256": "d93dd5df139d4067a4e484fec9cc3fe582a5051d07581f4bf90ab046e7a542b1",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-30",
       "events": [],
       "seen": []
@@ -836,11 +894,11 @@
     "https://www.schongau-mammuts.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "f9bb7a1160d16fdca0a3865b2c8b36356e828c7243ab4ae4ac058aa9ede2f422",
+      "sha256": "5cd6113cc42f5f7fab44fa9faf63cce2ca266a776b34673f038defa2a0a72853",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
-      "last_changed": "2026-11-30",
+      "last_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
       "events": [],
       "seen": [
         {
@@ -864,102 +922,12 @@
     "https://www.schongau-evangelisch.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "c2043d56405733ecf72852963d7c07db91b5ca9163f1cb523c6435d649729c3c",
+      "sha256": "79e8247cec70a43ae9e00615c3d4a30e5a370b38e34d8ebd9eb663b81faea6f1",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
-      "last_changed": "2026-11-29",
-      "events": [
-        {
-          "ref": "e1",
-          "parent_ref": null,
-          "title": {
-            "de": "Kirchenkonzert \"Irische Weihnacht\"",
-            "en": "Church concert \"Irish Christmas\""
-          },
-          "description": {
-            "de": "Das irisch-bayrische Susan Coleman-Trio spielt weihnachtliche Lieder auf Englisch und Gälisch.",
-            "en": "The Irish-Bavarian Susan Coleman Trio plays Christmas songs in English and Gaelic."
-          },
-          "venue": {
-            "name": "Dreifaltigkeitskirche Schongau",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-17",
-            "end_date": null,
-            "start_time": "19:30",
-            "end_time": null,
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "concert",
-          "tags": [
-            "concert",
-            "religion"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.schongau-evangelisch.de/",
-              "primary": true
-            },
-            {
-              "url": "https://www.schongau-evangelisch.de/kirchenkonzert-irische-weihnacht",
-              "primary": false
-            }
-          ]
-        },
-        {
-          "ref": "e2",
-          "parent_ref": null,
-          "title": {
-            "de": "Gemeindenachmittag im Advent",
-            "en": "Parish afternoon in Advent"
-          },
-          "description": {
-            "de": "Adventsnachmittag mit Musik von Till Twardy und Schülerinnen, Kaffeetafel und besinnlichen Texten.",
-            "en": "Advent afternoon with music by Till Twardy and pupils, coffee and reflective texts."
-          },
-          "venue": {
-            "name": "Gemeindehaus Schongau",
-            "place": "Schongau",
-            "address": "Blumenstr. 5"
-          },
-          "schedule": {
-            "start_date": "2026-12-17",
-            "end_date": null,
-            "start_time": "15:00",
-            "end_time": null,
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "religion",
-          "tags": [
-            "religion",
-            "seniors",
-            "concert"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.schongau-evangelisch.de/",
-              "primary": true
-            },
-            {
-              "url": "https://www.schongau-evangelisch.de/gemeindenachmittag-im-advent",
-              "primary": false
-            }
-          ]
-        }
-      ],
+      "last_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
+      "events": [],
       "seen": [
         {
           "id": "2026-12-01-kirchenkonzert-swing-im-advent-schongau",
@@ -986,6 +954,22 @@
           "kind": "event"
         },
         {
+          "id": "2026-12-17-irische-weihnacht-besinnliches-und-schongau",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://www.schongau-evangelisch.de/",
+          "kind": "event"
+        },
+        {
+          "id": "2026-12-17-gemeindenachmittag-im-advent-schongau",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://www.schongau-evangelisch.de/",
+          "kind": "event"
+        },
+        {
           "id": "2027-01-30-r-auszeit-morgenrunde-im-forchetwald",
           "status": "scheduled",
           "start_date": "2026-12-05",
@@ -1001,7 +985,7 @@
       "sha256": "d0214d6629e4a8aad3671ff2dec498849dc025070b2bb0b36a5b804f2041bae5",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": [
@@ -1041,7 +1025,7 @@
       "sha256": "f38c52c734482b1b0fbb819b30798caf99bb7c71e6513febb7348949891cd25d",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-23",
       "events": [
         {
@@ -1185,7 +1169,7 @@
       "sha256": "f3881f8ecd1da5c0ae416e41b0f5c2c7b065e1cc84714e4705ca265b9799ccd8",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-30",
       "events": [],
       "seen": []
@@ -1196,7 +1180,7 @@
       "sha256": "75e46cd33a9c292f2cf7516c8ce61b7d702bde3e5c58e5c6a39b5a6c8a12b6cb",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": [
@@ -1222,7 +1206,7 @@
       "sha256": "8855166e7896fba192ecbe8f99551065d1b81c5fe1d9332496362983541719f8",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-26",
       "events": [
         {
@@ -1328,7 +1312,7 @@
       "sha256": "f33bd92827b0917e93a5c7f4aa845bf17948ca5b06d0bd9cee8bb5b914548982",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": [
@@ -1347,7 +1331,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-29",
       "events": [],
       "seen": []
@@ -1369,7 +1353,7 @@
       "sha256": "d45ddd6cbd8a91eb1d13b457a2e3230cad4131826c0c257d0379759231a849b0",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-30",
       "events": [],
       "seen": [
@@ -1421,11 +1405,11 @@
     "https://www.bayregio-wm.de/veranstaltungen/": {
       "mode": "text",
       "reason": "",
-      "sha256": "2072f5571d03463db7c53a00ea4e4970c4bcb5a4dbb272903f7b149bfb99a9d9",
+      "sha256": "9818e3f20fe20c8a5dd22b49680f72ada471e7bc94101522d5592241fcd11b65",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
-      "last_changed": "2026-11-30",
+      "last_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
       "events": [],
       "seen": [
         {
@@ -1444,7 +1428,7 @@
       "sha256": "49eb37c3966e68fad8789513905c88209067e6c67f3cd3e69c26605ad0b3e3bf",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": [
@@ -1463,7 +1447,7 @@
       "sha256": "ae05819ddd5e4554e0ec8408d2553e51f7e3e6cbf199e8715017f824d7534160",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-29",
       "events": [
         {
@@ -1573,7 +1557,7 @@
       "sha256": "613cf91b5f0a87f14dfd4e4c11233d75a496a802da09a25634b8aae6c6713884",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": [
@@ -1696,11 +1680,11 @@
     "https://meine-flohmarkt-termine.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "49a41156a4ae37b08c6b2673c27f443b8ed1638ddb36a088796e864f99043b54",
+      "sha256": "9eea9ff35ef271a614c19b0193d82d6d9b3b4f55042c61ffbbf3fd491e574d79",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
-      "last_changed": "2026-11-30",
+      "last_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
       "events": [],
       "seen": []
     },
@@ -1710,7 +1694,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -1765,7 +1749,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -1831,7 +1815,7 @@
       "sha256": "6fd9f67fc7473e3a9ca73ff767b3dd3ead6757f987cce9c27c41cc5e98078667",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-30",
       "events": [
         {
@@ -1993,7 +1977,7 @@
       "sha256": "ce4c1200b7a09af0e6b7594fdd953165ef36b1250b8d9d265bbdd5026b3f1d2f",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-30",
       "events": [
         {
@@ -2061,7 +2045,7 @@
       "sha256": "75b9c18f8c36b5ff540d3db62486d483334ae92dee32802031a46dbfdd92fe16",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-13",
       "events": [
         {
@@ -2189,7 +2173,7 @@
       "sha256": "3245b0bcff6cdd7a28776e73235d07afdad975160a1bee00cef73f9673ec7845",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-29",
       "events": [],
       "seen": [
@@ -2233,7 +2217,7 @@
       "sha256": "265f19784666d827becef88517a33a03c6812adea006eb08cbf0690176a17b5f",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-26",
       "events": [
         {
@@ -2322,7 +2306,7 @@
       "sha256": "710946cb7076cb094936848fd6edb1ff5d8131f41638504dff912c5b8a11e52a",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-29",
       "events": [],
       "seen": [
@@ -2492,7 +2476,7 @@
       "sha256": "10db03f05c9f1f0b8844270fb59c947bb1583c40431a21043e2c9833ae7b67ca",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-29",
       "events": [],
       "seen": [
@@ -2567,7 +2551,7 @@
       "sha256": "dfb885386b28b4d3ed96c7aae6321f8ddba919f298d6a750d7f64bc625971b56",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-30",
       "events": [],
       "seen": [
@@ -2603,7 +2587,7 @@
       "sha256": "25e811369ab271dabf6fbd4dc326de565a6a77288d96ddde80fd18eed1f68378",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-30",
       "events": [],
       "seen": []
@@ -2614,7 +2598,7 @@
       "sha256": "bfc8acdea05794890a57e1d7f34ad3fcdde14b105768fd020eefc67cf4a84459",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-30",
       "events": [],
       "seen": [
@@ -2682,7 +2666,7 @@
       "sha256": "16f93c228a602924f05eb7c1c505462960c4db8562ff8a973be29a7861e18587",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-30",
       "events": [],
       "seen": []
@@ -2693,7 +2677,7 @@
       "sha256": "b535497f83a1a76668371804267a0e7d66a6a99774349fe277c6709867e11427",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-30",
       "events": [
         {
@@ -2861,7 +2845,7 @@
       "sha256": "eac6decb00de7b925df7689aca7b0813c33688c531c5d0be353de0d11da956db",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-26",
       "events": [],
       "seen": []
@@ -2894,7 +2878,7 @@
       "sha256": "d07713f457cb88de2f0550a2f6bc6dd65ca5b926ee97c86e0f1c772a9e119bc9",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-30",
       "events": [],
       "seen": [
@@ -2922,30 +2906,13 @@
     "https://www.herzogsaegmuehle.de/einkehren": {
       "mode": "text",
       "reason": "",
-      "sha256": "a9e4e20801d8e27b2053e6a904a80354b8492124f03034316c746af21496939a",
+      "sha256": "7879ec31058d79f69d1b225fea507a8c5811b994776ffb557fdd01f3972e0466",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
-      "last_changed": "2026-11-30",
+      "last_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
       "events": [],
-      "seen": [
-        {
-          "id": "2027-02-12-burgerabend-im-cafe-und-wirtshaus-herzog-herzogsaegmuehle",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.herzogsaegmuehle.de/einkehren",
-          "kind": "offer"
-        },
-        {
-          "id": "2027-02-16-halbes-hendl-im-cafe-und-wirtshaus-herzog-herzogsaegmuehle",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.herzogsaegmuehle.de/einkehren",
-          "kind": "offer"
-        }
-      ]
+      "seen": []
     },
     "https://www.herzogsaegmuehle.de/erleben/veranstaltungen/weihnachtsmarkt": {
       "mode": "agent",
@@ -2953,7 +2920,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-30",
       "events": [],
       "seen": []
@@ -3008,7 +2975,7 @@
       "sha256": "e5e2fbe04228b4ac62b39012e9a4ebb0060f78681d83c4e49f34ba204f6b2f73",
       "version": 1,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "last_changed": "2026-11-30",
       "events": [
         {
@@ -3109,11 +3076,11 @@
     "https://feuerwehr-peiting.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "04454a927bd99ae4c075dcac2106600af355dc63bc2a6a2691bbe073db97a616",
+      "sha256": "870485161d9fcfc3b04fc5530106a1426c184d54d91f4f30d748562ff951ad84",
       "version": 1,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-30",
-      "last_changed": "2026-11-30",
+      "last_seen": "2026-12-01",
+      "last_changed": "2026-12-01",
       "events": [],
       "seen": []
     },
