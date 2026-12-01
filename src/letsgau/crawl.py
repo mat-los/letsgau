@@ -517,6 +517,34 @@ def to_event(
     )
 
 
+def main_events(known: Iterable[Event], today: date, until: date) -> list[Event]:
+    """Known multi-day events (a Christmas market, a festival week) between ``today`` and
+    ``until``: the crawl may make an act it finds on another source ("Kinderchor auf dem
+    Weihnachtsmarkt" in a music school's calendar) a programme item of one (``parent_ref``)."""
+    return [
+        e
+        for e in known
+        if e.parent_id is None
+        and (e.schedule.dates or e.schedule.last_date != e.schedule.start_date)
+        and e.kind in (None, EventKind.EVENT)
+        and e.status is EventStatus.SCHEDULED
+        and e.schedule.start_date <= until
+        and e.schedule.last_date >= today
+    ]
+
+
+def _known_parent(cand: Candidate, main: Event, places: PlaceIndex) -> bool:
+    """A known main event fits an act if the act is on one of its days and in its place (or
+    names no place)."""
+    days = merge.all_days(main.schedule)
+    if len(days) < 2 or main.parent_id is not None:
+        return False
+    if cand.schedule.start_date not in days or cand.schedule.last_date not in days:
+        return False
+    place = places.resolve(cand.venue.place)
+    return place is None or place == main.venue.place
+
+
 def events_from_answer(
     data: dict[str, Any],
     *,
@@ -524,8 +552,11 @@ def events_from_answer(
     places: PlaceIndex,
     blocked: Sequence[str],
     today: date,
+    mains: Mapping[str, Event] | None = None,
 ) -> tuple[list[Event], list[Rejected]]:
-    """Validate all candidates of one answer; parents are resolved before children."""
+    """Validate all candidates of one answer; parents are resolved before children. A
+    ``parent_ref`` may also name a known main event (``mains``, see :func:`main_events`); it is
+    kept only if the act fits that event's days and place."""
     raw = data.get("events") or []
     candidates: list[Candidate] = []
     rejected: list[Rejected] = []
@@ -545,6 +576,11 @@ def events_from_answer(
     ordered = sorted(candidates, key=lambda c: c.parent_ref is not None)
     for cand in ordered:
         parent = by_ref.get(cand.parent_ref) if cand.parent_ref else None
+        known_main = (mains or {}).get(cand.parent_ref or "") if parent is None else None
+        if known_main is not None and _known_parent(cand, known_main, places):
+            parent = known_main
+            if not cand.venue.name:  # "Weihnachtsmarkt Schongau (Auftritt …)": the market's venue
+                cand = cand.model_copy(update={"venue": known_main.venue})
         try:
             event = to_event(
                 cand, config=config, places=places, blocked=blocked, today=today, parent=parent
@@ -952,6 +988,7 @@ def render_prompt(
         ),
         later_events=[e for e in batch.known if deep_end < e.schedule.start_date <= window_end],
         known_events=known_for(call, batch),
+        main_events=main_events(batch.known, today, window_end),
         sources=call.sources,
         covered_sources=[w.url for w in batch.whitelist]
         + [s.url for s in batch.sources]
@@ -1354,7 +1391,12 @@ def crawl(
             report.notes = "\n".join(filter(None, [report.notes, prefix + note]))
         usage = usage.add(result.usage)
         found, rejected = events_from_answer(
-            result.data, config=config, places=index, blocked=blocked, today=today
+            result.data,
+            config=config,
+            places=index,
+            blocked=blocked,
+            today=today,
+            mains={e.id: e for e in batch.known},
         )
         again, unknown = seen_events(
             result.data.get("known_seen") or [],
@@ -1452,7 +1494,12 @@ def _add_items(
     """Validate raw event candidates and known events found again (fresh or cached) and add
     them to ``events``."""
     found, rejected = events_from_answer(
-        {"events": list(items)}, config=config, places=index, blocked=blocked, today=today
+        {"events": list(items)},
+        config=config,
+        places=index,
+        blocked=blocked,
+        today=today,
+        mains=known,
     )
     again, unknown = seen_events(seen, known or {}, config=config, blocked=blocked, today=today)
     found += again
