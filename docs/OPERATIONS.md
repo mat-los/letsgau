@@ -172,7 +172,8 @@ python -m letsgau run --job events --dry-run --limit-places 3
   prints its summary): `merge: N new, N updated (N by similarity), N cancelled,
   N postponed, N excluded by topic, N past deleted, N retagged`.
   Unclear duplicates, the topic check of new events and the classification of
-  new events and of stored events without a `kind` (kind, primary tag) cost
+  new events, of stored events without a `kind` and of stored events with the
+  primary tag `seniors` (kind, primary tag; a demoted `seniors` is dropped) cost
   one call to the merge model (Haiku) per run; if that call fails, unclear
   pairs stay separate and nothing is reclassified. Only the crawl model removes
   entries as offers (`removed '…': not an event (offer)`): it read the source,
