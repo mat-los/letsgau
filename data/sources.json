@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T17:03:29Z",
+  "updated_at": "2026-12-01T19:01:26Z",
   "sources": [
     {
       "url": "https://www.ab-ins-schwimmbad.de/Schongau/Hallenbad-Plantsch.html",
@@ -17,6 +17,28 @@
       "note": "Directory listing only, mentions Kino/Vollmondsauna but no dates; use plantsch.de instead.",
       "first_seen": "2026-11-12",
       "last_checked": "2026-11-12",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://aktuell.meinestadt.de/peiting",
+      "domain": "aktuell.meinestadt.de",
+      "name": "meinestadt.de Peiting Nachrichten & Termine",
+      "kind": "calendar",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 3,
+      "update_frequency": "weekly",
+      "note": "News feed with municipal notices; a few dated events (Marktgemeinderat 08.12.2026, Weihnachtslieder singen 09.12.2026, Kinderkino) as text, mostly official notices.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -91,6 +113,28 @@
       "empty_since": null
     },
     {
+      "url": "https://www.alpakas-saliterhof.de/",
+      "domain": "alpakas-saliterhof.de",
+      "name": "Alpakas Saliterhof Peiting",
+      "kind": "venue",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 2,
+      "update_frequency": "rare",
+      "note": "Farm with alpaca walks and tours bookable by phone; no dated event calendar.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
       "url": "https://www.alpenverein-schongau.de/programm/veranstaltungen",
       "domain": "alpenverein-schongau.de",
       "name": "DAV Sektion Schongau – Veranstaltungen",
@@ -127,6 +171,28 @@
       "note": "Mostly news and reports; also has Tourismus and Branchenbuch sections, no event calendar",
       "first_seen": "2026-11-12",
       "last_checked": "2026-11-12",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://www.altenstadt-obb.de/fileadmin/Gemeinden/Altenstadt/Gemeinde/Vereine/Veteranenverein_Altenstadt_2022.pdf",
+      "domain": "altenstadt-obb.de",
+      "name": "Veteranenverein Altenstadt (PDF 2022)",
+      "kind": "club",
+      "places": [
+        "Altenstadt"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "rare",
+      "note": "Old 2022 PDF club profile, not opened; no event list expected.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -359,18 +425,19 @@
     {
       "url": "https://www.altenstadt-obb.de/vereine/tsv-schwabniederhofen/aktuelles",
       "domain": "altenstadt-obb.de",
-      "name": "TSV Schwabniederhofen (Gemeindeseite)",
+      "name": "TSV Schwabniederhofen – Aktuelles",
       "kind": "club",
       "places": [
+        "Altenstadt",
         "Schwabniederhofen"
       ],
       "origin": "discovery",
       "status": "active",
       "rating": 1,
       "update_frequency": "rare",
-      "note": "Aktuelles page empty.",
+      "note": "News section empty, only a phone number and address.",
       "first_seen": "2026-11-16",
-      "last_checked": "2026-11-16",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -393,6 +460,28 @@
       "note": "No events visible; Aktuelles section not read.",
       "first_seen": "2026-11-12",
       "last_checked": "2026-11-12",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://www.altenstadt-obb.de/vereine/verbaende/frauenbund-schwabniederhofen",
+      "domain": "altenstadt-obb.de",
+      "name": "Frauenbund Schwabniederhofen (Gemeinde-Unterseite)",
+      "kind": "club",
+      "places": [
+        "Altenstadt"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "rare",
+      "note": "Only the board and contact details; the 'Termine' menu link showed no content.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -1149,6 +1238,28 @@
       "empty_since": null
     },
     {
+      "url": "https://www.dasoertliche.de/Themen/Lokale/Peiting.html",
+      "domain": "dasoertliche.de",
+      "name": "Das Örtliche Lokale Peiting",
+      "kind": "other",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "unknown",
+      "note": "Business directory only, no events.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
       "url": "https://dav-peiting.de",
       "domain": "dav-peiting.de",
       "name": "Deutscher Alpenverein Sektion Peiting",
@@ -1369,6 +1480,50 @@
       "empty_since": null
     },
     {
+      "url": "https://www.erzbistum-muenchen.de/cms-media/media-73933120.pdf",
+      "domain": "erzbistum-muenchen.de",
+      "name": "Pfarrbrief Pfarrverband Peiting-Hohenpeißenberg Dez 2025/Jan 2026",
+      "kind": "other",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 2,
+      "update_frequency": "monthly",
+      "note": "Monthly PDF Pfarrbriefe/Gottesdienstordnung with senior afternoons, KAB, KDFB; PDFs are hard to crawl, new URL each month.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://www.erzbistum-muenchen.de/cms-media/media-75183420.pdf",
+      "domain": "erzbistum-muenchen.de",
+      "name": "Wallfahrtskirche Hohenpeißenberg Gottesdienste und Konzerte Apr–Dez 2026",
+      "kind": "other",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 2,
+      "update_frequency": "rare",
+      "note": "PDF programme of the Pfarrverband; Hohenpeißenberg site, mostly outside Peiting.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
       "url": "https://www.erzbistum-muenchen.de/pv-peiting-hohenpeissenberg",
       "domain": "erzbistum-muenchen.de",
       "name": "Pfarrverband Peiting-Hohenpeißenberg (erzbistum-muenchen.de)",
@@ -1473,6 +1628,28 @@
       "note": "Generic template pages showing unrelated events from other cities.",
       "first_seen": "2026-11-13",
       "last_checked": "2026-11-13",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://www.eventbrite.co.uk/d/germany--schongau/all-events/",
+      "domain": "eventbrite.co.uk",
+      "name": "Eventbrite Schongau (UK mirror)",
+      "kind": "calendar",
+      "places": [
+        "Schongau"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "unknown",
+      "note": "Mirror of already known Eventbrite page, almost no local events.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -1989,6 +2166,28 @@
       "empty_since": null
     },
     {
+      "url": "https://www.festivalsindeutschland.de/festival/festlicher-sommer-wies-steingaden",
+      "domain": "festivalsindeutschland.de",
+      "name": "Festlicher Sommer in der Wies (festivalsindeutschland)",
+      "kind": "calendar",
+      "places": [
+        "Schongau"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 2,
+      "update_frequency": "rare",
+      "note": "Concerts are in the Wieskirche (Steingaden), not in the municipalities; the Chor der Stadt Schongau takes part. Only the season range 17 May–20 Dec 2026 and the finale on 20 Dec were seen.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
       "url": "https://www.festivalsindeutschland.de/festival/lechgau-trachtenfest-hohenfurch",
       "domain": "festivalsindeutschland.de",
       "name": "festivalsindeutschland Lechgau-Trachtenfest",
@@ -2430,6 +2629,29 @@
       "empty_since": null
     },
     {
+      "url": "https://giggle.tips/hosts/zursaegemuehle",
+      "domain": "giggle.tips",
+      "name": "giggle.tips – Zur Sägemühle",
+      "kind": "venue",
+      "places": [
+        "Herzogsägmühle",
+        "Hohenfurch"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "unknown",
+      "note": "Location not stated, probably an unrelated 'Sägemühle' venue, not Herzogsägmühle; do not use.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
       "url": "https://www.golocal.de/schongau/reviews/shopping/",
       "domain": "golocal.de",
       "name": "golocal Schongau",
@@ -2444,6 +2666,28 @@
       "note": "Business review directory, no events.",
       "first_seen": "2026-11-12",
       "last_checked": "2026-11-12",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://gruene-weilheim-schongau.de/gruene-vor-ort/ortsverband-peiting/",
+      "domain": "gruene-weilheim-schongau.de",
+      "name": "Grüne Ortsverband Peiting",
+      "kind": "club",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 2,
+      "update_frequency": "rare",
+      "note": "Only a recurring Friday 17:00 Lauftreff; Termine sections empty.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -2510,6 +2754,28 @@
       "note": "Only statutes; no public events.",
       "first_seen": "2026-11-12",
       "last_checked": "2026-11-12",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://herzogsaegmuehle.de/fileadmin/PDF/Aktuelles/Veranstaltungen/2024/Hoagart/Musikantentreffen_5-24.pdf",
+      "domain": "herzogsaegmuehle.de",
+      "name": "Musikantentreffen Café und Wirtshaus Herzog (Flyer 2024)",
+      "kind": "venue",
+      "places": [
+        "Herzogsägmühle"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "rare",
+      "note": "Outdated PDF flyer from May 2024; shows only that the Wirtshaus hosts music evenings.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -2643,6 +2909,28 @@
       "note": "Poster PDF for the July 2026 concert, already past; check the events page for the 2027 edition (24.07.2027).",
       "first_seen": "2026-11-16",
       "last_checked": "2026-11-16",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://www.herzogsaegmuehle.de/fileadmin/Diakoniedorf/PDFs/Leben_im_Dorf/Aktuelles/Neuigkeiten/2024/Neuigkeiten-aus-Hzg_1-24.pdf",
+      "domain": "herzogsaegmuehle.de",
+      "name": "Neuigkeiten aus Herzogsägmühle (PDF newsletter)",
+      "kind": "municipality",
+      "places": [
+        "Herzogsägmühle"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "rare",
+      "note": "2024 issue of the village newsletter, outdated. Check the aktuelles page for newer issues.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -4223,6 +4511,28 @@
       "empty_since": null
     },
     {
+      "url": "https://livemusicnow-muenchen.de/?p=113240",
+      "domain": "livemusicnow-muenchen.de",
+      "name": "livemusicnow-muenchen: Herzogsägmühle concert",
+      "kind": "calendar",
+      "places": [
+        "Herzogsägmühle"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "rare",
+      "note": "Single old concert entry (Johanniter summer camp); not a usable ongoing source.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
       "url": "https://loewenhof.bar",
       "domain": "loewenhof.bar",
       "name": "Bar Löwenhof Schongau",
@@ -4281,6 +4591,29 @@
       "note": "Only opening hours (Mo-Fr 9-18, Sa 9-13), no events; the museum is at the Vatter V1 factory outlet.",
       "first_seen": "2026-11-13",
       "last_checked": "2026-11-13",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://maps.adac.de/show/schongauer-land",
+      "domain": "maps.adac.de",
+      "name": "ADAC Maps Schongauer Land",
+      "kind": "other",
+      "places": [
+        "Altenstadt",
+        "Schongau"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "rare",
+      "note": "POI map, no events.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -4666,6 +4999,28 @@
       "empty_since": null
     },
     {
+      "url": "https://www.mvv-muenchen.de/freizeitideen/ausflugsziele-in-den-landkreisen-des-muenchner-verkehrsverbunds/mvv-christkindlmarkttour",
+      "domain": "mvv-muenchen.de",
+      "name": "MVV Christkindlmarkttour (German page)",
+      "kind": "other",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 2,
+      "update_frequency": "rare",
+      "note": "Annual list with Peiting Weihnachtsmarkt at Rathausplatz/Hauptplatz 2, 27.-29.11.26; the English version is known and shows 2025.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
       "url": "https://www.negele-zeus.de",
       "domain": "negele-zeus.de",
       "name": "Hotel Negele / Restaurant Zeus",
@@ -4732,6 +5087,28 @@
       "empty_since": "2026-11-16"
     },
     {
+      "url": "https://www.oberland.de/magazin/kultur/christkindlmaerkte-im-oberland",
+      "domain": "oberland.de",
+      "name": "Oberland.de Christkindl- und Weihnachtsmärkte im Oberland",
+      "kind": "press",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 3,
+      "update_frequency": "rare",
+      "note": "Lists the Peiting Weihnachtsmarkt (Hauptplatz, 27.-29.11.2026) among regional markets; useful once a year only.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
       "url": "http://www.obstundgartenbauverein-peiting.de/",
       "domain": "obstundgartenbauverein-peiting.de",
       "name": "Obst- und Gartenbauverein Peiting",
@@ -4746,6 +5123,28 @@
       "note": "Page returned empty.",
       "first_seen": "2026-11-13",
       "last_checked": "2026-11-13",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://www.oedp-weilheim-schongau.de/partei/ortsverband-peiting/",
+      "domain": "oedp-weilheim-schongau.de",
+      "name": "ÖDP Ortsverband Peiting",
+      "kind": "club",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "rare",
+      "note": "oedp-peiting.de redirects here; no dated events visible.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -5106,6 +5505,28 @@
       "empty_since": null
     },
     {
+      "url": "https://www.peiting.de/en/tourismus/tourist-information/pfaffenwinkel/",
+      "domain": "peiting.de",
+      "name": "Peiting tourism – Pfaffenwinkel info",
+      "kind": "other",
+      "places": [
+        "Schongau"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 2,
+      "update_frequency": "rare",
+      "note": "General regional tourism info page, no event list.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
       "url": "https://www.peiting.de/freizeit/sport-und-freizeitinformationen/veranstaltungshalle/",
       "domain": "peiting.de",
       "name": "Schloßberghalle Peiting – Veranstaltungshalle",
@@ -5327,20 +5748,66 @@
       "empty_since": null
     },
     {
+      "url": "https://www.peiting.de/wp-content/uploads/2023/07/Ferienprogramm_Peiting_2023.pdf",
+      "domain": "peiting.de",
+      "name": "Ferienprogramm Peiting 2023",
+      "kind": "municipality",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "rare",
+      "note": "Outdated 2023 holiday programme PDF; check peiting.de for the current year's edition.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://www.peiting.de/wp-content/uploads/2025/07/Buergerversammlung-2025-Infobroschuere-pdfa.pdf",
+      "domain": "peiting.de",
+      "name": "Peiting Bürgerversammlung 2025 brochure",
+      "kind": "municipality",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "rare",
+      "note": "PDF about municipal topics, no event dates.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
       "url": "https://www.peiting.de/wp-content/uploads/2026/02/Landurlaub-im-Pfaffenwinel-2026-online.pdf",
       "domain": "peiting.de",
-      "name": "Landurlaub im Pfaffenwinkel 2026 (Brochure)",
+      "name": "Landurlaub im Pfaffenwinkel 2026 (Brochure PDF)",
       "kind": "other",
       "places": [
+        "Herzogsägmühle",
+        "Hohenfurch",
         "Peiting"
       ],
       "origin": "discovery",
       "status": "active",
       "rating": 2,
       "update_frequency": "rare",
-      "note": "Yearly PDF with a Veranstaltungen 2026 section (p. 56), with only the larger annual events.",
+      "note": "Annual tourism brochure with a 'Veranstaltungen 2026' section on p. 56. Mostly big annual events, PDF only, and the year is nearly over.",
       "first_seen": "2026-11-13",
-      "last_checked": "2026-11-13",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -5680,6 +6147,29 @@
       "empty_since": null
     },
     {
+      "url": "https://rausgegangen.de/en/locations/liebe-zur-kultur-westtorhalle-seit-1995",
+      "domain": "rausgegangen.de",
+      "name": "rausgegangen Westtorhalle",
+      "kind": "calendar",
+      "places": [
+        "Peiting",
+        "Schwabniederhofen"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "weekly",
+      "note": "Venue is in Seehausen am Staffelsee, not Peiting; Bandsintown wrongly files it under Peiting.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
       "url": "https://www.rc72-peiting.de/termine/",
       "domain": "rc72-peiting.de",
       "name": "RC 72 Peiting (Radsport) – Termine",
@@ -5816,18 +6306,18 @@
     {
       "url": "https://www.regioactive.de/gastronomie/brunch-im-brauhaus-an-mariae-himmelfahrt-schongau-schongauer-2026-08-15-wy0CGFmrj9",
       "domain": "regioactive.de",
-      "name": "Regioactive Brunch Brauhaus (Kulturteam Oberland)",
+      "name": "regioactive Brauhaus Brunch",
       "kind": "calendar",
       "places": [
         "Schongau"
       ],
       "origin": "discovery",
       "status": "active",
-      "rating": 2,
+      "rating": 1,
       "update_frequency": "unknown",
-      "note": "Single past event listing (Aug 2026) by Kulturteam Oberland e.V., which has no website of its own.",
+      "note": "Past event (August 2026); already known.",
       "first_seen": "2026-11-12",
-      "last_checked": "2026-11-13",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -7404,6 +7894,50 @@
       "empty_since": null
     },
     {
+      "url": "https://www.sonntagsblatt.de/sites/default/files/media/dokument/2026-10/Evangelische%20Gottesdienste%20in%20Bayern%20-11.%20bis%2017.%20Oktober.pdf",
+      "domain": "sonntagsblatt.de",
+      "name": "Sonntagsblatt: Evangelische Gottesdienste in Bayern (weekly PDF)",
+      "kind": "other",
+      "places": [
+        "Herzogsägmühle"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 2,
+      "update_frequency": "weekly",
+      "note": "Weekly PDF of all Protestant services in Bavaria. It may list Martinskirche Herzogsägmühle, but it is huge and hard to parse. The evangelische-termine source already covers it.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "http://www.spdpeiting.de",
+      "domain": "spdpeiting.de",
+      "name": "SPD Ortsverein Peiting",
+      "kind": "club",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 2,
+      "update_frequency": "rare",
+      "note": "Mentions a Nachtflohmarkt on 18.07.2026 (past); otherwise party news.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
       "url": "https://www.spin.de/events/location-show?id=36656",
       "domain": "spin.de",
       "name": "spin.de – Ballenhaus Schongau",
@@ -7758,6 +8292,28 @@
       "empty_since": null
     },
     {
+      "url": "https://www.swipein.restaurant/en/place/peiting/category/bar",
+      "domain": "swipein.restaurant",
+      "name": "swipein Bars in Peiting",
+      "kind": "other",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "unknown",
+      "note": "Auto-generated venue directory, no events; useful only for bar names (Xaver, Melody, Moon32).",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
       "url": "https://www.swipein.restaurant/en/place/schongau-weilheim-schongau/category/beer-garden",
       "domain": "swipein.restaurant",
       "name": "swipein Biergärten Schongau",
@@ -7914,18 +8470,41 @@
     {
       "url": "https://www.swipein.restaurant/en/restaurant/valentin-schwabniederhofen-altenstadt-bayern",
       "domain": "swipein.restaurant",
-      "name": "Restaurant Valentin Schwabniederhofen (SwipeIn listing)",
+      "name": "swipein Restaurant Valentin Schwabniederhofen",
       "kind": "other",
       "places": [
-        "Altenstadt"
+        "Altenstadt",
+        "Schwabniederhofen"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "unknown",
+      "note": "Generic listing of the only inn found in Schwabniederhofen, no events.",
+      "first_seen": "2026-11-13",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://tai-phuc.de/",
+      "domain": "tai-phuc.de",
+      "name": "TAI PHUC Peiting",
+      "kind": "venue",
+      "places": [
+        "Peiting"
       ],
       "origin": "discovery",
       "status": "active",
       "rating": 1,
       "update_frequency": "rare",
-      "note": "Directory entry only, no events.",
-      "first_seen": "2026-11-13",
-      "last_checked": "2026-11-13",
+      "note": "Restaurant site with menu only, no events, no Instagram link.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -8352,6 +8931,28 @@
       "empty_since": null
     },
     {
+      "url": "https://www.tsv-peiting.de/sparten/snowboard/",
+      "domain": "tsv-peiting.de",
+      "name": "TSV Peiting Snowboard",
+      "kind": "club",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "rare",
+      "note": "Only past trips; outings arranged via WhatsApp.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
       "url": "https://www.tsv-schongau.de/",
       "domain": "tsv-schongau.de",
       "name": "TSV Schongau 1863 – Aktuelles",
@@ -8432,6 +9033,28 @@
       "note": "Only links to Veranstaltungen, Hallenbelegungsplan; no events on front page.",
       "first_seen": "2026-11-13",
       "last_checked": "2026-11-13",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://www.uip-online.de",
+      "domain": "uip-online.de",
+      "name": "Umweltinitiative Pfaffenwinkel (UIP)",
+      "kind": "club",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 3,
+      "update_frequency": "monthly",
+      "note": "Lists public meetings as text (e.g. 8 Feb 2027, Zechenschenke Peiting) plus tree-planting actions; covers wider Pfaffenwinkel.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -8596,18 +9219,20 @@
     {
       "url": "https://veranstaltungen.meinestadt.de/schongau",
       "domain": "veranstaltungen.meinestadt.de",
-      "name": "meinestadt.de Schongau Veranstaltungen (start page)",
+      "name": "meinestadt.de Veranstaltungen Schongau",
       "kind": "calendar",
       "places": [
-        "Schongau"
+        "Peiting",
+        "Schongau",
+        "Schwabniederhofen"
       ],
       "origin": "discovery",
       "status": "active",
       "rating": 2,
-      "update_frequency": "unknown",
-      "note": "Same aggregator as the known sub-pages; mixes in nearby towns.",
+      "update_frequency": "weekly",
+      "note": "Lists Schongau/Buchloe/Kaufbeuren events, no Peiting events seen; only links to Peiting portal.",
       "first_seen": "2026-11-12",
-      "last_checked": "2026-11-12",
+      "last_checked": "2026-12-01",
       "hits": 29,
       "last_hit": "2026-12-01",
       "last_swept": "2026-12-01",
@@ -8618,18 +9243,19 @@
     {
       "url": "https://veranstaltungen.meinestadt.de/schongau/alle/alle",
       "domain": "veranstaltungen.meinestadt.de",
-      "name": "meinestadt.de Veranstaltungen Schongau",
+      "name": "meinestadt.de Veranstaltungen Schongau (Umgebung)",
       "kind": "calendar",
       "places": [
+        "Hohenfurch",
         "Schongau"
       ],
       "origin": "discovery",
       "status": "active",
       "rating": 2,
       "update_frequency": "weekly",
-      "note": "Current, but mostly events from the wider region (Kaufbeuren, Herrsching, Füssen); Schongau entries are rare and mostly copied from evangelische-termine.",
+      "note": "Current regional list (626 events, 'Mehr laden'), but no Hohenfurch or Herzogsägmühle entries on the page; only a link to the Hohenfurch page.",
       "first_seen": "2026-11-09",
-      "last_checked": "2026-11-09",
+      "last_checked": "2026-12-01",
       "hits": 28,
       "last_hit": "2026-12-01",
       "last_swept": "2026-12-01",
@@ -8674,6 +9300,28 @@
       "note": "Mostly nearby towns (Kaufbeuren, Murnau); only one Schongau event (Dine & Crime, Brauhaus, 11.12.2026) in the first 20 entries.",
       "first_seen": "2026-11-12",
       "last_checked": "2026-11-12",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://veranstaltungen.meinestadt.de/schongau/location-detail/8014847",
+      "domain": "veranstaltungen.meinestadt.de",
+      "name": "meinestadt.de Schongau Location-Detail",
+      "kind": "calendar",
+      "places": [
+        "Schongau"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 2,
+      "update_frequency": "unknown",
+      "note": "Single location page of an aggregator already covered by known meinestadt pages; not opened in detail.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -8991,6 +9639,28 @@
       "empty_since": null
     },
     {
+      "url": "https://www.weihnachtsmarkt-deutschland.de/peiting-weihnachtsmarkt.html",
+      "domain": "weihnachtsmarkt-deutschland.de",
+      "name": "weihnachtsmarkt-deutschland.de Peitinger Weihnachtsmarkt",
+      "kind": "calendar",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "rare",
+      "note": "Only the 2025 edition with opening times; outdated.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
       "url": "https://weihnachtsmarkt-heute.de/stadt/schongau/",
       "domain": "weihnachtsmarkt-heute.de",
       "name": "weihnachtsmarkt-heute.de – Schongau",
@@ -9027,6 +9697,28 @@
       "note": "Gives 4.–20.12.2026, Thu–Sun 16–21:30 on Marienplatz, but leftover Altenburg content; not verified by an official source.",
       "first_seen": "2026-11-09",
       "last_checked": "2026-11-09",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://weilheim-schongau.bund-naturschutz.de",
+      "domain": "weilheim-schongau.bund-naturschutz.de",
+      "name": "Bund Naturschutz Kreisgruppe WM-SOG (Ortsgruppe Peiting-Schongau)",
+      "kind": "club",
+      "places": [
+        "Peiting"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 2,
+      "update_frequency": "unknown",
+      "note": "Excursions announced two weeks ahead in press; Rundbriefe as PDF; not verified for current dates.",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
@@ -9536,6 +10228,29 @@
       "note": "Outdated 2016 holiday programme.",
       "first_seen": "2026-11-12",
       "last_checked": "2026-11-12",
+      "hits": 0,
+      "last_hit": null,
+      "last_swept": null,
+      "last_result": null,
+      "empty_runs": 0,
+      "empty_since": null
+    },
+    {
+      "url": "https://www.yumpu.com/de/document/view/70724767/altlandkreis-das-magazin-fur-den-westlichen-pfaffenwinkel-ausgabe-september-oktober-2025",
+      "domain": "yumpu.com",
+      "name": "Altlandkreis Magazin Sep/Okt 2025 (yumpu)",
+      "kind": "press",
+      "places": [
+        "Herzogsägmühle",
+        "Hohenfurch"
+      ],
+      "origin": "discovery",
+      "status": "active",
+      "rating": 1,
+      "update_frequency": "rare",
+      "note": "Old issue of the bimonthly regional magazine; outdated, only worth it for the current issue (already known: Mai/Juni 2026).",
+      "first_seen": "2026-12-01",
+      "last_checked": "2026-12-01",
       "hits": 0,
       "last_hit": null,
       "last_swept": null,
