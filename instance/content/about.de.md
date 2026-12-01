@@ -33,6 +33,11 @@ Eine KI durchsucht zweimal pro Woche öffentliche Webseiten von Gemeinden,
 Vereinen, Veranstaltungsorten und regionalen Kalendern und fasst die Termine kurz
 in eigenen Worten zusammen. Jede Veranstaltung verlinkt auf ihre Quelle.
 
+Eine Veranstaltung, die an mehreren Stellen angekündigt wird, erscheint nur einmal.
+Fällt sie aus, wird sie als abgesagt markiert; wird sie verschoben, steht sie am
+neuen Datum. Einmal im Monat sucht die KI außerdem nach neuen Vereinen und
+Veranstaltungsorten in der Gegend.
+
 **Instagram:** Viele Vereine, Cafés und Bars kündigen ihre Termine nur dort an.
 Deshalb liest die Seite auch die neuesten Beiträge von Instagram-Konten, die sie
 kennt: weil eine Webseite darauf verlinkt oder weil sie in unserer Liste stehen.

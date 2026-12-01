@@ -12,10 +12,11 @@ surest way to get your event into the calendar:
 2. **Mind two Instagram traps:** a collaboration post ("account A and account
    B") belongs only to the account named first, and only there can we read it.
    And we only look at the latest {{ instagram_posts }} posts of an account on each
-   run: if you post a lot, post the announcement again shortly before the event.
+   run, and none older than {{ instagram_max_age_days }} days: if you post a lot or
+   announce early, post the announcement again shortly before the event.
 3. **Write everything important as text:** the title, date, time, place and a
-   sentence or two about what it is. Not only on a poster or flyer image, because
-   the AI cannot read images reliably.
+   sentence or two about what it is. Not only on a poster or flyer image: the
+   site reads flyers only on some pages, and text is more reliable.
 4. **Publish early**, ideally at least a week before. The search runs twice a
    week, up to four weeks ahead.
 5. **A public calendar helps if it can be read:** also add the event to the event

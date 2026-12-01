@@ -11,8 +11,8 @@ kommt deine Veranstaltung am sichersten in den Kalender:
    erlauben nicht, ihre Seiten automatisch abzufragen. Steht eine Veranstaltung
    nur dort, fehlt sie hier.
 2. **Alles Wichtige als Text schreiben:** den Titel, Datum, Uhrzeit, Ort und ein,
-   zwei Sätze, worum es geht. Nicht nur auf einem Plakat oder Flyer-Bild, denn ein
-   Bild kann die KI nicht zuverlässig lesen.
+   zwei Sätze, worum es geht. Nicht nur auf einem Plakat oder Flyer-Bild: Flyer
+   liest die Seite nur auf manchen Seiten, und Text ist zuverlässiger.
 3. **Früh veröffentlichen**, am besten mindestens eine Woche vorher. Gesucht wird
    zweimal pro Woche, bis zu vier Wochen im Voraus.
 4. **Ein öffentlicher Kalender hilft, wenn man ihn lesen kann:** Trag die
