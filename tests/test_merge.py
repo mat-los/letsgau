@@ -923,6 +923,27 @@ def test_an_act_joins_the_multi_day_market_it_is_part_of() -> None:
     assert by_id[market.id].title.de == "Schongauer Weihnachtszauber"
 
 
+def test_an_act_without_venue_is_offered_with_the_market_of_its_place() -> None:
+    """Live case: "Weihnachtsmarkt Schongau (Auftritt Blaskapelle Hohenfurch)" from the band's
+    date list has no venue name, so it was never grouped with the Weihnachtszauber."""
+    market = at_marienplatz(ev("Schongauer Weihnachtszauber", "2026-12-04", end="2026-12-20"))
+    band_date = ev("Weihnachtsmarkt Schongau (Auftritt Blaskapelle Hohenfurch)", "2026-12-13")
+    elsewhere = ev("Konzert", "2026-12-13", "Peiting")
+    match = ev("EA Schongau – ERSC Amberg", "2026-12-13")  # no venue, but no shared word
+    groups = merge.occasion_groups([market, band_date, elsewhere, match])
+    assert [sorted(e.id for e in g) for g in groups] == [sorted([band_date.id, market.id])]
+
+    def decide(pairs: Any, events: Any, classify: Any = (), groups: Any = ()) -> Decisions:
+        texts = merge.LocalizedText(de="Weihnachtszauber", en="Christmas market")
+        return Decisions(occasions=[merge.Occasion([e.id for e in groups[0]], texts, texts)])
+
+    stored = EventsFile(updated_at="2026-11-10T00:00:00Z", events=[market])
+    by_id = {e.id: e for e in apply(stored, [band_date], decide=decide, today=DAY1).events}
+    assert by_id[band_date.id].parent_id == market.id
+    assert by_id[band_date.id].venue.name == "Marienplatz"  # the market's venue
+    assert merge.occasion_groups([market]) == []  # a market alone is no group
+
+
 def test_a_weekly_routine_is_no_occasion() -> None:
     market = at_marienplatz(ev("Wochenmarkt", "2026-12-04", end="2026-12-18", kind="routine"))
     act = at_marienplatz(ev("Kinderchor", "2026-12-11", time="17:00"))

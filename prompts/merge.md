@@ -90,7 +90,10 @@ acts) of the whole occasion in German ("title_de", "description_de") and English
 the main event of that occasion, include its id. A group can contain a multi-day event (marked
 "several days", e.g. a Christmas market or a festival week); an act that takes place as part of
 it ("Kinderchor auf dem Weihnachtsmarkt", a band on the festival stage) is one occasion with it:
-answer both ids, and the multi-day event stays the main event. Unrelated events at the same venue
+answer both ids, and the multi-day event stays the main event. An entry without a venue in the
+same place counts too if its title or description names that market or festival
+("Weihnachtsmarkt Schongau (Auftritt Blaskapelle)"); a sports match or another event that only
+happens on the same day is not part of it. Unrelated events at the same venue
 (a weekly market and an evening concert in the hall next to it, two separate film screenings) are
 not one occasion.
 Two entries that both describe the whole occasion (not single acts) are duplicates, not acts:

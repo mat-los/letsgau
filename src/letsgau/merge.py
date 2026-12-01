@@ -427,35 +427,55 @@ def _is_single_day(s: Schedule) -> bool:
     return not s.dates and s.last_date == s.start_date
 
 
+def _stems(event: Event, size: int = 6) -> set[str]:
+    """Word beginnings of the German title (``size`` letters), without the place name:
+    "Weihnachtsmarkt Schongau" and "Schongauer Weihnachtszauber" share "weihna"."""
+    place = event.venue.place.casefold()
+    words = re.findall(r"[^\W\d_]+", event.title.de.casefold())
+    return {w[:size] for w in words if len(w) >= size and not w.startswith(place[:size])}
+
+
 def occasion_groups(events: Iterable[Event]) -> list[list[Event]]:
     """Candidates for task 4: single-day events at the same named venue on the same day, plus
     a multi-day event at that venue on that day (a Christmas market, a festival week) that an
-    act may belong to ("Kinderchor auf dem Weihnachtsmarkt", found on another source). Groups
-    with at least one single-day event and two or more entries; programme items, routines,
-    courses and cancelled events are left out."""
+    act may belong to ("Kinderchor auf dem Weihnachtsmarkt", found on another source). A
+    single-day event without a venue name joins a multi-day event of its place on its day if
+    their titles share a word stem ("Weihnachtsmarkt Schongau (Auftritt Blaskapelle)" from a
+    band's date list and "Schongauer Weihnachtszauber"; not a hockey match). Groups have
+    at least one single-day event and two or more entries; programme items, routines, courses
+    and cancelled events are left out."""
     by_key: dict[tuple[date, str, str], list[Event]] = {}
+    nameless: dict[tuple[date, str], list[Event]] = {}
     spans: list[Event] = []
     for event in events:
         s = event.schedule
-        if (
-            event.parent_id
-            or not event.venue.name
-            or event.status in (EventStatus.CANCELLED, EventStatus.POSTPONED)
-        ):
+        if event.parent_id or event.status in (EventStatus.CANCELLED, EventStatus.POSTPONED):
             continue
         if not _is_single_day(s):
-            if event.kind in (None, EventKind.EVENT):
+            if event.venue.name and event.kind in (None, EventKind.EVENT):
                 spans.append(event)
             continue
-        key = (s.start_date, event.venue.place.casefold(), venue_key(event.venue.name))
-        by_key.setdefault(key, []).append(event)
+        place = event.venue.place.casefold()
+        if not event.venue.name:
+            nameless.setdefault((s.start_date, place), []).append(event)
+            continue
+        by_key.setdefault((s.start_date, place, venue_key(event.venue.name)), []).append(event)
     for span in spans:
         place, venue = span.venue.place.casefold(), venue_key(span.venue.name)
         for day in sorted(_all_days(span.schedule)):
+            stems = _stems(span)
+            acts = [a for a in nameless.get((day, place), []) if _stems(a) & stems]
             group = by_key.get((day, place, venue))
-            if group:
-                group.append(span)
-    return [group for group in by_key.values() if len(group) >= 2]
+            if group is None and not acts:
+                continue
+            group = by_key.setdefault((day, place, venue), [])
+            group.extend(a for a in acts if a not in group)
+            group.append(span)
+    return [
+        group
+        for group in by_key.values()
+        if len(group) >= 2 and any(_is_single_day(e.schedule) for e in group)
+    ]
 
 
 Decide = Callable[..., Decisions]
@@ -735,7 +755,8 @@ def group_occasion(events: dict[str, Event], occasion: Occasion) -> tuple[str, l
         events[main_id] = main
     items = [m for m in members if m.id != main.id]
     for m in items:
-        events[m.id] = m.model_copy(update={"parent_id": main.id})
+        venue = m.venue if m.venue.name else main.venue  # "Weihnachtsmarkt (Auftritt …)"
+        events[m.id] = m.model_copy(update={"parent_id": main.id, "venue": venue})
     return main.id, [m.id for m in items]
 
 
