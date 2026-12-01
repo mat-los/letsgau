@@ -384,6 +384,7 @@ def answer_schema(tag_ids: Sequence[str], files: Sequence[str] = ()) -> dict[str
             "start_time": _nullable({"type": "string"}),
             "source_url": _nullable({"type": "string"}),
             "kind": {"type": "string", "enum": ["event", "routine", "course", "offer"]},
+            "parent_ref": _nullable({"type": "string"}),
             **({"file": {"type": "string", "enum": list(files)}} if files else {}),
         }
     )
@@ -533,16 +534,19 @@ def main_events(known: Iterable[Event], today: date, until: date) -> list[Event]
     ]
 
 
-def _known_parent(cand: Candidate, main: Event, places: PlaceIndex) -> bool:
-    """A known main event fits an act if the act is on one of its days and in its place (or
-    names no place)."""
+def _fits_main(schedule: Schedule, place: str | None, main: Event) -> bool:
+    """A known main event fits an act if it is a multi-day main event and the act is on one of
+    its days and in its place (or names no place)."""
     days = merge.all_days(main.schedule)
     if len(days) < 2 or main.parent_id is not None:
         return False
-    if cand.schedule.start_date not in days or cand.schedule.last_date not in days:
+    if schedule.start_date not in days or schedule.last_date not in days:
         return False
-    place = places.resolve(cand.venue.place)
     return place is None or place == main.venue.place
+
+
+def _known_parent(cand: Candidate, main: Event, places: PlaceIndex) -> bool:
+    return _fits_main(cand.schedule, places.resolve(cand.venue.place), main)
 
 
 def events_from_answer(
@@ -611,7 +615,9 @@ def seen_events(
     today: date,
 ) -> tuple[list[Event], list[Rejected]]:
     """Known events the AI found again (``known_seen``: id plus what changed), as events with
-    the stored id, texts and tags, so the merge updates them without a full answer.
+    the stored id, texts and tags, so the merge updates them without a full answer. A
+    ``parent_ref`` naming a known multi-day event the act fits (see :func:`_fits_main`) makes
+    a stored standalone act its programme item.
 
     A known event whose title matches ``excluded_title_patterns`` is rejected: the merge
     removes it from storage, and a copy from here would add it again."""
@@ -648,10 +654,24 @@ def seen_events(
         if not url.startswith(("http://", "https://")) or is_blocked(url, blocked):
             url = next(src.url for src in event.sources if src.primary)
         kind = item.get("kind")
+        link: dict[str, Any] = {}
+        main = known.get(str(item.get("parent_ref") or ""))
+        schedule = s.model_copy(update=update)
+        if (
+            event.parent_id is None
+            and main is not None
+            and main.id != event.id
+            and _fits_main(schedule, event.venue.place, main)
+        ):
+            # an act stored as an event of its own, now linked to its known main event
+            link = {"parent_id": main.id}
+            if not event.venue.name:
+                link["venue"] = main.venue
         found.append(
             event.model_copy(
                 update={
-                    "schedule": s.model_copy(update=update),
+                    **link,
+                    "schedule": schedule,
                     "status": status,
                     "kind": EventKind(kind) if kind in EventKind._value2member_map_ else event.kind,
                     "sources": [

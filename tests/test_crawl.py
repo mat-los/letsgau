@@ -1275,3 +1275,37 @@ def test_known_multi_day_events_are_listed_in_the_prompt(config: Config) -> None
     prompt = crawl.render_prompt(config, batch, today=TODAY, blocked=[], max_searches=5)
     assert f"  - {market.id} | {market.schedule.start_date} to" in prompt
     assert "Kinderchor auf dem Weihnachtsmarkt" in prompt
+
+
+def test_a_known_act_confirmed_again_is_linked_to_its_market(config: Config) -> None:
+    """Live case: the music school acts were stored already, so the crawl only confirmed them
+    in "known_seen", which could not carry the link; "parent_ref" there links them now."""
+    market, index = _market(config)
+    day = market.schedule.start_date.isoformat()
+    acts, _ = crawl.events_from_answer(
+        {
+            "events": [
+                _act("e1", "Kinderchor auf dem Weihnachtsmarkt", day, "", "Marienplatz"),
+                _act("e2", "Weihnachtsmarkt Schongau (Auftritt Blaskapelle)", day, ""),
+                _act("e3", "Konzert", "2026-11-10", ""),
+            ]
+        },
+        config=config,
+        places=index,
+        blocked=[],
+        today=TODAY,
+    )
+    known = {e.id: e for e in [market, *acts]}
+    seen = [
+        {"id": a.id, "status": "scheduled", "parent_ref": market.id, "kind": "event"} for a in acts
+    ]
+    again, rejected = crawl.seen_events(seen, known, config=config, blocked=[], today=TODAY)
+    by_title = {e.title.de: e for e in again}
+    assert not rejected
+    assert by_title["Kinderchor auf dem Weihnachtsmarkt"].parent_id == market.id
+    band = by_title["Weihnachtsmarkt Schongau (Auftritt Blaskapelle)"]
+    assert band.parent_id == market.id and band.venue == market.venue
+    assert by_title["Konzert"].parent_id is None  # not on a day of the market
+    stored = merge.apply(None, [market, *acts], today=TODAY)
+    after = {e.id: e for e in merge.apply(stored, again, today=TODAY).events}
+    assert after[acts[0].id].parent_id == market.id and len(after) == len(stored.events)
