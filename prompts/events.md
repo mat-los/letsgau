@@ -250,6 +250,16 @@ separate entry at its new date).
 - Parts of a larger event (a band at a medieval market, a fire-eater, a children's choir) are
   separate entries with "parent_ref" set to the "ref" of the main event, not events of their own.
   Every entry gets a short unique "ref" such as "e1", "e2".
+{%- if main_events %}
+  If the main event is one of these known multi-day events, set "parent_ref" to its id (the first
+  value of the line) and do not report the main event again. Do this only if the source says the
+  part takes place at that event (e.g. "Kinderchor auf dem Weihnachtsmarkt", "Auftritt beim
+  Weihnachtsmarkt Schongau"); an event that only happens in the same place or on the same day is
+  not a part of it:
+{%- for event in main_events %}
+  - {{ event.id }} | {{ event.schedule.start_date }} to {{ event.schedule.last_date }} | {{ event.title.de }} | {{ event.venue.name or "" }}, {{ event.venue.place }}
+{%- endfor %}
+{%- endif %}
 - Title and description in German ("de") and English ("en"). Proper names stay unchanged.
   The description is your own words, at most {{ description_max_chars }} characters; never copy text.
 - Tags: 1 to 3 from this list, and exactly one of them as "primary_tag" (the main category):
