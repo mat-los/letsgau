@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Instance: 4 new Instagram candidates for the profile check.
+- Instance: 1 new Instagram candidate for the profile check.
 - Merge: an act that the merge had grouped as a program item and that the crawl reports
   again on its own (under a new id) now lands in the item instead of showing up twice
   (Overhead Compartment at the Juze anniversary). Duplicates already stored are merged on
