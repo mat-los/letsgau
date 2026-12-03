@@ -3,21 +3,21 @@
   "geo_fingerprint": "sha256:14f3ae2a0bf56dbc",
   "force_discovery": false,
   "last_run": {
-    "geo": "2026-12-01T18:51:09Z",
+    "geo": "2026-12-03T00:00:40Z",
     "discovery": "2026-12-01T18:51:09Z",
-    "events": "2026-12-01T16:55:16Z",
-    "build": "2026-12-01T17:10:46Z"
+    "events": "2026-12-03T00:00:40Z",
+    "build": "2026-12-03T00:00:40Z"
   },
   "last_failed": {},
   "last_usage": {
     "events": {
-      "requests": 10,
-      "web_searches": 10,
+      "requests": 16,
+      "web_searches": 0,
       "web_fetches": 0,
-      "input_tokens": 1000205,
-      "output_tokens": 53372,
-      "cost_usd": 0.9405,
-      "duration_s": 226.70000000000002
+      "input_tokens": 937367,
+      "output_tokens": 109218,
+      "cost_usd": 1.9884,
+      "duration_s": 405.19999999999993
     },
     "discovery": {
       "requests": 9,
