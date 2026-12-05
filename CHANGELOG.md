@@ -20,6 +20,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- `docs/CONCEPT.md` is translated from German to English, so all repo docs are English;
+  German stays only in website content (`i18n/de.yaml`, `instance/content/*.de.md`).
 - Docs brought up to date with the code: CONCEPT (region as a list of municipalities,
   Instagram, page cache, run log; the phase plan marked historical), ARCHITECTURE,
   DATA_MODEL (all data files, `kind`, merge rules, run log), OPERATIONS (removed miss

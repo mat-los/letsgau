@@ -4,7 +4,7 @@ Everything lives in one GitHub repository. A workflow started daily runs a
 Python pipeline that lets Claude read and search the web, stores the results as
 JSON on the `data` branch and builds static HTML for GitHub Pages.
 
-The authoritative specification is [CONCEPT.md](CONCEPT.md) (German). Details
+The authoritative specification is [CONCEPT.md](CONCEPT.md). Details
 of every stage are in [OPERATIONS.md](OPERATIONS.md), the files in
 [DATA_MODEL.md](DATA_MODEL.md).
 

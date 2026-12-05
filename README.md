@@ -12,7 +12,7 @@ engines and by AI assistants.
 
 > **Status:** all phases of version 1 are implemented (geo, event crawl, merge,
 > website, AI readability, scheduler and workflow, discovery, content pages).
-> See [docs/CONCEPT.md](docs/CONCEPT.md) (German) for the full specification and
+> See [docs/CONCEPT.md](docs/CONCEPT.md) for the full specification and
 > the phase plan, and the GitHub issues for open work.
 
 ## How it works

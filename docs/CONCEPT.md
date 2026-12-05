@@ -1,42 +1,42 @@
-# Let's Gau – Konzept KI-Eventkalender
+# Let's Gau – AI event calendar concept
 
-Nov 8, 2026 · @Matthias · aktualisiert am 5. Dez. 2026 auf den umgesetzten Stand
+Nov 8, 2026 · @Matthias · updated Dec 5, 2026 to the implemented state; translated from German
 
-> **Stand:** Alle Phasen von Version 1 sind umgesetzt. Dieses Dokument beschreibt das
-> Was und Warum; wo die Umsetzung vom ursprünglichen Entwurf abweicht (Gebiet als
-> Gemeindeliste statt Fahrzeit-Radius, Instagram, Seiten-Cache, Lauf-Protokoll), ist
-> es auf den aktuellen Stand gebracht. Die technischen Details stehen in den
-> englischen Referenz-Dokumenten in `docs/` (ARCHITECTURE, DATA_MODEL, CONFIGURATION,
-> OPERATIONS) und in den ADRs. Der Umsetzungsplan unten ist historisch.
+> **Status:** all phases of version 1 are implemented. This document describes the
+> what and why; where the implementation differs from the original draft (the area as
+> a list of municipalities instead of a drive-time radius, Instagram, the page cache,
+> the run log), it has been brought up to date. The technical details are in the
+> reference docs in `docs/` (ARCHITECTURE, DATA_MODEL, CONFIGURATION, OPERATIONS) and
+> in the ADRs. The implementation plan below is historical.
 
-## Überblick
+## Overview
 
-Let's Gau ist ein Open-Source-Eventkalender. Eine KI sammelt zweimal pro Woche alle öffentlich auffindbaren Veranstaltungen in einer konfigurierbaren Liste von Gemeinden (Standard: Schongau, Altenstadt, Peiting und Hohenfurch). Das Ergebnis ist eine statische, mobilfreundliche Website mit einer Ansicht pro Tag für die nächsten drei Wochen.
+Let's Gau is an open-source event calendar. Twice a week an AI collects all publicly findable events in a configurable list of municipalities (default: Schongau, Altenstadt, Peiting and Hohenfurch). The result is a static, mobile-friendly website with one view per day for the next three weeks.
 
-Dieses Dokument ist der Bauauftrag für Claude Code. Es beschreibt das Was und Warum so konkret, dass das Repository danach in Phasen umgesetzt werden kann (siehe Umsetzungsplan).
+This document is the build brief for Claude Code. It describes the what and why concretely enough that the repository can be implemented from it in phases (see the implementation plan).
 
-**Ziele**
+**Goals**
 
-- Möglichst vollständiger Überblick, auch über Kleines: Konzerte, Malabend im Café, Boxen, Eishockey, Märkte, Leonhardiritt.
-- Pro Event nur Kerninfos: Titel, Ort, Datum, Uhrzeit, Kurzbeschreibung, Tags, Quelle.
-- Gleich gut nutzbar für Menschen am Handy, für Google und für KI-Assistenten wie ChatGPT oder Claude.
-- Für jede Region nutzbar: Die Gemeinden stehen in der Konfiguration, das Repo ist Open Source.
-- Betrieb ohne eigenen Server und fast kostenlos: GitHub Actions, GitHub Pages, Claude über das Abo (Claude Code) oder die API.
-- Gründlich dokumentiert, für Menschen und für KI-Assistenten, mit Mermaid-Diagrammen.
+- An overview that is as complete as possible, including small things: concerts, a painting evening in a café, boxing, ice hockey, markets, the Leonhardi ride.
+- Only the core facts per event: title, place, date, time, short description, tags, source.
+- Equally usable for people on their phones, for Google and for AI assistants like ChatGPT or Claude.
+- Usable for any region: the municipalities are in the configuration, the repo is open source.
+- Runs without its own server and almost for free: GitHub Actions, GitHub Pages, Claude via the subscription (Claude Code) or the API.
+- Thoroughly documented, for people and for AI assistants, with Mermaid diagrams.
 
-**Nicht-Ziele für Version 1**
+**Non-goals for version 1**
 
-- Kein Auslesen von Facebook. Instagram wird inzwischen gelesen, aber nur Business- und Creator-Konten über die Graph API (Business Discovery), siehe Event-Crawl.
-- Keine Nutzerkonten und keine Eintragung durch Veranstalter; Quellen können nur per E-Mail vorgeschlagen werden.
-- Nur Deutsch (Standard) und Englisch.
-- Nur grobe Kategorien, keine Unter-Tags wie Eishockey.
-- Kein Archiv vergangener Events.
+- No reading of Facebook. Instagram is read by now, but only business and creator accounts via the Graph API (Business Discovery), see the event crawl.
+- No user accounts and no submissions by organisers; sources can only be suggested by email.
+- Only German (default) and English.
+- Only coarse categories, no sub-tags like ice hockey.
+- No archive of past events.
 
-## Architektur
+## Architecture
 
-Alles lebt in einem GitHub-Repository: Ein täglich gestarteter Workflow führt eine Python-Pipeline aus, die Quellseiten, Flyer und Instagram-Beiträge selbst herunterlädt, Claude lesen und suchen lässt, die Ergebnisse als JSON auf dem Branch `data` speichert und daraus statisches HTML für GitHub Pages baut. Die gepflegten Diagramme stehen in `docs/ARCHITECTURE.md`.
+Everything lives in one GitHub repository: a workflow started daily runs a Python pipeline that downloads source pages, flyers and Instagram posts itself, lets Claude read and search, stores the results as JSON on the `data` branch and builds static HTML for GitHub Pages from them. The maintained diagrams are in `docs/ARCHITECTURE.md`.
 
-**Container-Sicht**
+**Container view**
 
 ```mermaid
 flowchart LR
@@ -68,7 +68,7 @@ flowchart LR
   AI --> PAGES
 ```
 
-**Ablauf eines Laufs**
+**Flow of a run**
 
 ```mermaid
 sequenceDiagram
@@ -98,35 +98,35 @@ sequenceDiagram
   B->>A: commit data/ to the data branch, deploy Pages
 ```
 
-**Entscheidungen**
+**Decisions**
 
-| Thema | Wahl | Grund |
+| Topic | Choice | Reason |
 | --- | --- | --- |
-| Hosting | GitHub Pages | kostenlos, eigene Domain, automatisches HTTPS |
-| Zeitsteuerung | Workflow täglich, Frequenzen in `config.yaml` | Frequenz ändern heißt eine Zeile ändern, nicht Cron-Syntax |
-| Datenspeicher | JSON-Dateien in `data/` auf dem Branch `data` | kostenlos, über Git versioniert, getrennt von `main` (ADR-001) |
-| Pipeline | Python 3.12, Pydantic, Jinja2 | einfach lesbar, gute Validierung der KI-Ausgabe |
-| KI | Claude Code headless (Standard, Abo) oder Claude API, je mit Websuche und Seitenabruf | kein eigener Such-Crawler nötig; Blacklist als `blocked_domains` bzw. WebFetch-Sperre (ADR-003) |
-| Quellen lesen | Die Pipeline lädt Seiten, Flyer und Beiträge selbst und merkt sich, was die KI schon gelesen hat | eine unveränderte Quelle kostet keinen KI-Aufruf (ADR-005) |
-| Modelle | Sonnet für Discovery und Events, Haiku für Duplikate, Themen und die Instagram-Vorauswahl | Sonnet reicht für die Suche nach Quellen und kostet etwa die Hälfte von Opus; Haiku ist günstig beim Abgleich |
-| Frontend | statisches HTML, ein CSS, wenig Vanilla-JS | schnell am Handy, lesbar für KIs ohne JavaScript |
-| Diagramme | Mermaid | rendert direkt auf GitHub, als Text von KIs pflegbar |
+| Hosting | GitHub Pages | free, custom domain, automatic HTTPS |
+| Scheduling | workflow runs daily, frequencies in `config.yaml` | changing a frequency means changing one line, not cron syntax |
+| Data store | JSON files in `data/` on the `data` branch | free, versioned by Git, separate from `main` (ADR-001) |
+| Pipeline | Python 3.12, Pydantic, Jinja2 | easy to read, good validation of the AI output |
+| AI | Claude Code headless (default, subscription) or the Claude API, each with web search and page fetch | no search crawler of our own needed; the blacklist becomes `blocked_domains` or a WebFetch block (ADR-003) |
+| Reading sources | the pipeline downloads pages, flyers and posts itself and remembers what the AI has already read | an unchanged source costs no AI call (ADR-005) |
+| Models | Sonnet for discovery and events, Haiku for duplicates, topics and the Instagram pre-screen | Sonnet is good enough to find sources and costs about half of Opus; Haiku is cheap for matching |
+| Frontend | static HTML, one CSS file, a little vanilla JS | fast on phones, readable for AIs without JavaScript |
+| Diagrams | Mermaid | renders directly on GitHub, maintainable as text by AIs |
 
-Aktuelle Tool-Versionen, Modell-IDs und Preise vor der Umsetzung auf [docs.claude.com](https://docs.claude.com) prüfen.
+Check current tool versions, model IDs and prices on [docs.claude.com](https://docs.claude.com) before implementing.
 
-**KI-Zugang: Abo oder API**
+**AI access: subscription or API**
 
-- Standard ist `ai.auth: subscription`. Die KI-Schritte Discovery, Event-Crawl und unklare Duplikate laufen dann über Claude Code im Headless-Modus, angemeldet mit `CLAUDE_CODE_OAUTH_TOKEN` aus Matthias' Claude-Abo. Claude Code nutzt seine eigenen Tools für Websuche und Seitenabruf, und das Modell wird je Schritt per `--model` gewählt.
-- Claude Code schreibt seine Ergebnisse als JSON-Datei; die Pipeline validiert sie mit Pydantic. Die Blacklist steht im Prompt und wird danach noch einmal hart gefiltert.
-- Mit dem Abo-Token darf nur Claude Code selbst laufen. Die Python-Pipeline ruft die Claude-API nie direkt mit diesem Token auf.
-- Die Schritte ohne KI, also Geo, deterministischer Merge und Build, sind in beiden Modi gleich Python.
-- Alternativ `ai.auth: api_key`: direkte Aufrufe der Claude-API mit `web_search` und `web_fetch`, Abrechnung nach Verbrauch. Das ist für Forks gedacht, die kein Abo haben, oder falls die Abo-Limits nicht reichen.
-- Das Abo ist für den persönlichen Gebrauch gedacht. Für Matthias' eigene Seite passt das; jeder Fork nutzt sein eigenes Abo oder seinen eigenen API-Schlüssel.
-- Die Läufe zählen gegen dieselben Nutzungslimits wie die normale Claude-Nutzung, deshalb die Crawls nachts laufen lassen. Die Job-Zusammenfassung zeigt die Dauer pro Lauf.
+- The default is `ai.auth: subscription`. The AI steps (discovery, event crawl and unclear duplicates) then run through Claude Code in headless mode, signed in with `CLAUDE_CODE_OAUTH_TOKEN` from Matthias' Claude subscription. Claude Code uses its own tools for web search and page fetch, and the model is chosen per step with `--model`.
+- Claude Code writes its results as a JSON file; the pipeline validates it with Pydantic. The blacklist is in the prompt and is filtered strictly once more afterwards.
+- Only Claude Code itself may run with the subscription token. The Python pipeline never calls the Claude API directly with this token.
+- The steps without AI (geo, the deterministic merge and the build) are the same Python in both modes.
+- Alternatively `ai.auth: api_key`: direct calls to the Claude API with `web_search` and `web_fetch`, billed by usage. This is meant for forks without a subscription, or in case the subscription limits are not enough.
+- The subscription is meant for personal use. That fits Matthias' own site; every fork uses its own subscription or its own API key.
+- The runs count against the same usage limits as normal Claude use, so the crawls run at night. The job summary shows the duration of each run.
 
-## Konfiguration
+## Configuration
 
-Alles, was ein Betreiber ändern will, steht in einer einzigen, Zeile für Zeile kommentierten `instance/config.yaml`; die Quellenlisten (Whitelist, Blacklist, Flyer-Seiten, Orts-Korrekturen, Instagram-Konten) liegen als eigene Dateien in `instance/sources/`. Jede Option ist in `docs/CONFIGURATION.md` erklärt; der Auszug hier zeigt die wichtigsten. Die Datei wird beim Start mit Pydantic validiert und bricht bei Fehlern mit einer verständlichen Meldung ab.
+Everything an operator wants to change is in a single `instance/config.yaml`, commented line by line; the source lists (whitelist, blacklist, flyer pages, place corrections, Instagram accounts) are separate files in `instance/sources/`. Every option is explained in `docs/CONFIGURATION.md`; the excerpt here shows the most important ones. The file is validated with Pydantic on start and aborts with an understandable message on errors.
 
 ```yaml
 site:
@@ -215,7 +215,7 @@ tags:                                   # fixed list, the AI must not invent new
   - { id: seniors,         de: "Senioren",           en: "Seniors" }
 ```
 
-Whitelist und Blacklist sind einfache Listen:
+Whitelist and blacklist are simple lists:
 
 ```yaml
 # sources/whitelist.yaml - always checked explicitly on every event run
@@ -227,21 +227,21 @@ Whitelist und Blacklist sind einfache Listen:
   reason: "outdated dates"
 ```
 
-Die URLs sind Beispiele. Ein Blacklist-Eintrag kann statt einer Domain auch eine einzelne `url` sein (eine Seite, die schon anderswo gelesen wird); auch die eigene Domain steht auf der Blacklist, damit die Seite sich nie selbst als Quelle liest.
+The URLs are examples. Instead of a domain, a blacklist entry can also be a single `url` (a page that is already read elsewhere); the site's own domain is on the blacklist too, so the site never reads itself as a source.
 
-## Datenmodell
+## Data model
 
-Die Dateien in `data/` (Branch `data`) bilden den gesamten Zustand; jedes Event wird genau einmal gespeichert, auch wenn es mehrere Tage dauert oder auf mehreren Seiten steht. Vergangene Events werden beim Merge gelöscht, die Git-Historie reicht als Nachweis. Alle Felder und Regeln stehen in `docs/DATA_MODEL.md`.
+The files in `data/` (on the `data` branch) are the whole state; every event is stored exactly once, even if it lasts several days or appears on several pages. Past events are deleted during the merge; the Git history is enough of a record. All fields and rules are in `docs/DATA_MODEL.md`.
 
-| Datei | Inhalt |
+| File | Content |
 | --- | --- |
-| `data/places.json` | Orte der konfigurierten Gemeinden mit Koordinaten, plus Fingerabdruck der Gemeindeliste |
-| `data/sources.json` | bekannte Quellen mit Herkunft, Status und Trefferstatistik |
-| `data/events.json` | alle Events von gestern bis `store_days` in die Zukunft (gesucht bis `crawl_days`) |
-| `data/pages.json`, `data/flyers.json`, `data/instagram.json` | was die KI schon gelesen hat (Seitentexte, Flyer, Beiträge) samt gefundenen Events; Instagram-Konten |
-| `data/state.json` | letzter Lauf je Job, Geo-Fingerabdruck, Verbrauch des letzten Laufs |
-| `data/runs.json` | die letzten Läufe je Job: was jeder geändert und verworfen hat |
-| `data/suggested.md`, `data/report.md` | Quellen-Vorschläge der Discovery; Diagnose-Bericht für den Betreiber |
+| `data/places.json` | places of the configured municipalities with coordinates, plus the fingerprint of the municipality list |
+| `data/sources.json` | known sources with origin, status and hit statistics |
+| `data/events.json` | all events from yesterday up to `store_days` into the future (searched up to `crawl_days`) |
+| `data/pages.json`, `data/flyers.json`, `data/instagram.json` | what the AI has already read (page texts, flyers, posts) with the events found; Instagram accounts |
+| `data/state.json` | last run per job, geo fingerprint, usage of the last run |
+| `data/runs.json` | the latest runs per job: what each changed and dropped |
+| `data/suggested.md`, `data/report.md` | source suggestions from discovery; diagnostics report for the operator |
 
 **Event**
 
@@ -268,23 +268,23 @@ Die Dateien in `data/` (Branch `data`) bilden den gesamten Zustand; jedes Event 
 }
 ```
 
-Das Beispiel ist erfunden und zeigt nur die Form.
+The example is made up and only shows the shape.
 
-| Feld | Regel |
+| Field | Rule |
 | --- | --- |
-| `id` | stabil: Startdatum + Slug aus Titel und Ort; ändert sich bei Merges nicht |
-| `parent_id` | gesetzt bei Programmpunkten, z. B. Band auf dem Mittelaltermarkt; Ort wird vom Hauptevent geerbt |
-| `title`, `description` | immer DE und EN; Eigennamen bleiben unverändert; Beschreibung höchstens 200 Zeichen, eigene Worte |
-| `schedule.start_time` | `null`, wenn unbekannt; nie raten |
-| `schedule.dates` | Liste einzelner Tage, wenn nicht durchgehend, z. B. nur Adventswochenenden |
-| `schedule.opening_hours` | optional, je Wochentag; die Website zeigt die heutigen Zeiten |
-| `primary_tag` | genau einer, bestimmt die Gruppierung nach Kategorie |
-| `tags` | 1 bis 3 aus der festen Liste, enthält `primary_tag` |
-| `status` | `scheduled`, `postponed` oder `cancelled` |
-| `kind` | `event` (Einmaliges), `routine` (regelmäßige Gruppen, Training, Ligaspiele unterer Klassen) oder `course` (mit Anmeldung); Angebote (Mittagstisch, Rabatte, Öffnungszeiten) werden verworfen |
-| `sources` | alle Fundstellen; genau eine ist `primary`, bevorzugt die Seite des Veranstalters |
+| `id` | stable: start date + slug of title and place; does not change on merges |
+| `parent_id` | set for programme items, e.g. a band at the medieval market; the place is inherited from the main event |
+| `title`, `description` | always DE and EN; proper names stay unchanged; description at most 200 characters, in our own words |
+| `schedule.start_time` | `null` if unknown; never guess |
+| `schedule.dates` | list of single days when not continuous, e.g. only the Advent weekends |
+| `schedule.opening_hours` | optional, per weekday; the website shows today's hours |
+| `primary_tag` | exactly one, decides the grouping by category |
+| `tags` | 1 to 3 from the fixed list, includes `primary_tag` |
+| `status` | `scheduled`, `postponed` or `cancelled` |
+| `kind` | `event` (one-off), `routine` (regular groups, training, lower-league matches) or `course` (with registration); offers (lunch menus, discounts, opening hours) are dropped |
+| `sources` | all places it was found; exactly one is `primary`, preferably the organiser's page |
 
-**Status-Lebenszyklus**
+**Status life cycle**
 
 ```mermaid
 stateDiagram-v2
@@ -296,119 +296,119 @@ stateDiagram-v2
   scheduled --> [*]: date passed
 ```
 
-Ein abgesagtes Event wird nicht gelöscht, sondern bleibt bis zum Termin sichtbar. Bei einer Verschiebung entsteht ein neues Event am neuen Datum, und `postponed_to` zeigt darauf.
+A cancelled event is not deleted but stays visible until its date. When an event is postponed, a new event is created on the new date, and `postponed_to` points to it.
 
-**Quelle**
+**Source**
 
-| Feld | Regel |
+| Field | Rule |
 | --- | --- |
-| `url`, `domain` | Einstiegsseite der Quelle |
+| `url`, `domain` | entry page of the source |
 | `kind` | `municipality`, `club`, `venue`, `calendar`, `press`, `other` |
-| `places` | Orte, für die die Quelle relevant ist |
-| `origin` | `whitelist`, `discovery` oder `crawl` (zufällig beim Event-Lauf gefunden) |
-| `status` | `active`, `blacklisted` oder `dormant` (mehrere Läufe ohne Event; wird erst nach einer Pause wieder gelesen); die Blacklist-Datei hat immer Vorrang |
-| `hits`, `last_hit` | wie viele Events zuletzt von hier kamen; Grundlage für Whitelist-Vorschläge |
-| `last_result`, `empty_runs` | was der letzte Event-Lauf dort fand und wie viele Läufe in Folge ohne Event |
+| `places` | places the source is relevant for |
+| `origin` | `whitelist`, `discovery` or `crawl` (found by chance during an event run) |
+| `status` | `active`, `blacklisted` or `dormant` (several runs without an event; read again only after a pause); the blacklist file always wins |
+| `hits`, `last_hit` | how many events came from here recently; basis for whitelist suggestions |
+| `last_result`, `empty_runs` | what the last event run found there and how many runs in a row found no event |
 
-## Jobs und KI-Pipeline
+## Jobs and AI pipeline
 
-Ein Workflow startet jeden Tag; das Skript entscheidet anhand von `config.yaml` und `state.json`, welche der fünf Stufen fällig sind, und beendet sich sonst nach Sekunden. Jede Stufe ist auch einzeln per CLI und per Button auf GitHub startbar.
+A workflow starts every day; the script decides from `config.yaml` and `state.json` which of the five stages are due, and otherwise exits after seconds. Every stage can also be started on its own from the CLI and with a button on GitHub.
 
 **1. Scheduler**
 
-- Cron im Workflow täglich früh, 02:00 UTC; zusätzlich `workflow_dispatch` mit Auswahl `auto`, `geo`, `discovery`, `events`, `build`, `all`. Der Button ist auch in der GitHub-App am Handy erreichbar.
-- `concurrency`-Gruppe im Workflow, damit sich zwei Läufe nie überschneiden.
-- Lokal: `python -m letsgau run --job events --dry-run --limit-places 3`.
+- Cron in the workflow daily early in the morning, 02:00 UTC; also `workflow_dispatch` with the choice `auto`, `geo`, `discovery`, `events`, `build`, `all`. The button is also available in the GitHub app on the phone.
+- A `concurrency` group in the workflow so two runs never overlap.
+- Locally: `python -m letsgau run --job events --dry-run --limit-places 3`.
 
-**2. Geo (nur bei Änderung)**
+**2. Geo (only on change)**
 
-- Das Gebiet ist eine Liste von Gemeinden (`region.municipalities`, Name und/oder Postleitzahl) statt eines Fahrzeit-Radius: Ein Radius schnitt Gemeinden willkürlich an, eine Gemeindeliste ist für Besucher und Veranstalter eindeutig.
-- Fingerabdruck = Hash der Gemeindeliste. Weicht er von `state.json` ab, wird neu berechnet und danach Discovery erzwungen; ohne Änderung tut die Stufe nichts.
-- Je Gemeinde eine Overpass-Abfrage (OpenStreetMap, ohne Schlüssel): über das Postleitzahl-Gebiet oder die Gemeindegrenze. Ergebnis sind die Gemeinde und ihre Ortsteile; der Event-Crawl bündelt nach Gemeinde. Ortsteile in `separate` erscheinen als eigener Ort.
+- The area is a list of municipalities (`region.municipalities`, name and/or postcode) instead of a drive-time radius: a radius cut municipalities arbitrarily, a list of municipalities is unambiguous for visitors and organisers.
+- Fingerprint = hash of the municipality list. If it differs from `state.json`, the places are recomputed and discovery is forced afterwards; without a change the stage does nothing.
+- One Overpass query per municipality (OpenStreetMap, no key): via the postcode area or the municipal boundary. The result is the municipality and its districts; the event crawl groups by municipality. Districts in `separate` appear as places of their own.
 
-**3. Discovery mit Sonnet (Standard monatlich)**
+**3. Discovery with Sonnet (default monthly)**
 
-- Auftrag: Für jede Gemeinde gepflegte Veranstaltungsquellen finden, also Gemeindekalender, Vereine, Kulturzentren, Kinos, Cafés, Sporthallen, regionale Kalender und Presse.
-- Drei Durchgänge je Paket mit festen Suchlisten: offizielle und regionale Kalender, Vereine und Pfarreien, Veranstaltungsorte und Jahresfeste. Jeder Durchgang meldet auch, welche Kategorien er nicht gefunden hat.
-- Jede Quelle bewerten: Gibt es aktuelle Termine? Mit Datum und Ort als Text? Wie oft aktualisiert?
-- Neue Quellen landen mit `origin: discovery` in `sources.json` und werden ab sofort vom Event-Crawl genutzt.
-- Gefundene Instagram-Konten und Kandidaten aus `instagram_candidates.yaml` werden über ihr Profil geprüft und nur übernommen, wenn sie zur Gemeinde gehören.
-- Zusätzlich schreibt der Job `data/suggested.md` auf den Branch `data` (ADR-004): Quellen mit vielen Treffern als Whitelist-Kandidaten, auffällige als Blacklist-Kandidaten. Übernehmen heißt einen Block in die jeweilige YAML kopieren.
+- Task: find well-maintained event sources for every municipality, i.e. municipal calendars, clubs, cultural centres, cinemas, cafés, sports halls, regional calendars and the press.
+- Three passes per batch with fixed search lists: official and regional calendars, clubs and parishes, venues and annual festivals. Each pass also reports which categories it did not find.
+- Rate every source: are there current dates? With date and place as text? How often is it updated?
+- New sources go into `sources.json` with `origin: discovery` and are used by the event crawl from then on.
+- Instagram accounts found, and candidates from `instagram_candidates.yaml`, are checked via their profile and only taken over if they belong to the municipality.
+- The job also writes `data/suggested.md` to the `data` branch (ADR-004): sources with many hits as whitelist candidates, suspicious ones as blacklist candidates. Taking one over means copying a block into the respective YAML file.
 
-**4. Event-Crawl mit Sonnet (Standard Montag und Donnerstag)**
+**4. Event crawl with Sonnet (default Monday and Thursday)**
 
-- Gemeinden werden in Pakete zu je `places_per_request` aufgeteilt; je Paket gibt es mehrere kleine, gezielte Aufrufe statt eines großen (ADR-005).
-- Seiten-Cache: Die Pipeline lädt jede Whitelist- und bekannte Quelle selbst als Text. Eine unveränderte Seite kostet keinen KI-Aufruf, ihre Events von damals werden wiederverwendet; geänderte Seiten liest die KI ohne Webzugriff. Seiten, die sich nicht als Text lesen lassen, liest ein Agent mit Webzugriff.
-- Flyer-Seiten (`flyers.yaml`): Plakate und PDFs werden heruntergeladen und nur gelesen, wenn sie neu sind.
-- Instagram (`instagram.yaml` und auf Quellseiten verlinkte Konten): die neuesten Beiträge von Business- und Creator-Konten über die Graph API, jeder Beitrag wird einmal gelesen.
-- Woche 1 (`deep_check_days`), gründlich: Quellseiten bekannter Events erneut prüfen, ob Datum, Uhrzeit und Ort stimmen und ob "abgesagt" oder "verschoben" dasteht.
-- Offene Suche (jeder zweite Lauf): eine feste Liste von Suchanfragen je Gemeinde mit Postleitzahl, die über mehrere Läufe vollständig abgearbeitet wird.
-- Bekannte Events meldet die KI nur mit ihrer ID zurück (`known_seen`), neue schreibt sie vollständig aus.
-- Ausgabe: JSON nach festem Schema, danach Validierung mit Pydantic. Ungültige Einträge werden verworfen und mit Grund protokolliert (`data/runs.json`, `data/report.md`).
+- Municipalities are split into batches of `places_per_request`; each batch gets several small, targeted calls instead of one big one (ADR-005).
+- Page cache: the pipeline downloads every whitelist and known source itself as text. An unchanged page costs no AI call and its events from back then are reused; the AI reads changed pages without web access. Pages that cannot be read as text are read by an agent with web access.
+- Flyer pages (`flyers.yaml`): posters and PDFs are downloaded and only read when they are new.
+- Instagram (`instagram.yaml` and accounts linked on source pages): the latest posts of business and creator accounts via the Graph API; every post is read once.
+- Week 1 (`deep_check_days`), thoroughly: re-check the source pages of known events for whether date, time and place are right and whether they say "cancelled" or "postponed".
+- Open search (every second run): a fixed list of search queries per municipality with its postcode, worked through completely over several runs.
+- The AI reports known events only by their ID (`known_seen`) and writes out new ones in full.
+- Output: JSON in a fixed schema, then validation with Pydantic. Invalid entries are dropped and logged with a reason (`data/runs.json`, `data/report.md`).
 
-Regeln im Prompt:
+Rules in the prompt:
 
-- Nur Events mit konkretem Datum und Ort im Gebiet; nichts erfinden, Uhrzeit `null` statt raten.
-- Tags nur aus der Liste, genau ein `primary_tag`.
-- Programmpunkte eines größeren Events (Band auf dem Mittelaltermarkt, Feuerschlucker, Kinderchor) als Kinder mit `parent_id` anlegen, nicht als eigene Events.
-- Mehrtägiges einmal mit Start- und Enddatum, nicht pro Tag.
-- Titel und Beschreibung gleich auf DE und EN; Beschreibung in eigenen Worten, keine Texte kopieren.
-- Jede Fundstelle als Quelle angeben, Veranstalterseite als `primary` bevorzugen.
+- Only events with a concrete date and a place in the area; invent nothing, time `null` instead of guessing.
+- Tags only from the list, exactly one `primary_tag`.
+- Programme items of a bigger event (a band at the medieval market, a fire-eater, a children's choir) as children with `parent_id`, not as events of their own.
+- Multi-day events once with start and end date, not per day.
+- Title and description equally in DE and EN; description in our own words, no copied texts.
+- Give every place it was found as a source, prefer the organiser's page as `primary`.
 
-**Themen-Blacklist:** Die Einträge aus `excluded_topics` stehen als Freitext im Prompt; passende Events werden gar nicht erst ausgegeben. Zur Sicherheit prüft der Merge-Schritt neue und gespeicherte Events noch einmal mit Haiku gegen die Liste und verwirft Treffer mit Log-Eintrag. Eindeutige Fälle (Jahreshauptversammlung, Gottesdienst, Probe) fängt schon `excluded_title_patterns` ohne KI ab. Anders als die Quellen-Blacklist wirkt das pro Event, unabhängig von der Webseite.
+**Topic blacklist:** the entries of `excluded_topics` are in the prompt as free text; matching events are not output at all. To be safe, the merge step checks new and stored events once more against the list with Haiku and drops matches with a log entry. Clear cases (annual general meeting, church service, rehearsal) are caught by `excluded_title_patterns` without AI. Unlike the source blacklist, this works per event, independent of the website.
 
 **5. Merge**
 
-1. Deterministischer Abgleich: Datum überschneidet sich, gleicher Ort, ähnlicher normalisierter Titel. Eindeutige Treffer werden zusammengeführt und Quellen angehängt.
-2. Unklare Paare entscheidet Haiku mit Ja oder Nein, im selben Aufruf wie Themenprüfung, Einordnung (`kind`, Hauptkategorie) und das Bündeln einzeln angekündigter Auftritte eines Anlasses unter ein Hauptevent.
-3. Status setzen: Absage oder Verschiebung aus dem Crawl übernehmen. Ein Event, das nicht wiedergefunden wird, bleibt unverändert: Die KI-Suche findet nicht bei jedem Lauf alles, ein fehlender Treffer ist also kein Hinweis auf einen Ausfall.
-4. Events mit Ende vor gestern löschen.
+1. Deterministic matching: dates overlap, same place, similar normalised title. Clear matches are merged and their sources appended.
+2. Unclear pairs are decided yes or no by Haiku, in the same call as the topic check, the classification (`kind`, main category) and the bundling of separately announced performances of one occasion under a main event.
+3. Set the status: take over a cancellation or postponement from the crawl. An event that is not found again stays unchanged: the AI search does not find everything on every run, so a missing hit is no sign of a cancellation.
+4. Delete events that ended before yesterday.
 
-**6. Build und Deploy**
+**6. Build and deploy**
 
-- Jinja2 erzeugt alle Seiten nach `site/` (siehe Website und KI-Lesbarkeit). Läuft täglich, damit "Heute" immer stimmt.
-- Der Workflow committet `data/` (mit `suggested.md`) auf den Branch `data` mit dem eingebauten `GITHUB_TOKEN` und veröffentlicht `site/` über die offizielle Pages-Action.
-- Jeder Lauf schreibt eine Zusammenfassung in die GitHub-Job-Übersicht: neue, geänderte, abgesagte Events, Zahl der Suchen, Tokens und geschätzte Kosten.
-- Lauf-Protokoll: Jeder Discovery- und Event-Lauf (und jeder fehlgeschlagene Lauf) kommt in `data/runs.json` (die letzten 10 je Job). Daraus entstehen die öffentliche Seite "Letzte Änderungen" (neue, abgesagte, verschobene Events) und der Diagnose-Bericht `data/report.md` für den Betreiber: Fehler, Warnungen, verworfene Einträge mit Grund, zusammengeführte Duplikate, Quellen ohne Treffer, Instagram-Probleme und was auf Prüfung wartet.
+- Jinja2 renders all pages into `site/` (see Website and AI readability). Runs daily so "today" is always right.
+- The workflow commits `data/` (with `suggested.md`) to the `data` branch with the built-in `GITHUB_TOKEN` and publishes `site/` with the official Pages action.
+- Every run writes a summary into the GitHub job overview: new, changed and cancelled events, number of searches, tokens and estimated cost.
+- Run log: every discovery and event run (and every failed run) goes into `data/runs.json` (the latest 10 per job). From it come the public "Recent changes" page (new, cancelled and postponed events) and the diagnostics report `data/report.md` for the operator: errors, warnings, dropped entries with reason, merged duplicates, sources without hits, Instagram problems and what is waiting for review.
 
-Die Prompts liegen als eigene Dateien in `prompts/` und sind damit versioniert und ohne Code-Änderung anpassbar.
+The prompts are separate files in `prompts/`, so they are versioned and can be adjusted without code changes.
 
 ## Website
 
-Die Website ist vom Handy aus gedacht: eine Seite pro Tag, kompakte Event-Zeilen, Details erst beim Antippen. So bleiben auch 100 Events an einem Samstag in etwa einer Minute überfliegbar.
+The website is designed from the phone: one page per day, compact event rows, details only on tap. That way even 100 events on a Saturday can be skimmed in about a minute.
 
-**Adressen**
+**Addresses**
 
-| Seite | Pfad |
+| Page | Path |
 | --- | --- |
-| Startseite | `/` leitet auf gespeicherte Sprache, sonst `/de/` |
-| Heute | `/de/` zeigt den heutigen Tag |
-| Tag | `/de/2026-11-14/` und `/en/2026-11-14/` |
-| Event | Anker auf der Tagesseite, z. B. `/de/2026-11-14/#2026-11-14-boxabend-peiting` |
-| Inhaltsseiten | `/de/about/`, `/de/fehlt-mein-event/`, `/de/impressum/`, `/de/datenschutz/`, `/de/feedback/` |
-| Letzte Änderungen | `/de/neu/`, `/en/new/`: neue, abgesagte und verschobene Events der letzten Läufe, verlinkt im Footer neben "Zuletzt aktualisiert" (`noindex`) |
-| Nicht gefunden | `/404.html` leitet jede fehlende Adresse, etwa einen vergangenen Tag, sofort auf die Startseite in derselben Sprache |
+| Start page | `/` redirects to the stored language, otherwise `/de/` |
+| Today | `/de/` shows today |
+| Day | `/de/2026-11-14/` and `/en/2026-11-14/` |
+| Event | anchor on the day page, e.g. `/de/2026-11-14/#2026-11-14-boxabend-peiting` |
+| Content pages | `/de/about/`, `/de/fehlt-mein-event/`, `/de/impressum/`, `/de/datenschutz/`, `/de/feedback/` |
+| Recent changes | `/de/neu/`, `/en/new/`: new, cancelled and postponed events of the latest runs, linked in the footer next to "Last updated" (`noindex`) |
+| Not found | `/404.html` forwards every missing address, such as a past day, instantly to the start page in the same language |
 
-Falls die gebaute Startseite älter als heute ist, springt ein kleines Skript auf den richtigen Tag.
+If the built start page is older than today, a small script jumps to the right day.
 
-**Aufbau einer Tagesseite**
+**Layout of a day page** (the German site; labels as shown to visitors)
 
 ```text
 +------------------------------------+
 | Let's Gau        [Suche]     DE|EN  |
-| Events in Schongau, Altenstadt,    |   Abdeckungs-Hinweis
+| Events in Schongau, Altenstadt,    |   coverage note
 | Peiting und Hohenfurch             |
 | Über die Seite  Fehlt mein Event?  |
 | [Heute] [Morgen]                   |
-| Do 12 | Fr 13 | Sa 14 | So 15 | >  |   Datumsleiste, wischbar
-|  18   |  41   |  97   |  63   |    |   Anzahl Events
-| [Filter]                           |   öffnet Kategorien und Gruppierung
+| Do 12 | Fr 13 | Sa 14 | So 15 | >  |   date bar, swipeable
+|  18   |  41   |  97   |  63   |    |   number of events
+| [Filter]                           |   opens categories and grouping
 +------------------------------------+
 | Samstag, 14. November 2026  97     |
-| ganztägig Weihnachtsmarkt Schongau |   Ganztägiges zuerst
+| ganztägig Weihnachtsmarkt Schongau |   all-day first
 | 14:00  Kinderflohmarkt   Peiting   |
 | 19:00  Malabend          Café X    |
-|        Malen mit Wein, ...         |   aufgeklappt
+|        Malen mit Wein, ...         |   expanded
 |        Quelle: cafe-x.de (+2)      |
 | 20:00  Mittelaltermarkt  Altenstadt|
 |        heute 5 Programmpunkte      |
@@ -418,103 +418,103 @@ Falls die gebaute Startseite älter als heute ist, springt ein kleines Skript au
 +------------------------------------+
 ```
 
-Die Einträge im Wireframe sind Platzhalter.
+The entries in the wireframe are placeholders.
 
-**Abdeckung sichtbar machen**
+**Making the coverage visible**
 
-- Direkt unter dem Seitennamen steht gut lesbar, was die Seite abdeckt: "Events in Schongau, Altenstadt, Peiting und Hohenfurch", auf Englisch "Events in Schongau, Altenstadt, Peiting and Hohenfurch".
-- Der Satz wird beim Build aus `region.municipalities` erzeugt, steht also nie falsch und passt bei Forks automatisch.
-- Derselbe Satz steht in `llms.txt`, in der `meta description` und auf der About-Seite.
+- Right below the site name, clearly readable, is what the site covers: "Events in Schongau, Altenstadt, Peiting und Hohenfurch", in English "Events in Schongau, Altenstadt, Peiting and Hohenfurch".
+- The sentence is generated by the build from `region.municipalities`, so it is never wrong and fits forks automatically.
+- The same sentence is in `llms.txt`, in the `meta description` and on the about page.
 
 **Navigation**
 
-- Seite öffnet immer auf heute; eine veraltete Startseite (gestern gebaut) springt per Skript auf den richtigen Tag. Schnellknöpfe Heute und Morgen.
-- Datumsleiste waagerecht scrollbar, mit Wochentag, Datum und Anzahl Events; Wochenenden farbig hervorgehoben.
-- Wischen nach links oder rechts auf der Liste wechselt den Tag; Pfeil-Links als Fallback ohne JavaScript.
-- Kopfbereich klebt oben, schrumpft beim Runterscrollen auf eine Zeile und erscheint beim Hochscrollen wieder.
+- The site always opens on today; an outdated start page (built yesterday) jumps to the right day via script. Quick buttons Today and Tomorrow.
+- A horizontally scrollable date bar with weekday, date and number of events; weekends are highlighted.
+- Swiping left or right on the list changes the day; arrow links as a fallback without JavaScript.
+- The header sticks to the top, shrinks to one line when scrolling down and reappears when scrolling up.
 
-**Tagesliste**
+**Day list**
 
-- Eine durchgehende Liste: Ganztägiges und Mehrtägiges zuerst, dann nach Uhrzeit.
-- Eine Zeile: Uhrzeit, Titel, Veranstaltungsort und Ort, Kategorien. Antippen klappt auf: Beschreibung, Adresse, Hauptquelle als Link plus "+2 weitere Quellen".
-- Mehrtägiges, das an jedem Tag stattfindet (Weihnachtsmarkt, Ausstellung, Festwochenende), zeigt "noch bis 23.12." und die heutigen Öffnungszeiten, falls bekannt. Eine Reihe mit Lücken (Wochenmarkt, Kurs, Kinovorstellungen) zeigt kein Enddatum, sondern die nächsten Termine ("Weitere Termine: Fr 20.11., Fr 27.11.").
-- Hauptevents mit Programm: eine Zeile mit "heute 5 Programmpunkte", das Programm erscheint erst beim Aufklappen.
-- Status: Abgesagt durchgestrichen mit rotem Hinweis; Verschoben mit Link zum neuen Tag.
+- One continuous list: all-day and multi-day events first, then by time.
+- One row: time, title, venue and place, categories. A tap expands it: description, address, main source as a link plus "+2 more sources".
+- A multi-day event that takes place every day (Christmas market, exhibition, festival weekend) shows "until 23.12." and today's opening hours if known. A series with gaps (weekly market, course, cinema screenings) shows no end date but the next dates ("More dates: Fri 20.11., Fri 27.11.").
+- Main events with a programme: one row with "5 programme items today"; the programme appears only when expanded.
+- Status: cancelled is struck through with a red note; postponed has a link to the new day.
 
-**Filter, Suche, Gruppierung**
+**Filter, search, grouping**
 
-- Ein Filter-Knopf öffnet ein Panel mit Gruppierung und Kategorie-Chips mit drei Zuständen: neutral, einschließen, ausschließen. Mehrere einschließen = ODER; ausschließen gewinnt immer. Aktive Filter stehen als Zeile über der Liste.
-- Ein Programmpunkt erscheint einzeln nur, wenn ein Filter ihn trifft, das Hauptevent aber nicht; dann mit "im Rahmen von Mittelaltermarkt".
-- Die Suche im Kopf durchsucht alle angezeigten Tage (Titel, Ort, Beschreibung, Kategorien) über einen Suchindex, der erst beim Suchen geladen wird.
-- "Gruppieren nach": keine (Standard, nach Uhrzeit), Kategorie nach `primary_tag`, Ort.
-- Filter, Gruppierung und Sprache werden im Browser gespeichert (localStorage mit try/catch) und bleiben beim Blättern erhalten.
+- A filter button opens a panel with grouping and category chips with three states: neutral, include, exclude. Several includes = OR; exclude always wins. Active filters are shown as a row above the list.
+- A programme item appears on its own only if a filter matches it but not its main event; then with "part of Medieval market".
+- The search in the header searches all shown days (title, place, description, categories) through a search index that is only loaded when searching.
+- "Group by": none (default, by time), category by `primary_tag`, place.
+- Filter, grouping and language are stored in the browser (localStorage with try/catch) and are kept when paging through days.
 
-**Technik und Sprache**
+**Technology and language**
 
-- Alle Events stehen fertig im HTML; JavaScript blendet nur ein und aus und lädt nichts nach. Ohne JavaScript ist alles sichtbar, nur ohne Filter.
-- Ein CSS, ein JS ohne Framework (unter 14 KB, dazu die Suche), Systemschriften, keine externen CDNs oder Google Fonts.
-- Umschalter DE|EN springt auf denselben Tag in der anderen Sprache. Feste Texte stehen in `i18n/de.yaml` und `i18n/en.yaml`, Event-Texte kommen zweisprachig aus der Pipeline.
+- All events are in the HTML; JavaScript only shows and hides and loads nothing. Without JavaScript everything is visible, just without filters.
+- One CSS file, one JS file without a framework (under 14 KB, plus the search), system fonts, no external CDNs or Google Fonts.
+- The DE|EN switch jumps to the same day in the other language. Fixed texts are in `i18n/de.yaml` and `i18n/en.yaml`; event texts come bilingual from the pipeline.
 
-## KI-Lesbarkeit und SEO
+## AI readability and SEO
 
-Eine KI oder Google soll ohne JavaScript alles verstehen, was ein Mensch sieht. Dafür gibt es sechs Bausteine, alle vom Build erzeugt.
+An AI or Google should understand everything a person sees, without JavaScript. There are six building blocks for that, all generated by the build.
 
-| Baustein | Umsetzung |
+| Building block | Implementation |
 | --- | --- |
-| Fertiges HTML | alle Events im Markup, feste Adresse pro Tag und Sprache, Anker pro Event |
-| schema.org `Event` | JSON-LD pro Event auf der Tagesseite mit `name`, `startDate`, `endDate`, `location`, `description`, `eventStatus` (Scheduled, Cancelled, Postponed); Programmpunkte über `superEvent` und `subEvent` |
-| `llms.txt` | im Hauptverzeichnis: was die Seite ist, Region und Gemeinden, Aktualisierung, Tag-Liste, Adressmuster der Tagesseiten, Links auf JSON und ICS, Hinweis "KI-gesammelt, ohne Gewähr", Zeitpunkt der letzten Aktualisierung |
-| Rohdaten | `/data/events.json` als öffentliche Kopie und `/data/events.ics` zum Abonnieren |
-| Crawler-Zugang | `robots.txt` erlaubt alle, ausdrücklich auch GPTBot, ClaudeBot, PerplexityBot und Google-Extended; `sitemap.xml` mit allen Tagesseiten |
-| Metadaten | `<title>` und `meta description` pro Tag ("Was ist los in und um Schongau am Samstag, 14. November"), `hreflang` DE/EN, `canonical`, Open-Graph-Tags für eine schöne Vorschau beim Teilen per WhatsApp |
+| Finished HTML | all events in the markup, a fixed address per day and language, an anchor per event |
+| schema.org `Event` | JSON-LD per event on the day page with `name`, `startDate`, `endDate`, `location`, `description`, `eventStatus` (Scheduled, Cancelled, Postponed); programme items via `superEvent` and `subEvent` |
+| `llms.txt` | in the root: what the site is, region and municipalities, updates, tag list, address pattern of the day pages, links to JSON and ICS, note "AI-collected, no guarantee", time of the last update |
+| Raw data | `/data/events.json` as a public copy and `/data/events.ics` to subscribe to |
+| Crawler access | `robots.txt` allows all, explicitly including GPTBot, ClaudeBot, PerplexityBot and Google-Extended; `sitemap.xml` with all day pages |
+| Metadata | `<title>` and `meta description` per day (e.g. "Was ist los in und um Schongau am Samstag, 14. November"), `hreflang` DE/EN, `canonical`, Open Graph tags for a nice preview when shared via WhatsApp |
 
-Auf jeder Seite steht sichtbar "Zuletzt aktualisiert" mit Datum und Uhrzeit, damit Menschen und KIs die Aktualität einschätzen können, dazu der letzte Lauf von Terminsuche, Quellensuche und Orten mit ✓ oder ⚠ und der Link auf "Letzte Änderungen".
+Every page visibly shows "Last updated" with date and time, so people and AIs can judge how current it is, along with the last run of the event search, source search and places with ✓ or ⚠, and the link to "Recent changes".
 
-## Inhaltsseiten und Rechtliches
+## Content pages and legal
 
-Alle Inhaltsseiten sind Markdown-Dateien in `instance/content/`, je eine pro Sprache, und werden mit demselben Layout gebaut. Für Forks sind es Vorlagen mit klar markierten Platzhaltern.
+All content pages are Markdown files in `instance/content/`, one per language, and are built with the same layout. For forks they are templates with clearly marked placeholders.
 
-**About** (`content/about.de.md`, `about.en.md`): Matthias schreibt die Geschichte hinter der Seite selbst. Vorlage mit Platzhaltern für Idee, Motivation und Kontakt.
+**About** (`content/about.de.md`, `about.en.md`): Matthias writes the story behind the site himself. A template with placeholders for idea, motivation and contact.
 
-**Warum ist mein Event nicht hier?** (`content/missing-event.*.md`), geschrieben für Café-Betreiber und Vereine, ohne Technik-Kauderwelsch:
+**Why is my event not here?** (`content/missing-event.*.md`), written for café owners and clubs, without technical jargon:
 
-1. Die Seite sammelt automatisch von öffentlichen Webseiten und von Instagram-Konten, die sie kennt (nur Business- und Creator-Konten), aber nicht von Facebook.
-2. Event auf die eigene Webseite oder in einen öffentlichen Kalender stellen, etwa den der Gemeinde, mit Datum, Uhrzeit und Ort als Text und nicht nur als Bild.
-3. Möglichst früh veröffentlichen. Zeitangaben bleiben bewusst vage ("regelmäßig", "einige Tage vorher"), damit die Seite bei geänderten Frequenzen nicht falsch wird.
-4. Fehlt es trotzdem: Webseite per E-Mail an `contact_email` vorschlagen. Nach Prüfung kommt sie auf die Whitelist und wird bei jedem Lauf abgefragt.
+1. The site collects automatically from public websites and from Instagram accounts it knows (business and creator accounts only), but not from Facebook.
+2. Put the event on your own website or in a public calendar, such as the municipality's, with date, time and place as text and not only as an image.
+3. Publish as early as possible. Timings stay deliberately vague ("regularly", "a few days before"), so the page does not become wrong when frequencies change.
+4. Still missing: suggest the website by email to `contact_email`. After a check it goes on the whitelist and is checked on every run.
 
-**Feedback** (`/de/feedback/`, `/en/feedback/`): ein Formular für drei Anliegen, nämlich Event oder Quelle fehlt, Fehler melden und Feature-Wunsch.
+**Feedback** (`/de/feedback/`, `/en/feedback/`): one form for three concerns: event or source missing, report an error, and feature request.
 
-- Felder: Art (Auswahl), Nachricht, optional E-Mail für Rückfragen, unsichtbares Honeypot-Feld gegen Spam.
-- Die statische Seite hat kein Backend, deshalb geht das Formular an einen Formular-Dienst; dessen Adresse steht in `site.feedback_form_endpoint`. Einen Dienst mit EU-Hosting wählen und in der Datenschutzerklärung nennen.
-- Ist kein Endpoint gesetzt, zeigt die Seite stattdessen einen `mailto:`-Link mit vorausgefülltem Betreff je Anliegen.
-- Daneben Links zu den GitHub-Issue-Formularen für alle mit GitHub-Konto.
-- Link im Footer jeder Seite und auf "Warum ist mein Event nicht hier?".
+- Fields: type (choice), message, optional email for questions, an invisible honeypot field against spam.
+- The static site has no backend, so the form goes to a form service; its address is in `site.feedback_form_endpoint`. Pick a service hosted in the EU and name it in the privacy policy.
+- If no endpoint is set, the page shows a `mailto:` link with a prefilled subject per concern instead.
+- Next to it, links to the GitHub issue forms for everyone with a GitHub account.
+- Link in the footer of every page and on "Why is my event not here?".
 
-**Changelog**: nicht umgesetzt; `CHANGELOG.md` steht im Repo. Für Besucher gibt es stattdessen die Seite "Letzte Änderungen" mit den Event-Änderungen der letzten Läufe.
+**Changelog**: not implemented; `CHANGELOG.md` is in the repo. For visitors there is the "Recent changes" page with the event changes of the latest runs instead.
 
-**Hinweis zur KI** auf jeder Tagesseite unten und auf der About-Seite: Events werden automatisch per KI gesammelt und können falsch oder veraltet sein. Bitte vor dem Besuch kurz beim Veranstalter oder per Websuche prüfen.
+**AI note** at the bottom of every day page and on the about page: events are collected automatically by AI and may be wrong or outdated. Please check briefly with the organiser or by web search before going.
 
-**Rechtliches** (kein Rechtsrat, vor dem Livegang prüfen lassen):
+**Legal** (not legal advice, have it checked before going live):
 
-- Impressum mit Anbieterangaben nach Digitale-Dienste-Gesetz.
-- Datenschutzerklärung: GitHub Pages verarbeitet beim Aufruf IP-Adressen; keine Cookies, keine externen Schriften oder CDNs; localStorage nur für Filter und Sprache. Optional zählt GoatCounter Seitenaufrufe (`site.goatcounter`): ohne Cookies und ohne personenbezogene Daten, das einzige externe Skript; die Datenschutzerklärung nennt es dann.
-- Urheberrecht: nur eigene Kurzbeschreibungen, keine kopierten Texte oder Bilder aus den Quellen; die Quelle wird verlinkt.
+- Imprint with provider details under the German Digital Services Act (Digitale-Dienste-Gesetz).
+- Privacy policy: GitHub Pages processes IP addresses on access; no cookies, no external fonts or CDNs; localStorage only for filters and language. Optionally GoatCounter counts page views (`site.goatcounter`): without cookies and without personal data, the only external script; the privacy policy then names it.
+- Copyright: only our own short descriptions, no copied texts or images from the sources; the source is linked.
 
-## Repository, Dokumentation, Secrets, Kosten
+## Repository, documentation, secrets, costs
 
-Das Repo trennt sichtbar Konfiguration, Inhalte, Daten, Code und generierte Ausgabe, damit Mensch und KI sofort sehen, was wohin gehört.
+The repo visibly separates configuration, content, data, code and generated output, so people and AIs see right away what goes where.
 
-**Sprache:** Alles Technische ist Englisch: Code, Kommentare, Docstrings, Commit-Messages, Pull Requests, Issues, Prompts, Konfigurationsschlüssel und -kommentare, Tag-IDs, Dateinamen, Log-Ausgaben und die gesamte Repo-Doku (`README.md`, `CLAUDE.md`, `docs/`). Deutsch gibt es nur in Website-Inhalten, also `i18n/de.yaml` und `content/*.de.md`. Dieses Konzept ist auf Deutsch geschrieben; Claude Code überträgt beim Umsetzen alles Technische ins Englische.
+**Language:** everything technical is English: code, comments, docstrings, commit messages, pull requests, issues, prompts, config keys and comments, tag IDs, file names, log output and all repo docs (`README.md`, `CLAUDE.md`, `docs/`, including this concept). German exists only in website content, i.e. `i18n/de.yaml` and `content/*.de.md`. This concept was first written in German and translated to English on Dec 5, 2026.
 
-**Ein Repo, Instanz im eigenen Ordner**, damit Forks Matthias' Konfiguration, Daten und Impressum nicht übernehmen:
+**One repo, the instance in its own folder**, so forks do not take over Matthias' configuration, data and imprint:
 
-- Ein öffentliches Repo `letsgau` (MIT). Code, Templates, Prompts und Doku liegen wie üblich im Hauptverzeichnis; alles Schongau-Spezifische liegt unter `instance/`, also `config.yaml`, `sources/` und `content/`.
-- Generierte Daten (`data/`, `geo/`) committet der Bot auf einen eigenen Branch `data`, nie auf `main`. So bleibt die Historie von `main` sauber, und ein Fork kopiert die Daten standardmäßig nicht mit, weil GitHub nur `main` übernimmt.
-- `letsgau init` fragt Region, Gemeinden, Name, Domain, Kontakt und Owner ab und überschreibt `instance/` mit frischen Dateien aus `examples/instance/`.
-- Schutz im Build: Er bricht ab, wenn noch Platzhalter drinstehen oder `site.owner` nicht zum GitHub-Owner des Repos passt (`GITHUB_REPOSITORY_OWNER`). Eine kopierte Config mit fremder Domain und fremdem Impressum geht so nie live.
-- Das Repo liegt unter Matthias' persönlichem GitHub-Account. Ein Umzug in eine Organisation ist später jederzeit möglich, GitHub leitet alte Links weiter.
-- Eine Aufteilung in Engine- und Instanz-Repo erst, wenn andere das Projekt ernsthaft nutzen.
+- One public repo `letsgau` (MIT). Code, templates, prompts and docs are in the root as usual; everything Schongau-specific is under `instance/`, i.e. `config.yaml`, `sources/` and `content/`.
+- Generated data (`data/`, `geo/`) is committed by the bot to a separate `data` branch, never to `main`. That keeps the history of `main` clean, and a fork does not copy the data by default, because GitHub only copies `main`.
+- `letsgau init` asks for region, municipalities, name, domain, contact and owner and replaces `instance/` with fresh files from `examples/instance/`.
+- Protection in the build: it aborts if placeholders are still in place or `site.owner` does not match the GitHub owner of the repo (`GITHUB_REPOSITORY_OWNER`). A copied config with someone else's domain and imprint never goes live that way.
+- The repo is under Matthias' personal GitHub account. Moving it to an organisation is possible at any time later; GitHub redirects old links.
+- A split into an engine repo and an instance repo only once others seriously use the project.
 
 ```text
 letsgau/                  branch main (public, MIT)
@@ -523,6 +523,7 @@ letsgau/                  branch main (public, MIT)
   CHANGELOG.md            Keep a Changelog, SemVer
   .env.example            template for local secrets
   docs/
+    CONCEPT.md            this document
     ARCHITECTURE.md       Mermaid: context, container, sequence, state
     DATA_MODEL.md         fields and rules
     CONFIGURATION.md      every option explained
@@ -557,124 +558,124 @@ branch data (bot only)
                           no longer written
 ```
 
-**Dokumentation**
+**Documentation**
 
-- `README.md` für Menschen: was das Projekt macht, Screenshot, Einrichtung in fünf Schritten (Fork, Secrets, `config.yaml`, Pages aktivieren, ersten Lauf starten), manueller Start, Domain verbinden.
-- `docs/ARCHITECTURE.md` mit den Mermaid-Diagrammen aus diesem Konzept, als C4-Kontext, Container, Sequenz und Status-Diagramm.
-- `CLAUDE.md` für KI-Assistenten: Dateikarte, wichtige Befehle, Konventionen, Verbote. Verbote: nie Secrets committen, `site/` nie von Hand ändern, Schemaänderungen nur mit Migration der JSON-Dateien, Prompt-Änderungen mit Testlauf `--dry-run`.
-- Docstrings in jedem Modul und jede Option in `config.yaml` kommentiert.
+- `README.md` for people: what the project does, a screenshot, setup in five steps (fork, secrets, `config.yaml`, enable Pages, start the first run), manual start, connecting a domain.
+- `docs/ARCHITECTURE.md` with the Mermaid diagrams from this concept, as C4 context, container, sequence and state diagrams.
+- `CLAUDE.md` for AI assistants: file map, important commands, conventions, prohibitions. Prohibitions: never commit secrets, never change `site/` by hand, schema changes only with a migration of the JSON files, prompt changes with a `--dry-run` test run.
+- Docstrings in every module and every option in `config.yaml` commented.
 
 **Secrets**
 
-- In GitHub unter Settings, Secrets: `CLAUDE_CODE_OAUTH_TOKEN` (Abo-Modus) oder `ANTHROPIC_API_KEY` (API-Modus), optional `INSTAGRAM_ACCESS_TOKEN` und `INSTAGRAM_USER_ID`. Werden verschlüsselt gespeichert, in Logs geschwärzt und beim Forken nicht mitkopiert. Der Name fürs Impressum steht als Repository-Variable `IMPRINT_NAME`, nicht im öffentlichen Code.
-- Commits und Deploy laufen über den eingebauten `GITHUB_TOKEN` mit den Rechten `contents: write`, `pages: write`, `id-token: write`.
-- Lokal: `.env` (in `.gitignore`) nach Vorlage `.env.example`.
-- In der Anthropic Console ein monatliches Ausgabelimit setzen.
+- In GitHub under Settings, Secrets: `CLAUDE_CODE_OAUTH_TOKEN` (subscription mode) or `ANTHROPIC_API_KEY` (API mode), optionally `INSTAGRAM_ACCESS_TOKEN` and `INSTAGRAM_USER_ID`. They are stored encrypted, redacted in logs and not copied when forking. The name for the imprint is the repository variable `IMPRINT_NAME`, not in the public code.
+- Commits and deploy use the built-in `GITHUB_TOKEN` with the permissions `contents: write`, `pages: write`, `id-token: write`.
+- Locally: `.env` (in `.gitignore`) following the template `.env.example`.
+- Set a monthly spending limit in the Anthropic Console.
 
-Im Abo-Modus ersetzt `CLAUDE_CODE_OAUTH_TOKEN` den `ANTHROPIC_API_KEY`; der Token wird lokal mit `claude setup-token` erzeugt.
+In subscription mode `CLAUDE_CODE_OAUTH_TOKEN` replaces `ANTHROPIC_API_KEY`; the token is created locally with `claude setup-token`.
 
-**Kosten** (grobe Erwartung, nach den ersten Läufen messen)
+**Costs** (rough expectation, measure after the first runs)
 
-| Posten | Erwartung |
+| Item | Expectation |
 | --- | --- |
-| Claude API | Im Abo-Modus keine Zusatzkosten, zählt aber gegen die Nutzungslimits des Abos. Im API-Modus vermutlich einstellig bis niedrig zweistellig in Euro pro Monat, Websuchen werden zusätzlich pro Suche abgerechnet |
-| GitHub Actions und Pages | für öffentliche Repos kostenlos |
-| OpenStreetMap Overpass | kostenlos, ohne Schlüssel, Abfragen nur bei Gebietsänderung |
-| Instagram Graph API | kostenlos, braucht ein eigenes Instagram-Profi-Konto |
-| Domain | wenige Euro pro Jahr |
+| Claude API | No extra cost in subscription mode, but counts against the subscription's usage limits. In API mode probably single to low double digits in euros per month; web searches are billed per search on top |
+| GitHub Actions and Pages | free for public repos |
+| OpenStreetMap Overpass | free, no key, queries only when the area changes |
+| Instagram Graph API | free, needs an Instagram professional account of your own |
+| Domain | a few euros per year |
 
-Die Job-Zusammenfassung jedes Laufs zeigt Tokens, Suchen und geschätzte Kosten, damit die Schätzung schnell durch echte Zahlen ersetzt wird.
+The job summary of every run shows tokens, searches and estimated cost, so the estimate is quickly replaced by real numbers.
 
-## Umsetzungsplan
+## Implementation plan
 
-Claude Code baut in neun Phasen, jede als eigener Pull Request mit Tests und aktualisierter Doku. Eine Phase gilt als fertig, wenn alle ihre Kriterien erfüllt sind.
+Claude Code builds in nine phases, each as its own pull request with tests and updated docs. A phase is done when all its criteria are met.
 
-> **Historisch:** Alle neun Phasen sind umgesetzt; die Kriterien unten zeigen den ursprünglichen Plan und werden nicht mehr abgehakt. Wo sie vom heutigen Stand abweichen (Fahrzeit und Mittelpunkt in Phase 1, `include_places`, `sources/suggested.md`), gilt die Beschreibung weiter oben.
+> **Historical:** all nine phases are implemented; the criteria below show the original plan and are no longer ticked. Where they differ from the current state (drive time and centre in phase 1, `include_places`, `sources/suggested.md`), the description further up applies.
 
-**Phase 0: Gerüst**
+**Phase 0: Scaffold**
 
-- [ ] Repo-Struktur wie oben, `pyproject.toml`, Ruff, Pytest, `ci.yml` läuft grün
-- [ ] `config.yaml` wird mit Pydantic geladen; ein Tippfehler ergibt eine klare Meldung mit Zeile und Feld
-- [ ] `python -m letsgau --help` listet alle Befehle; `README.md`, `CLAUDE.md` und `docs/ARCHITECTURE.md` als erste Fassung
+- [ ] Repo structure as above, `pyproject.toml`, Ruff, pytest, `ci.yml` runs green
+- [ ] `config.yaml` is loaded with Pydantic; a typo gives a clear message with line and field
+- [ ] `python -m letsgau --help` lists all commands; `README.md`, `CLAUDE.md` and `docs/ARCHITECTURE.md` as a first version
 
 **Phase 1: Geo**
 
-- [ ] Für Schongau und 30 Minuten entsteht eine plausible Ortsliste mit Fahrzeiten in `data/places.json`
-- [ ] Ändern von Fahrzeit oder Mittelpunkt löst Neuberechnung aus, ein zweiter Lauf ohne Änderung nicht
-- [ ] `include_places` und `exclude_places` wirken, z. B. Landsberg und Weilheim
+- [ ] For Schongau and 30 minutes, a plausible place list with drive times is created in `data/places.json`
+- [ ] Changing the drive time or the centre triggers a recomputation, a second run without change does not
+- [ ] `include_places` and `exclude_places` work, e.g. Landsberg and Weilheim
 
-**Phase 2: Event-Crawl**
+**Phase 2: Event crawl**
 
-- [ ] Ein Lauf liefert Events für 28 Tage, alle bestehen die Schema-Validierung
-- [ ] Keine Quelle stammt von einer Blacklist-Domain; jede Whitelist-Quelle wurde abgefragt
-- [ ] Jedes Event hat DE- und EN-Texte, Tags nur aus der Liste, genau einen `primary_tag`
-- [ ] `--dry-run` und `--limit-places` funktionieren
+- [ ] A run returns events for 28 days, all pass the schema validation
+- [ ] No source comes from a blacklisted domain; every whitelist source was checked
+- [ ] Every event has DE and EN texts, tags only from the list, exactly one `primary_tag`
+- [ ] `--dry-run` and `--limit-places` work
 
-**Phase 3: Merge und Status**
+**Phase 3: Merge and status**
 
-- [ ] Zwei Läufe hintereinander erzeugen keine Duplikate, Quellen werden angehängt
-- [ ] Test-Fixtures für Absage, Verschiebung, verschwundenes Event und Programmpunkte ergeben den richtigen Status bzw. `parent_id`
-- [ ] Mehrtägiges steht einmal in `events.json`; Vergangenes wird gelöscht
+- [ ] Two runs in a row create no duplicates; sources are appended
+- [ ] Test fixtures for cancellation, postponement, a vanished event and programme items give the right status or `parent_id`
+- [ ] A multi-day event is in `events.json` once; past events are deleted
 
 **Phase 4: Website**
 
-- [ ] Tagesseiten DE und EN für 21 Tage mit Abdeckungs-Hinweis, Datumsleiste, Abschnitten, Aufklappen, Programmpunkten und Status-Darstellung
-- [ ] Filter mit Ein- und Ausschluss, Suche, Gruppierung, Wischen; Einstellungen bleiben beim Blättern erhalten
-- [ ] Ein Fixture-Tag mit 100 Events ist auf einem 375 px breiten Bildschirm übersichtlich
-- [ ] Ohne JavaScript sind alle Events sichtbar; Lighthouse mobil mindestens 90 in Performance und Barrierefreiheit
+- [ ] Day pages DE and EN for 21 days with coverage note, date bar, sections, expanding, programme items and status display
+- [ ] Filter with include and exclude, search, grouping, swiping; settings are kept when paging
+- [ ] A fixture day with 100 events is easy to scan on a 375 px wide screen
+- [ ] Without JavaScript all events are visible; Lighthouse mobile at least 90 for performance and accessibility
 
-**Phase 5: KI-Lesbarkeit**
+**Phase 5: AI readability**
 
-- [ ] JSON-LD besteht den schema.org-Validator ohne Fehler
-- [ ] `llms.txt`, `events.json`, `events.ics`, `sitemap.xml`, `robots.txt` werden erzeugt
-- [ ] Abruf einer Tagesseite mit `curl` zeigt alle Events im Text
+- [ ] JSON-LD passes the schema.org validator without errors
+- [ ] `llms.txt`, `events.json`, `events.ics`, `sitemap.xml`, `robots.txt` are generated
+- [ ] Fetching a day page with `curl` shows all events in the text
 
-**Phase 6: Scheduler und Workflow**
+**Phase 6: Scheduler and workflow**
 
-- [ ] Täglicher Lauf führt nur fällige Jobs aus; Frequenzänderung in `config.yaml` wird beim nächsten Lauf beachtet
-- [ ] Button "Run workflow" mit Job-Auswahl funktioniert
-- [ ] Daten werden committet, Pages wird deployt, Job-Zusammenfassung zeigt Änderungen und Kosten
+- [ ] The daily run executes only due jobs; a frequency change in `config.yaml` is respected on the next run
+- [ ] The "Run workflow" button with job choice works
+- [ ] Data is committed, Pages is deployed, the job summary shows changes and costs
 
 **Phase 7: Discovery**
 
-- [ ] Discovery-Lauf (Sonnet) ergänzt `sources.json` und schreibt `sources/suggested.md` mit bewerteten Kandidaten
-- [ ] Wird nach Geo-Änderung automatisch ausgelöst
+- [ ] A discovery run (Sonnet) adds to `sources.json` and writes `sources/suggested.md` with rated candidates
+- [ ] It is triggered automatically after a geo change
 
-**Phase 8: Inhalte, Domain, Abschluss**
+**Phase 8: Content, domain, wrap-up**
 
-- [ ] About, "Warum ist mein Event nicht hier?", Impressum, Datenschutz als Vorlagen DE und EN
-- [ ] Eigene Domain in `README.md` beschrieben, `CNAME` wird aus `base_url` erzeugt
-- [ ] Ein frischer Fork mit anderem Mittelpunkt, z. B. Murnau, läuft nach letsgau init nur mit den README-Schritten durch und enthält keine Schongau-Daten
+- [ ] About, "Why is my event not here?", imprint, privacy policy as templates in DE and EN
+- [ ] Custom domain described in `README.md`, `CNAME` is generated from `base_url`
+- [ ] A fresh fork with a different centre, e.g. Murnau, runs through after `letsgau init` with only the README steps and contains no Schongau data
 
-## Projektorganisation in GitHub
+## Project organisation on GitHub
 
-Aufgaben, Fehler, Wünsche und Änderungen werden komplett in GitHub geführt, damit Code und To-dos an einem Ort liegen und Claude Code direkt damit arbeiten kann.
+Tasks, bugs, wishes and changes are tracked entirely on GitHub, so code and to-dos are in one place and Claude Code can work with them directly.
 
-- **Issues und Milestones:** Phase 0 legt pro Phase einen Milestone an und pro Abnahmekriterium ein Issue. Backlog-Ideen werden Issues mit Label `backlog`.
-- **Project-Board** (GitHub Projects) mit den Spalten Todo, In progress, Done. Ein Pull Request mit `Closes #12` schließt das Issue und verschiebt es automatisch.
-- **Labels:** `phase-0` bis `phase-8`, `bug`, `feature-request`, `source-suggestion`, `backlog`, `crawler-report`.
-- **Issue-Formulare** in `.github/ISSUE_TEMPLATE/` für Bug, Feature-Wunsch und Quellen-Vorschlag; dieselben Kategorien wie im Feedback-Formular.
-- **Changelog:** `CHANGELOG.md` nach Keep a Changelog, Versionen nach SemVer, Commits nach Conventional Commits. Jeder Pull Request ergänzt den Abschnitt `Unreleased`.
-- **Releases:** Jede abgeschlossene Phase wird ein Release mit Tag (`v0.1.0`, `v0.2.0`, ...). Forks können gezielt auf einen solchen Tag aktualisieren.
+- **Issues and milestones:** phase 0 creates a milestone per phase and an issue per acceptance criterion. Backlog ideas become issues with the label `backlog`.
+- **Project board** (GitHub Projects) with the columns Todo, In progress, Done. A pull request with `Closes #12` closes the issue and moves it automatically.
+- **Labels:** `phase-0` to `phase-8`, `bug`, `feature-request`, `source-suggestion`, `backlog`, `crawler-report`.
+- **Issue forms** in `.github/ISSUE_TEMPLATE/` for bug, feature request and source suggestion; the same categories as in the feedback form.
+- **Changelog:** `CHANGELOG.md` following Keep a Changelog, versions following SemVer, commits following Conventional Commits. Every pull request adds to the `Unreleased` section.
+- **Releases:** every completed phase becomes a release with a tag (`v0.1.0`, `v0.2.0`, ...). Forks can update to such a tag on purpose.
 
 ## Backlog
 
-Ideen für nach Version 1, nicht Teil der Phasen.
+Ideas for after version 1, not part of the phases.
 
-- [ ] **Crawler-Bericht als GitHub Issue:** Teilweise umgesetzt als `data/report.md` auf dem Branch `data` (ohne Issue und Benachrichtigung). Jeder Lauf öffnet ein Issue "Crawler report YYYY-MM-DD" mit Label `crawler-report`. Inhalt: neue, geänderte und abgesagte Events; fehlgeschlagene Abrufe; verworfene Einträge mit Grund (Schema, Themen-Blacklist); neue Quellen als Whitelist- und Blacklist-Kandidaten zum Abhaken; Suchen, Tokens und geschätzte Kosten. Der Bericht des Vorlaufs wird automatisch geschlossen, Benachrichtigung kommt über die GitHub-App. Braucht im Workflow zusätzlich `issues: write` und löst langfristig `sources/suggested.md` ab.
+- [ ] **Crawler report as a GitHub issue:** partly implemented as `data/report.md` on the `data` branch (without an issue or notification). Every run opens an issue "Crawler report YYYY-MM-DD" with the label `crawler-report`. Content: new, changed and cancelled events; failed fetches; dropped entries with reason (schema, topic blacklist); new sources as whitelist and blacklist candidates to tick off; searches, tokens and estimated cost. The previous run's report is closed automatically; notifications come through the GitHub app. Needs `issues: write` in the workflow and would replace `sources/suggested.md` in the long run.
 
-## Offene Punkte
+## Open points
 
-Diese Punkte sollte Matthias vor oder während Phase 0 entscheiden; für jeden gibt es einen Vorschlag, mit dem Claude Code sonst startet.
+Matthias should decide these points before or during phase 0; each has a proposal that Claude Code starts with otherwise.
 
-| Frage | Vorschlag |
+| Question | Proposal |
 | --- | --- |
-| Ist `letsgau.de` frei, bleibt der Name? | bei DENIC prüfen; bis dahin Arbeitsname Let's Gau |
-| Sprache von Code und Repo-Doku | entschieden: Englisch, siehe Abschnitt Repository |
-| Repo öffentlich oder privat? | öffentlich: Actions und Pages kostenlos; Pages für private Repos braucht einen bezahlten GitHub-Plan |
-| Lizenz | MIT |
-| Landsberg und Weilheim standardmäßig drin? | entschieden: nein; das Gebiet ist die Gemeindeliste in `region.municipalities` |
-| Kontakt-E-Mail für Quellen-Vorschläge | eigene Adresse auf der Domain |
-| Angaben für Impressum | von Matthias einzutragen |
-| Kostenlimit pro Lauf und pro Monat | 150 Suchen pro Lauf, Monatslimit in der Console nach den ersten Läufen festlegen |
-| Facebook und Instagram | Instagram umgesetzt (Graph API, Business- und Creator-Konten); Facebook erlaubt kein automatisches Auslesen und bleibt draußen |
+| Is `letsgau.de` available, does the name stay? | check with DENIC; until then the working name Let's Gau |
+| Language of code and repo docs | decided: English, see the Repository section |
+| Repo public or private? | public: Actions and Pages are free; Pages for private repos needs a paid GitHub plan |
+| Licence | MIT |
+| Landsberg and Weilheim included by default? | decided: no; the area is the municipality list in `region.municipalities` |
+| Contact email for source suggestions | an address of its own on the domain |
+| Imprint details | to be filled in by Matthias |
+| Cost limit per run and per month | 150 searches per run, set a monthly limit in the Console after the first runs |
+| Facebook and Instagram | Instagram implemented (Graph API, business and creator accounts); Facebook does not allow automated reading and stays out |

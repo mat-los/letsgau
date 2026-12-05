@@ -1,7 +1,7 @@
 # CLAUDE.md – guide for AI assistants
 
 Let's Gau is an AI-curated, static event calendar. The full spec is
-`docs/CONCEPT.md` (German, the source of truth); everything technical in the
+`docs/CONCEPT.md` (the source of truth); everything technical in the
 repo is English.
 
 ## File map
