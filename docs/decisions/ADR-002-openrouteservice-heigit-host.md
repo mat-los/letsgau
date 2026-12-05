@@ -1,6 +1,7 @@
 # ADR-002: OpenRouteService via the HeiGIT host, Overpass for places
 
-- Status: accepted
+- Status: superseded by [ADR-006](ADR-006-municipality-list.md) (OpenRouteService part); the
+  Overpass fallback list is still used
 - Date: 2026-11-08
 
 ## Context

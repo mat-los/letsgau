@@ -43,7 +43,7 @@ flowchart LR
     WF["GitHub Actions<br/>daily + manual"]
     PY["Python pipeline<br/>src/letsgau"]
     PR["prompts/"]
-    DATA[("data/*.json<br/>branch: data")]
+    DATA[("data/*.json, report.md<br/>branch: data")]
     SITE["site/<br/>generated HTML"]
   end
   OSM["OpenStreetMap Overpass"]
@@ -77,10 +77,11 @@ flowchart LR
 | `pages` | source pages as text with a SHA-256 cache (`pages.json`): unchanged pages cost no AI call |
 | `flyers` | download posters and PDFs of the flyer pages; the crawl's flyer calls with a cache (`flyers.json`) |
 | `instagram` | Graph API (Business Discovery), candidate account check, the crawl's Instagram step (`instagram.json`) |
-| `merge` | duplicates, AI tie-break and topic check, title patterns, status lifecycle, cleanup → `events.json` |
+| `merge` | duplicates, AI tie-break and topic check, title patterns, occasion grouping, status lifecycle, cleanup → `events.json` |
+| `runlog` | run log of the latest runs → `runs.json`, the operator's diagnostics report → `report.md`, the groups of the "recent changes" page |
 | `ai_runner` | Claude Code headless (subscription) or Claude API (`api_key`), JSON-schema answers, usage |
 | `models` | Pydantic models of the `data/*.json` files |
-| `build`, `feeds` | HTML DE/EN, JSON-LD, JSON, ICS, `llms.txt`, sitemap, robots |
+| `build`, `feeds` | HTML DE/EN (day pages, content pages, feedback, "recent changes", `404.html`), JSON-LD, JSON, ICS, `llms.txt`, sitemap, robots |
 | `init` | set up a fresh instance from `examples/instance/` |
 | `util` | shared helpers: paths, URLs, prompt templates, JSON files, logging |
 
@@ -109,7 +110,8 @@ sequenceDiagram
     E->>M: candidates and known events seen again
     M->>M: match against events.json, title patterns, Haiku tie-break and topic check, cleanup
   end
-  S->>B: build HTML DE/EN, JSON, ICS, llms.txt
+  S->>S: add the runs to runs.json, rewrite report.md
+  S->>B: build HTML DE/EN, "recent changes", 404, JSON, ICS, llms.txt
   B->>A: commit data/ to the data branch, deploy Pages
 ```
 

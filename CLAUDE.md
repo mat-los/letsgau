@@ -13,18 +13,21 @@ repo is English.
 | `docs/reviews/` | code and efficiency reviews with instructions for follow-up work |
 | `docs/ARCHITECTURE.md` | Mermaid diagrams: context, container, sequence, status |
 | `docs/DATA_MODEL.md`, `docs/CONFIGURATION.md`, `docs/OPERATIONS.md` | reference docs |
-| `docs/decisions/` | ADRs (`ADR-001` … `ADR-005`) |
+| `docs/decisions/` | ADRs (`ADR-001` … `ADR-007`) |
 | `instance/config.yaml` | the Schongau instance config, validated by `src/letsgau/config.py` |
 | `instance/sources/` | `whitelist.yaml`, `blacklist.yaml`, `flyers.yaml` (pages read as images/PDFs), `venues.yaml` (venue → place corrections), `instagram.yaml` (Instagram accounts), `instagram_candidates.yaml` (unconfirmed, checked by profile), `suggested.md` |
 | `instance/content/` | Markdown content pages (`*.de.md`, `*.en.md`) |
 | `examples/instance/` | templates with `{{PLACEHOLDER}}`s for `letsgau init` |
-| `src/letsgau/` | `cli`, `init`, `scheduler`, `config`, `models`, `geo`, `discovery`, `crawl`, `pages`, `flyers`, `instagram`, `merge`, `ai_runner`, `build`, `feeds`, `util` |
+| `src/letsgau/` | `cli`, `init`, `scheduler`, `config`, `models`, `geo`, `discovery`, `crawl`, `pages`, `flyers`, `instagram`, `merge`, `runlog`, `ai_runner`, `build`, `feeds`, `util` |
 | `prompts/` | `discovery.md`, `instagram_session.md` (scheduled lookup session), `instagram_screen.md`, `events.md`, `merge.md` |
-| `templates/`, `static/`, `i18n/` | Jinja2 templates, CSS/JS, UI strings (`de.yaml`, `en.yaml`) |
+| `templates/`, `static/`, `i18n/` | Jinja2 templates, CSS/JS, UI strings (`de.yaml`, `en.yaml`); each folder has a README |
 | `tests/` | pytest; AI responses are recorded fixtures, tests never call an AI |
-| `.github/workflows/` | `ci.yml` (lint + tests), `geo-check.yml` / `crawl-check.yml` / `site-check.yml` (live checks), `run.yml` (pipeline, Phase 6) |
+| `.github/workflows/` | `ci.yml` (lint + tests), `geo-check.yml` / `crawl-check.yml` / `site-check.yml` (live checks), `run.yml` (the daily pipeline and deploy) |
 
 Generated: `site/` (gitignored), `data/` and `geo/` (bot-only `data` branch).
+On the `data` branch, `data/runs.json` logs the latest runs and `data/report.md`
+is the operator's diagnostics report (failed runs, dropped candidates, source
+health); read it first when asked why an event is missing or what a run did.
 
 ## Commands
 

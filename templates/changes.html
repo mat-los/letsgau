@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block main %}
+<article class="page changes">
+<h1>{{ title }}</h1>
+<p class="intro">{{ t('changes_intro') }}</p>
+{% for g in groups %}
+<section>
+<h2>{{ g.heading }}</h2>
+<p class="sum">{{ g.summary }}</p>
+{% for kind, items, more in g.lists %}
+{% if items %}
+{% if g.lists | length > 1 %}<p class="kind">{{ kind }}</p>{% endif %}
+<ul>
+{% for i in items %}<li>{% if i.href %}<a href="{{ i.href }}">{{ i.title }}</a>{% else %}{{ i.title }}{% endif %} <span class="when">{{ i.when }}</span></li>
+{% endfor %}
+{% if more %}<li>{{ t('changes_more', count=more) }}</li>{% endif %}
+</ul>
+{% endif %}
+{% endfor %}
+</section>
+{% else %}
+<p>{{ t('changes_empty') }}</p>
+{% endfor %}
+</article>
+{% endblock %}

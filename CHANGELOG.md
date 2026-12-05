@@ -7,8 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Run log: every events and discovery run (and every failed run) is logged to
+  `data/runs.json` (latest 10 per job), and `data/report.md` on the `data` branch is
+  rewritten as the operator's diagnostics report: what needs attention, run health,
+  candidates dropped with the reason, merged duplicates, source and Instagram health,
+  and what waits for review (ADR-007).
+- Site: a "Letzte Änderungen" / "Recent changes" page (`/de/neu/`, `/en/new/`, linked
+  next to "Zuletzt aktualisiert" in the footer, `noindex`) lists the new, cancelled and
+  moved events of the latest runs, each linked to its day.
+
 ### Changed
 
+- Docs brought up to date with the code: CONCEPT (region as a list of municipalities,
+  Instagram, page cache, run log; the phase plan marked historical), ARCHITECTURE,
+  DATA_MODEL (all data files, `kind`, merge rules, run log), OPERATIONS (removed miss
+  counter, 404 and recent-changes pages, the report), README, CLAUDE.md and the folder
+  READMEs; ADR-006 records the switch from the drive-time area to municipalities and
+  supersedes ADR-002's OpenRouteService part; ADR-007 records the run log and report.
 - Instance: `letsgau.de` (this site) is blacklisted so it is never read as a source.
 - Content: the about page explains duplicates, cancellations, moved dates and the
   search for new sources; the missing-event page no longer says the AI cannot read

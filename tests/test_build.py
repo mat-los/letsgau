@@ -549,3 +549,64 @@ def test_day_description_says_one_event_in_the_singular(tmp_path: Path) -> None:
     html = page(tmp_path / "site", "de/2026-11-14")
     assert '<meta name="description" content="1 Event. Konzerte' in html
     assert "1 event. Concerts" in page(tmp_path / "site", "en/2026-11-14")
+
+
+def test_changes_page_without_run_log_lists_first_seen_days(site: Path) -> None:
+    html = page(site, "de/neu")
+    assert '<meta name="robots" content="noindex">' in html
+    assert "<h1>Letzte Änderungen</h1>" in html
+    assert "Montag, 9. November 2026" in html  # first_seen of the fixture events
+    assert "100 neu" in html  # main events only; programme items are not listed
+    assert "und 75 weitere" in html  # 25 listed, the rest counted
+    assert 'href="../../en/new/"' in html or "en/new/" in html
+    # the footer of every page links the page
+    assert 'href="../../de/neu/">Letzte Änderungen</a>' in page(site, "de/2026-11-14")
+    assert "<h1>Recent changes</h1>" in page(site, "en/new")
+
+
+def test_changes_page_shows_logged_runs_with_links(tmp_path: Path) -> None:
+    from letsgau import runlog
+    from letsgau.models import RunEvent, RunLogEntry, RunsFile
+
+    stored = EventsFile.model_validate_json(FIXTURE.read_text(encoding="utf-8")).events
+    by_id = {e.id: e for e in stored}
+
+    def ref(key: str) -> RunEvent:
+        return runlog._event(by_id[key])
+
+    run = RunLogEntry(
+        job="events",
+        started=datetime(2026, 11, 12, 1, 0, tzinfo=UTC),
+        ok=True,
+        added=[ref("2026-11-14-ev5")],
+        cancelled=[ref("2026-11-14-ev5")],
+        postponed=[ref("2026-11-14-ev7")],
+    )
+    data = tmp_path / "data"
+    data.mkdir()
+    shutil.copy(FIXTURE, data / "events.json")
+    (data / "runs.json").write_text(
+        RunsFile(updated_at=NOW, runs=[run]).model_dump_json(), encoding="utf-8"
+    )
+    build.build(load_config(CONFIG_PATH), data_dir=data, site_dir=tmp_path / "site", now=NOW)
+    html = page(tmp_path / "site", "de/neu")
+    assert "Donnerstag, 12. November 2026" in html
+    assert "1 neu · 1 abgesagt · 1 verschoben" in html
+    assert 'href="../../de/2026-11-14/#2026-11-14-ev5"' in html
+    # the postponed event's new date is not stored in the fixture: listed without a link
+    moved = by_id["2026-11-14-ev7"].title.de
+    assert f"<li>{moved} <span" in html
+
+    # with the new date stored, the moved event links to it
+    stored = [
+        e.model_copy(update={"postponed_to": "2026-11-14-ev70"}) if e.id == "2026-11-14-ev7" else e
+        for e in stored
+    ]
+    (data / "events.json").write_text(
+        EventsFile(updated_at=NOW, events=stored).model_dump_json(by_alias=True), encoding="utf-8"
+    )
+    build.build(load_config(CONFIG_PATH), data_dir=data, site_dir=tmp_path / "site", now=NOW)
+    html = page(tmp_path / "site", "de/neu")
+    assert f'href="../../de/2026-11-14/#2026-11-14-ev70">{moved}</a>' in html
+    # older days come from first_seen, after the logged run
+    assert html.index("12. November") < html.index("9. November")

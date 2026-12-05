@@ -1,19 +1,25 @@
 # Data model
 
-Four JSON files in `data/` (on the `data` branch) hold the entire state. Each
-event is stored exactly once, even if it spans several days or appears on
-several pages. Past events are deleted during merge; Git history is the record.
+The files in `data/` (on the `data` branch, written only by the bot) hold the
+entire state. Each event is stored exactly once, even if it spans several days
+or appears on several pages. Past events are deleted during merge; Git history
+is the record.
 
 | File | Content |
 | --- | --- |
 | `data/places.json` | places of the configured municipalities with coordinates, plus a fingerprint of the municipality list |
 | `data/sources.json` | known sources with origin, status and hit statistics |
 | `data/events.json` | all events from yesterday to `store_days` ahead (searched up to `crawl_days`) |
+| `data/pages.json` | source pages already read as text, by URL, with the events found on them |
 | `data/flyers.json` | flyer files already read by the AI, by SHA-256 of the file, with the events found on them |
+| `data/instagram.json` | Instagram accounts, posts already read, rejected candidates, venues seen by discovery |
 | `data/state.json` | last run per job, geo fingerprint, usage of the last run |
+| `data/runs.json` | the latest runs per job: what each changed and left out |
+| `data/suggested.md` | whitelist and blacklist candidates from discovery (ADR-004) |
+| `data/report.md` | the operator's diagnostics report, generated from the files above |
 
-Pydantic models live in `src/letsgau/models.py` and are completed in the
-phases that write each file. Data models reject unknown keys.
+Pydantic models live in `src/letsgau/models.py`. Data models reject unknown
+keys, so schema drift is caught when a file is loaded.
 
 ## Flyer cache (`data/flyers.json`)
 
@@ -100,7 +106,8 @@ and ignored); the next geo run rewrites the file without them.
 
 ## State (`data/state.json`)
 
-Phase 1 version; Phase 6 adds the run history it needs for the scheduler.
+Written by the scheduler and the stages; the scheduler decides from it which
+jobs are due.
 
 | Field | Rule |
 | --- | --- |
@@ -129,6 +136,7 @@ Phase 1 version; Phase 6 adds the run history it needs for the scheduler.
   "primary_tag": "market-festival",
   "tags": ["market-festival", "food-drink"],
   "status": "scheduled",
+  "kind": "event",
   "postponed_to": null,
   "sources": [ { "url": "https://...", "primary": true, "first_seen": "2026-11-09", "last_seen": "2026-11-12" } ],
   "first_seen": "2026-11-09", "last_verified": "2026-11-12"
@@ -176,8 +184,15 @@ Merge rules (Phase 3, `src/letsgau/merge.py`):
 - **Not found again:** the event stays as it is. The crawl is an AI search that
   does not find every event on every run, so a missing hit is no evidence that an
   event was dropped; only an explicit cancellation or new date changes the status.
-- **Topic check:** new events matching `excluded_topics` (judged by the merge
-  model) are dropped and logged.
+- **Topic check:** new and stored events matching `excluded_topics` (judged by
+  the merge model) are dropped or removed and logged; events whose German title
+  matches `excluded_title_patterns` are removed without asking the AI, and
+  entries the crawl calls `offer` are removed.
+- **Occasions:** acts announced one by one at the same venue on the same day
+  that the merge model calls one occasion get a main event added by the merge
+  (its title and description from the model), with the acts as its program
+  items. A main event whose only item is on the same day with a nearly
+  identical title (similarity ≥ 0.7) is folded into one entry.
 - **Cleanup:** events whose last day is before yesterday are deleted.
 
 ## Source (`data/sources.json`)
@@ -203,6 +218,30 @@ URLs that differ only in a pagination parameter (`os`, `page`, `seite`,
 `offset`) are one source: they are combined when the file is loaded (the entry
 with the most hits stays, hits are summed, the best rating is kept). Files
 without the sweep fields load unchanged (defaults `null` / `0`).
+
+## Run log (`data/runs.json`)
+
+Written by the scheduler after every events and discovery run and every failed
+geo, discovery or events run (not in a dry run; `src/letsgau/runlog.py`).
+`{"schema_version": 1, "updated_at": "<UTC>", "runs": [...]}`, newest first,
+the latest 10 runs per job. Read by the site's "recent changes" page and by
+`data/report.md`. A missing or unreadable file is started anew; deleting it
+only empties the page and the report until the next runs.
+
+| Field | Rule |
+| --- | --- |
+| `job`, `started`, `ok`, `error` | `geo`, `discovery` or `events`; UTC start of the stage; whether it succeeded, else why not (≤ 500 characters) |
+| `seconds`, `usage` | duration of the stage; AI usage as in `state.json` |
+| `events_total` | events run: stored events after the merge |
+| `added`, `cancelled`, `postponed` | events run: events that were new, newly cancelled or moved, each `{id, title: {de, en}, date}` (first day); `postponed` names the event at its old date (its `postponed_to` in `events.json` leads to the new one) |
+| `updated`, `deleted` | events run: counts of events updated and of past events deleted |
+| `merged` | events run: duplicates merged, as `new title -> stored title` |
+| `excluded`, `rejected` | events run: `{title, reason}` of events removed or dropped by topic, title pattern or as offers, and of candidates the validation dropped |
+| `sources_read`, `sources_with_events`, `sources_unreachable` | events run: sources a call read, those with an event, and the URLs that could not be read |
+| `warnings`, `notes` | batch errors, whitelist sources a batch did not check; the AI's free-text remarks per batch |
+| `sources_added`, `instagram_added` | discovery run: new sources (URLs) and Instagram accounts |
+
+Every list holds at most 60 entries.
 
 ## Schema changes
 
