@@ -52,6 +52,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Site: a `404.html` forwards missing pages (e.g. a day that has passed) straight to the
+  start page in the same language instead of GitHub's "not found" page.
 - Merge: acts of one occasion announced separately (e.g. each band of the Juze
   anniversary in its own Instagram post) are grouped. The merge model names the occasion,
   the merge adds a main event and makes the acts its programme items. A stored programme

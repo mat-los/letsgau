@@ -291,6 +291,15 @@ def test_metadata_and_links(site: Path) -> None:
     assert "Zuletzt aktualisiert: <time" in html and "13.11. 21:00" in html
 
 
+def test_missing_pages_redirect_to_the_start_page(site: Path) -> None:
+    """GitHub Pages serves 404.html for a passed day page; it forwards to the start page."""
+    html = (site / "404.html").read_text(encoding="utf-8")
+    assert '<meta name="robots" content="noindex">' in html
+    assert '<meta http-equiv="refresh" content="0; url=/de/">' in html
+    assert 'var base = "", langs = ["de", "en"]' in html
+    assert 'location.replace(base + "/" + lang + "/")' in html
+
+
 def test_assets_are_small_and_local(site: Path) -> None:
     js = (site / "assets" / "app.js").stat().st_size
     assert js < 14_000  # raised from 10 KB (search, folding, date bar) and 12 KB (filter panel)
