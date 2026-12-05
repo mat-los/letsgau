@@ -423,3 +423,67 @@ class SourcesFile(_DataModel):
     schema_version: Literal[1] = 1
     updated_at: datetime
     sources: list[Source] = []
+
+
+# --- run log ------------------------------------------------------------------------------
+
+
+class RunEvent(_DataModel):
+    """An event named in the run log: enough to list and link it."""
+
+    id: str
+    title: LocalizedText
+    date: date
+    """First day of the event."""
+
+
+class RunDropped(_DataModel):
+    """A candidate or event the run left out, with the reason."""
+
+    title: str
+    reason: str
+
+
+class RunLogEntry(_DataModel):
+    """One run of a job in ``data/runs.json``; rules in docs/DATA_MODEL.md."""
+
+    job: Literal["geo", "discovery", "events"]
+    started: datetime
+    ok: bool
+    error: str = ""
+    """Why the run failed (empty for a successful run)."""
+    seconds: float = 0.0
+    usage: Usage = Usage()
+    # events runs
+    events_total: int = 0
+    """Stored events after the merge."""
+    added: list[RunEvent] = []
+    cancelled: list[RunEvent] = []
+    postponed: list[RunEvent] = []
+    updated: int = 0
+    deleted: int = 0
+    """Past events deleted by the cleanup."""
+    merged: list[str] = []
+    """Duplicates merged by similarity or the AI tie-break: "new title -> stored title"."""
+    excluded: list[RunDropped] = []
+    """Events removed or dropped by topic, title pattern or as offers."""
+    rejected: list[RunDropped] = []
+    """Candidates the validation dropped (outside the area, past date, schema, ...)."""
+    sources_read: int = 0
+    sources_with_events: int = 0
+    sources_unreachable: list[str] = []
+    warnings: list[str] = []
+    """Batch errors and whitelist sources a batch did not check."""
+    notes: list[str] = []
+    """Free-text remarks of the AI per batch (moved or unreachable pages, ...)."""
+    # discovery runs
+    sources_added: list[str] = []
+    instagram_added: list[str] = []
+
+
+class RunsFile(_DataModel):
+    """``data/runs.json``: the latest runs per job, newest first."""
+
+    schema_version: Literal[1] = 1
+    updated_at: datetime
+    runs: list[RunLogEntry] = []

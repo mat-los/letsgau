@@ -36,9 +36,9 @@ from zoneinfo import ZoneInfo
 import yaml
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 
-from letsgau import feeds
+from letsgau import feeds, runlog
 from letsgau.config import DEFAULT_CONFIG_PATH, Config, find_placeholders
-from letsgau.models import Event, EventsFile, EventStatus, PlacesFile, State
+from letsgau.models import Event, EventsFile, EventStatus, PlacesFile, RunEvent, RunsFile, State
 from letsgau.util import DATA_DIR
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -306,6 +306,10 @@ class Site:
     warnings: list[str] = field(default_factory=list)
     state: State = field(default_factory=State)
     """``data/state.json``: the last runs of the jobs, shown in the footer."""
+    runs: RunsFile | None = None
+    """``data/runs.json``: the latest runs, shown on the "recent changes" page."""
+    stored: list[Event] = field(default_factory=list)
+    """All stored events, postponed ones included (the "recent changes" page)."""
 
     @cached_property
     def date_bar(self) -> list[tuple[date, int]]:
@@ -389,6 +393,7 @@ def base_context(site: Site, lang: str, depth: int) -> dict[str, Any]:
         "updated": f"{format_date(t, local.date(), 'short')} {local:%H:%M}",
         "updated_iso": site.generated_at.isoformat(),
         "job_runs": job_runs(t, site.state, ZoneInfo(config.site.timezone)),
+        "changes_path": CHANGES_PATH.get(lang, CHANGES_PATH["en"]),
         "tag_label": {tag.id: getattr(tag, lang) for tag in config.tags},
         "fmt": lambda d, style="long": format_date(t, d, style),
         "date_bar": site.date_bar,
@@ -632,6 +637,13 @@ def job_runs(t: Texts, state: State, tz: ZoneInfo) -> list[JobRun]:
     return runs
 
 
+def _load_stored(data_dir: Path) -> list[Event]:
+    path = data_dir / "events.json"
+    if not path.exists():
+        return []
+    return EventsFile.model_validate_json(path.read_text(encoding="utf-8")).events
+
+
 def _load_places(data_dir: Path) -> PlacesFile | None:
     path = data_dir / "places.json"
     if not path.exists():
@@ -664,6 +676,8 @@ def build(
         days=[today + timedelta(days=i) for i in range(config.window.display_days)],
         generated_at=now,
         state=_load_state(data_dir),
+        runs=runlog.load_runs(data_dir),
+        stored=_load_stored(data_dir),
     )
     env = make_env()
     pages = load_content(config, content_dir)
@@ -734,6 +748,11 @@ def build(
         write(
             site_dir / lang / FEEDBACK_PATH / "index.html",
             render_feedback(env, site, lang, intros.get(lang)),
+        )
+    for lang in config.site.languages:
+        write(
+            site_dir / lang / CHANGES_PATH.get(lang, CHANGES_PATH["en"]) / "index.html",
+            render_changes(env, site, lang),
         )
     (site_dir / ".nojekyll").write_text("", encoding="utf-8")
     cname = custom_domain(config.site.base_url)
@@ -908,6 +927,95 @@ def render_feedback(env: Environment, site: Site, lang: str, intro: ContentPage 
         noindex=True,
     )
     return env.get_template("feedback.html").render(**ctx)
+
+
+# --- recent changes -------------------------------------------------------------------------
+
+CHANGES_PATH = {"de": "neu", "en": "new"}
+"""Path of the "recent changes" page per language (linked from the footer, noindex)."""
+CHANGES_SHOWN = 25
+"""Events listed per kind and run; the rest is counted ("and 12 more")."""
+
+
+@dataclass
+class ChangeItem:
+    title: str
+    when: str
+    href: str | None
+    """Link to the event on its next shown day, if it is shown."""
+
+
+@dataclass
+class ChangeGroup:
+    heading: str
+    summary: str
+    lists: list[tuple[str, list[ChangeItem], int]]
+    """(label, items, number not listed) per kind: new, cancelled, moved."""
+
+
+def render_changes(env: Environment, site: Site, lang: str) -> str:
+    """The "recent changes" page: per events run the new, cancelled and moved events
+    (:func:`runlog.recent_changes`); no internals such as sources, costs or dropped items."""
+    ctx = base_context(site, lang, depth=2)
+    t: Texts = ctx["t"]
+    tz = ZoneInfo(site.config.site.timezone)
+    shown = {e.id: e for e in site.events}
+    stored = {e.id: e for e in site.stored}
+
+    def item(event: RunEvent) -> ChangeItem:
+        target = shown.get(event.id)
+        if target is None and event.id in stored:  # a postponed event: link its new date
+            target = shown.get(stored[event.id].postponed_to or "")
+        day = next((d for d in site.days if target and active_on(target, d)), None)
+        href = f"{ctx['root']}{page_path(lang, day)}#{target.id}" if target and day else None
+        when = f"{t['weekdays_short'][event.date.weekday()]} {format_date(t, event.date, 'short')}"
+        return ChangeItem(event.title.de if lang == "de" else event.title.en, when, href)
+
+    def listed(label: str, events: list[RunEvent]) -> tuple[str, list[ChangeItem], int]:
+        ordered = sorted(events, key=lambda e: (e.date, e.title.de))
+        items = [item(e) for e in ordered[:CHANGES_SHOWN]]
+        return label, items, max(0, len(ordered) - CHANGES_SHOWN)
+
+    groups = []
+    runs = site.runs or RunsFile(updated_at=site.generated_at)
+    for day, run, added in runlog.recent_changes(runs, site.stored, tz):
+        cancelled = run.cancelled if run else []
+        moved = run.postponed if run else []
+        parts = [
+            t(key, count=len(events))
+            for key, events in (
+                ("changes_new", added),
+                ("changes_cancelled", cancelled),
+                ("changes_moved", moved),
+            )
+            if events
+        ]
+        groups.append(
+            ChangeGroup(
+                heading=format_date(t, day),
+                summary=" · ".join(parts) or t("changes_none"),
+                lists=[
+                    listed(t("changes_label_new"), added),
+                    listed(t("changes_label_cancelled"), cancelled),
+                    listed(t("changes_label_moved"), moved),
+                ],
+            )
+        )
+    for group in groups:  # show a kind's label only if the run has more than one kind
+        group.lists = [entry for entry in group.lists if entry[1]]
+    path = CHANGES_PATH.get(lang, CHANGES_PATH["en"])
+    ctx.update(
+        title=t("nav_changes"),
+        description=t("changes_intro"),
+        canonical=f"{lang}/{path}/",
+        alternates={
+            other: f"{other}/{CHANGES_PATH.get(other, CHANGES_PATH['en'])}/"
+            for other in site.config.site.languages
+        },
+        groups=groups,
+        noindex=True,
+    )
+    return env.get_template("changes.html").render(**ctx)
 
 
 def run(

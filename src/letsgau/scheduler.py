@@ -14,7 +14,9 @@ The workflow starts once a day (``--job auto``). This module reads
 A failing stage does not stop the build (the website must show the right
 "today"), but the run ends with a non-zero exit code. Every run writes a
 summary (stages, event changes, searches, tokens, cost) to stdout and, in
-GitHub Actions, to the job summary.
+GitHub Actions, to the job summary. Events and discovery runs (and failed runs of any
+stage) are added to ``data/runs.json``, which also rewrites ``data/report.md``
+(:mod:`letsgau.runlog`).
 """
 
 from __future__ import annotations
@@ -28,6 +30,7 @@ from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
 
+from letsgau import runlog
 from letsgau.config import WEEKDAYS, Config
 from letsgau.models import State, Usage
 from letsgau.util import DATA_DIR, logger
@@ -143,6 +146,16 @@ def save_run(stage: str, now: datetime, data_dir: Path = DATA_DIR, *, ok: bool =
     path.write_text(state.model_dump_json(indent=2) + "\n", encoding="utf-8")
 
 
+def _log_run(stage: str, started: datetime, data_dir: Path, **kwargs: Any) -> bool:
+    """Add the stage's run to ``data/runs.json``; a failure here never fails the run."""
+    try:
+        runlog.record(runlog.entry_for(stage, started.replace(microsecond=0), **kwargs), data_dir)
+    except (OSError, ValueError) as exc:
+        _log(f"could not write the run log: {exc}")
+        return False
+    return True
+
+
 def decide(stage: str, config: Config, state: State, today: date, events_ran: bool) -> str | None:
     """Why ``stage`` is due, or ``None`` if it is not."""
     tz = ZoneInfo(config.site.timezone)
@@ -187,6 +200,7 @@ def execute(
     )
     events_ran = False
     failed_before_build = False
+    logged = False
     for stage in wanted:
         if job == "auto":
             reason = decide(stage, config, load_state(data_dir), today, events_ran)
@@ -206,8 +220,10 @@ def execute(
             print(f"error: stage {stage!r}: {exc}", file=sys.stderr)
             report.stages.append(StageResult(stage, "failed", str(exc)))
             failed_before_build = True
-            if not dry_run:  # before the build, so the site footer shows it
+            if not dry_run:  # before the build, so the site footer and run log show it
                 save_run(stage, now, data_dir, ok=False)
+                if stage in (*runlog.LOGGED_JOBS, "geo"):
+                    logged |= _log_run(stage, started, data_dir, ok=False, error=str(exc))
             continue
         seconds = (datetime.now(UTC) - started).total_seconds()
         report.stages.append(StageResult(stage, "ok", reason, result, round(seconds, 1)))
@@ -215,8 +231,21 @@ def execute(
             events_ran = True
         if not dry_run:
             save_run(stage, now, data_dir)
+            if stage in runlog.LOGGED_JOBS:
+                logged |= _log_run(
+                    stage, started, data_dir, ok=True, result=result, seconds=seconds
+                )
     if failed_before_build:
         _log("a stage failed; see the errors above")
+    if logged:
+        try:
+            runlog.write_report(
+                data_dir,
+                timezone=config.site.timezone,
+                candidates_file=Path(config.sources.instagram_candidates_file),
+            )
+        except (OSError, ValueError) as exc:  # the report is not worth failing the run
+            _log(f"could not write the run report: {exc}")
     write_summary(report, dry_run=dry_run)
     return report
 

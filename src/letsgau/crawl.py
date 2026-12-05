@@ -1077,6 +1077,10 @@ class CrawlResult:
     source a successful call of this run read (see :func:`discovery.record_sweeps`)."""
     index: PlaceIndex | None = None
     """Places and venues of this run (the merge applies the venues file to stored events)."""
+    before: list[Event] = field(default_factory=list)
+    """Stored events before the merge (set by :func:`run`; titles for the run log)."""
+    stored: list[Event] = field(default_factory=list)
+    """Stored events after the merge (set by :func:`run`; titles for the run log)."""
 
 
 def _same_source(url: str, checked: str) -> bool:
@@ -1714,6 +1718,8 @@ def run(
         excluded_title=config.excluded_title,
     )
     result.merge = report
+    result.before = list(existing.events) if existing is not None else []
+    result.stored = list(merged.events)
     print(
         f"merge: {len(report.added)} new, {len(report.updated)} updated "
         f"({len(report.merged_fuzzy)} by similarity), {len(report.cancelled)} cancelled, "

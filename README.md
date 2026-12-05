@@ -20,9 +20,9 @@ engines and by AI assistants.
 ```mermaid
 flowchart LR
   CFG["instance/config.yaml"] --> PY["Python pipeline"]
-  PY --> GEO["Geo: places within X min"]
+  PY --> GEO["Geo: places of the municipalities"]
   PY --> AI["Claude: discover sources, crawl events"]
-  PY --> DATA[("data/*.json")]
+  PY --> DATA[("data/*.json, report.md")]
   DATA --> SITE["static site (DE/EN)"]
   SITE --> PAGES["GitHub Pages"]
 ```
@@ -73,6 +73,14 @@ More detail in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 `events`, `build` or `all` (also from the GitHub mobile app). Details, costs and
 debugging: [docs/OPERATIONS.md](docs/OPERATIONS.md).
 
+### See what the runs did
+
+- On the website, "Letzte Änderungen" / "Recent changes" in the footer lists
+  the new, cancelled and moved events of the latest runs.
+- `data/report.md` on the `data` branch is the operator's report: failed runs,
+  warnings, unreachable or quiet sources, candidates the AI dropped and why,
+  merged duplicates, Instagram problems and what waits for review.
+
 ### Use your own domain
 
 1. Set `site.base_url` in `instance/config.yaml` to your domain, e.g.
@@ -118,7 +126,7 @@ Compute the places of the configured municipalities (OpenStreetMap, no key neede
 python -m letsgau run --job geo --dry-run
 ```
 
-Crawl events for the three nearest municipalities without writing anything (needs
+Crawl events for the first three municipalities without writing anything (needs
 `data/places.json` and `CLAUDE_CODE_OAUTH_TOKEN` or, with `ai.auth: api_key`,
 `ANTHROPIC_API_KEY`):
 

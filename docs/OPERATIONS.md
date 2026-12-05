@@ -68,7 +68,7 @@ python -m letsgau run --job events --dry-run --limit-places 3
   configured `ai.auth` mode.
 - Prints every event and writes `data/events.json` and the usage to
   `data/state.json` (not with `--dry-run`). `--limit-places N` crawls only the
-  N nearest municipalities.
+  first N municipalities (in the order of `region.municipalities`).
 - Places are grouped by municipality (`municipality` in `places.json`); the
   prompt lists each municipality with its districts, and events keep the exact
   district as their place.
@@ -97,8 +97,8 @@ python -m letsgau run --job events --dry-run --limit-places 3
     `deep_check_days` and reports date, time, cancellation or postponement.
     Events that a source call of the same run already reported again count as
     confirmed and are left out, and so are events whose source page was read
-    as text in this run (found there, or no longer listed: then the merge
-    counts a miss), and events whose primary source is an Instagram or Facebook
+    as text in this run (found there, or no longer listed), and events whose
+    primary source is an Instagram or Facebook
     post (a fetch gets no content there); if none remain, the re-check call is
     skipped;
   - the open search (every other run with `depth.open_search: alternate`, the
@@ -116,9 +116,9 @@ python -m letsgau run --job events --dry-run --limit-places 3
 
   All answers go through the same merge, which
   removes duplicates between the calls. If a call fails, the events of the
-  other calls are kept, but the batch does not count as covered, so no stored
-  event is marked as missed. `0` gives one combined call per batch (cheaper,
-  less complete).
+  other calls are kept and the failure is listed as a warning. An event that is
+  not found again keeps its status (a missing hit is no evidence that it was
+  dropped). `0` gives one combined call per batch (cheaper, less complete).
 - Flyer pages (`sources.flyers_file`) get one extra call each: the pipeline
   downloads up to `max_files` posters and PDFs (`src/letsgau/flyers.py`) and the
   model reads them without web access (Claude Code: Read on a temporary
@@ -211,7 +211,7 @@ python -m letsgau sources --check
 
 Lists every whitelist URL (templates expanded for the municipalities in
 `data/places.json`) with its HTTP status. The *Crawl check* workflow runs it for
-the 30-minute area and shows the result in the job summary.
+the configured municipalities and shows the result in the job summary.
 
 ### Live check on GitHub
 
@@ -294,10 +294,22 @@ python -m letsgau run --job discovery --dry-run --limit-places 2
 python -m letsgau run --job build
 ```
 
-- Renders `site/` from `data/events.json` (and `data/places.json` for grouping
-  by distance): `/<lang>/` (today) and `/<lang>/<YYYY-MM-DD>/` for
+- Renders `site/` from `data/events.json` (and `data/places.json` for the
+  grouping by place): `/<lang>/` (today) and `/<lang>/<YYYY-MM-DD>/` for
   `display_days` days in every language, plus `/` (language redirect).
   "Today" is the date in `site.timezone`.
+- `/404.html`: GitHub Pages serves it for every missing path, e.g. a day page
+  that has passed. It forwards at once to the start page in the language of
+  the path (`/en/2026-11-28/` → `/en/`; other paths: the stored or default
+  language, like `/`; without JavaScript the default language). It is
+  `noindex`, and the HTTP status stays 404, so search engines drop old pages.
+- `/de/neu/` and `/en/new/` ("Letzte Änderungen" / "Recent changes", linked
+  next to "Zuletzt aktualisiert" in the footer, `noindex`, not in the sitemap):
+  per events run of `data/runs.json` the new, cancelled and moved events, each
+  linked to its next shown day. While fewer than 10 runs are logged, older days
+  are filled in from the events' `first_seen` dates (new events only). It shows
+  nothing internal: no sources, costs or dropped candidates (those are in
+  `data/report.md`, see *Run log and report*).
 - Links are relative, so the folder works on a custom domain and on
   `<owner>.github.io/<repo>/`; canonical and hreflang use `site.base_url`.
 - Aborts if `config.yaml` still has placeholders or, in GitHub Actions,
@@ -368,6 +380,36 @@ changes to `data` as `letsgau-bot` and deploys `site/` with the official Pages
 actions. The job summary lists the stages, event changes (new, updated,
 cancelled, postponed, excluded, deleted) and the AI usage.
 
+### Run log and report
+
+After every events and discovery run (and every failed geo, discovery or
+events run) the scheduler adds an entry to `data/runs.json` (the latest 10
+runs per job, see [DATA_MODEL.md](DATA_MODEL.md#run-log-dataruns-json)) and
+rewrites **`data/report.md`** on the `data` branch, the operator's diagnostics
+report (`src/letsgau/runlog.py`). Read it on GitHub (branch `data`,
+`data/report.md`). It has these sections:
+
+- **Needs attention**: failed runs, warnings of the latest events run
+  (failed batches, whitelist sources a batch did not check), unreachable
+  sources, a cost jump (the latest run cost more than twice the median of the
+  earlier ones), an Instagram token that was refused, accounts that cannot be
+  read, dormant sources.
+- **Latest runs**: one line per run with result, duration, AI calls, searches,
+  estimated cost and the changes (new, updated, cancelled, moved, past
+  deleted, rejected, excluded; sources with events).
+- **Latest events run in detail**: candidates dropped by the validation with
+  the reason (outside the area, outside the window, schema, …), events removed
+  by topic, title pattern or as offers, duplicates merged (check for wrong
+  merges), warnings and the free-text notes of the AI (moved or unreachable
+  pages).
+- **Sources**: sources by status, unreachable ones, active sources without an
+  event in 3+ runs in a row, dormant ones, Instagram accounts with errors.
+- **Waiting for review**: whitelist suggestions in `suggested.md`, Instagram
+  candidates not checked yet, and what the latest discovery run added.
+
+It holds counts, titles, reasons and URLs only: no AI transcripts and no
+secrets. A run log or report that cannot be written never fails the run.
+
 Every run also uploads the artifact **ai-recordings** (kept 7 days): the raw
 answer of every AI call and, in subscription mode, the transcript of each call
 (`*.transcript.jsonl`, every search query and fetched page). The log prints the
@@ -436,7 +478,8 @@ app permission (`permission`) stops the Instagram step for the whole run.
 
 Every run writes requests, searches, tokens, the estimated cost and the AI time
 to the GitHub job summary; the usage of the last events and discovery runs is
-also in `data/state.json` (`last_usage`).
+also in `data/state.json` (`last_usage`), and of the latest 10 runs per job in
+`data/runs.json` (the *Latest runs* table of `data/report.md`).
 
 For reference, the events run of 2026-11-13 for two municipalities, before the
 page cache: 22 AI calls, 1.96 M input and 234 k output tokens, about $2 at API

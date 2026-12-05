@@ -17,6 +17,6 @@ Sonnet for discovery and events, Haiku for the merge and the pre-screen).
 | --- | --- | --- |
 | `discovery.md` | find and rate sources per batch of municipalities and focus pass (`models.discovery`) | `discovery.render_prompt` |
 | `events.md` | crawl events (`models.events`); one mode per call: `pages` (source texts, no web), `sources` (agent sweep), `flyers`, `instagram`, `recheck`, open `search`, or combined `all` | `crawl.render_prompt` |
-| `merge.md` | duplicate tie-break and topic check (`models.merge`), one call per run | `merge.render_prompt` |
+| `merge.md` | one call per run (`models.merge`) with four tasks: duplicate tie-break, topic check, kind and main category, acts of one occasion | `merge.render_prompt` |
 | `instagram_screen.md` | Instagram pre-screen: drop posts whose caption is clearly no event before their images are read (`models.merge`) | `instagram.prescreen_posts` |
 | `instagram_session.md` | not used by the pipeline: the task of the scheduled Claude Code session that looks up venue accounts and proposes them in `instance/sources/instagram_candidates.yaml` | (scheduled session) |
