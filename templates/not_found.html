@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="{{ default }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.config.site.name }} - {{ title_suffix }}</title>
+<meta name="robots" content="noindex">
+{#- Served by GitHub Pages for every missing path (e.g. a day page that has passed) at any
+    depth, so all links are absolute. The script keeps the language of the missing path. #}
+<script>
+(function () {
+  var base = {{ base_path | tojson }}, langs = {{ langs | tojson }}, lang = "{{ default }}";
+  var first = location.pathname.slice(base.length).split("/")[1];
+  if (langs.indexOf(first) >= 0) {
+    lang = first;
+  } else {
+    try { var saved = localStorage.getItem("lg.lang"); if (langs.indexOf(saved) >= 0) lang = saved; } catch (e) {}
+  }
+  location.replace(base + "/" + lang + "/");
+})();
+</script>
+<meta http-equiv="refresh" content="0; url={{ base_path }}/{{ default }}/">
+</head>
+<body><p><a href="{{ base_path }}/{{ default }}/">{{ site.config.site.name }}</a></p></body>
+</html>

@@ -1,6 +1,8 @@
 """Site build stage: Jinja2 renders the static website into ``site/``.
 
-* ``/`` redirects to the stored language (or the default language).
+* ``/`` redirects to the stored language (or the default language). ``404.html``, which
+  GitHub Pages serves for every missing path (e.g. a day page that has passed), redirects
+  to the start page in the language of that path.
 * ``/<lang>/`` shows today, ``/<lang>/<YYYY-MM-DD>/`` one page per day for
   ``window.display_days`` days. Every event is complete in the HTML (no
   JavaScript needed to read it); ``static/app.js`` only adds filters, search,
@@ -28,7 +30,7 @@ from datetime import UTC, date, datetime, timedelta
 from functools import cached_property
 from pathlib import Path
 from typing import Any
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 from zoneinfo import ZoneInfo
 
 import yaml
@@ -713,6 +715,16 @@ def build(
                 label=config.region.label,
                 places=join_names(t0, [m.label for m in config.region.municipalities]),
             ),
+        ),
+    )
+    write(
+        site_dir / "404.html",
+        env.get_template("not_found.html").render(
+            langs=config.site.languages,
+            default=config.default_language,
+            site=site,
+            title_suffix=t0("title_suffix", region=config.region.label),
+            base_path=urlsplit(config.site.base_url).path.rstrip("/"),
         ),
     )
     for page in pages:
