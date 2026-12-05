@@ -27,7 +27,9 @@ and the browser, operating system and country derived from your browser's user
 agent and IP address. GoatCounter sets no cookies and stores neither the IP
 address nor the user agent, only aggregated numbers. So that a reload is not
 counted twice, it recognises a visit for up to 8 hours by a key kept only in
-memory. We only see totals. The legal basis is our legitimate interest in usage
+memory. In addition, the first page you open counts one visit; so that browsing
+on does not count it again, your browser remembers this until you close the tab
+(`sessionStorage`, not a cookie). We only see totals. The legal basis is our legitimate interest in usage
 statistics (Art. 6(1)(f) GDPR). With an ad or script blocker you are not counted;
 the site works all the same. Details:
 [GoatCounter privacy policy](https://www.goatcounter.com/help/privacy).
