@@ -174,16 +174,19 @@ def test_page_metadata_for_sharing(site: Path) -> None:
 
 
 GOATCOUNTER = (
-    '<script data-goatcounter="https://letsgau.goatcounter.com/count" async '
+    '<script id="goatcounter" data-goatcounter="https://letsgau.goatcounter.com/count" async '
     'src="https://gc.zgo.at/count.js"></script>'
 )
 
 
 def test_goatcounter_counts_every_page_and_is_named_in_the_privacy_page(site: Path) -> None:
     for page in ("de/index.html", "de/2026-11-14/index.html", "en/privacy/index.html"):
-        assert GOATCOUNTER in (site / page).read_text(encoding="utf-8"), page
+        html = (site / page).read_text(encoding="utf-8")
+        assert GOATCOUNTER in html, page
+        assert 'path:"visit"' in html and "event:true" in html and "sessionStorage" in html, page
     privacy = (site / "de" / "datenschutz" / "index.html").read_text(encoding="utf-8")
     assert "Besucherzählung mit GoatCounter" in privacy and "kein Tracking" not in privacy
+    assert "sessionStorage" in privacy
     english = (site / "en" / "privacy" / "index.html").read_text(encoding="utf-8")
     assert "Visitor count with GoatCounter" in english and "no tracking" not in english
 

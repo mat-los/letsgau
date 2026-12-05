@@ -27,8 +27,10 @@ gc.zgo.at. Gezählt werden die aufgerufene Seite, die Seite, von der du kommst
 Browserkennung und IP-Adresse abgeleitet werden. GoatCounter setzt keine Cookies
 und speichert weder IP-Adresse noch Browserkennung, nur zusammengefasste Zahlen.
 Damit ein Neuladen nicht doppelt zählt, erkennt GoatCounter einen Besuch bis zu
-8 Stunden lang an einem Schlüssel wieder, der nur im Arbeitsspeicher liegt. Wir
-sehen nur Summen. Rechtsgrundlage ist unser berechtigtes Interesse an einer
+8 Stunden lang an einem Schlüssel wieder, der nur im Arbeitsspeicher liegt.
+Zusätzlich zählt die erste Seite, die du öffnest, einen Besuch; damit das beim
+Weiterblättern nicht erneut passiert, merkt sich dein Browser das bis zum
+Schließen des Tabs (`sessionStorage`, kein Cookie). Wir sehen nur Summen. Rechtsgrundlage ist unser berechtigtes Interesse an einer
 Nutzungsstatistik (Art. 6 Abs. 1 lit. f DSGVO). Mit einem Werbe- oder
 Skriptblocker wirst du nicht gezählt; die Seite funktioniert trotzdem. Details:
 [GoatCounter Privacy Policy](https://www.goatcounter.com/help/privacy).

@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- GoatCounter: the first page of a browser session also sends one `visit` event
+  (remembered in `sessionStorage`), so the dashboard shows the number of visits next to
+  the page counts, which add up every day a visitor opens; the privacy pages say so.
 - Run log: every events and discovery run (and every failed run) is logged to
   `data/runs.json` (latest 10 per job), and `data/report.md` on the `data` branch is
   rewritten as the operator's diagnostics report: what needs attention, run health,

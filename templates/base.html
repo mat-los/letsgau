@@ -80,7 +80,10 @@
 <script src="{{ root }}assets/app.js" defer></script>
 <script src="{{ root }}assets/search.js" defer></script>
 {% block scripts %}{% endblock %}
-{% if config.site.goatcounter %}<script data-goatcounter="https://{{ config.site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{% if config.site.goatcounter %}<script id="goatcounter" data-goatcounter="https://{{ config.site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{# One "visit" event per browser session (sessionStorage, no cookie): the page counts add up
+   every day a visitor opens, this event is roughly the number of visits. #}
+<script>(function(){var k="letsgau-visit";function visit(){try{var g=window.goatcounter;if(!g||!g.count||sessionStorage.getItem(k))return;g.count({path:"visit",title:"Visit",event:true});sessionStorage.setItem(k,"1")}catch(e){}}if(window.goatcounter&&window.goatcounter.count)visit();else document.getElementById("goatcounter").addEventListener("load",visit)})()</script>
 {% endif %}
 </body>
 </html>
