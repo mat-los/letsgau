@@ -465,8 +465,8 @@ An AI or Google should understand everything a person sees, without JavaScript. 
 | schema.org `Event` | JSON-LD per event on the day page with `name`, `startDate`, `endDate`, `location`, `description`, `eventStatus` (Scheduled, Cancelled, Postponed); programme items via `superEvent` and `subEvent` |
 | `llms.txt` | in the root: what the site is, region and municipalities, updates, tag list, address pattern of the day pages, links to JSON and ICS, note "AI-collected, no guarantee", time of the last update |
 | Raw data | `/data/events.json` as a public copy and `/data/events.ics` to subscribe to |
-| Crawler access | `robots.txt` allows all, explicitly including GPTBot, ClaudeBot, PerplexityBot and Google-Extended; `sitemap.xml` with all day pages |
-| Metadata | `<title>` and `meta description` per day (e.g. "Was ist los in und um Schongau am Samstag, 14. November"), `hreflang` DE/EN, `canonical`, Open Graph tags for a nice preview when shared via WhatsApp |
+| Crawler access | `robots.txt` allows all, explicitly including GPTBot, ClaudeBot, PerplexityBot and Google-Extended; `sitemap.xml` with the start pages, the day pages of the next 7 days and the content pages (day pages are gone after their day) |
+| Metadata | `<title>` and `meta description` per day (e.g. "Was ist los in und um Schongau am Samstag, 14. November"), `hreflang` DE/EN, `canonical` (the start page is its own canonical, as the one permanent address), Open Graph tags for a nice preview when shared via WhatsApp |
 
 Every page visibly shows "Last updated" with date and time, so people and AIs can judge how current it is, along with the last run of the event search, source search and places with ✓ or ⚠, and the link to "Recent changes".
 
