@@ -419,12 +419,11 @@ def render_day(env: Environment, site: Site, lang: str, day: date, *, is_index: 
     label = site.config.region.label
     if is_index:
         # the start page shows today's list under a general address: its title and its share
-        # preview (WhatsApp & co. keep that for days) name no date; for search engines the
-        # dated page stays the canonical one
+        # preview (WhatsApp & co. keep that for days) name no date. It is its own canonical: it
+        # is the one permanent address, while a dated page is gone after its day (404)
         places = join_names(t, [m.label for m in site.config.region.municipalities])
         meta = {
-            "canonical": page_path(lang, day),
-            "share_url": page_path(lang),
+            "canonical": page_path(lang),
             "title": t("index_title", label=label),
             "page_label": "",
             "description": t("index_description", label=label, places=places),

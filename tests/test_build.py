@@ -273,8 +273,10 @@ def test_metadata_and_links(site: Path) -> None:
     index = page(site, "de")
     assert (
         'data-index="1"' in index
-        and '<link rel="canonical" href="https://letsgau.de/de/2026-11-13/">' in index
+        and '<link rel="canonical" href="https://letsgau.de/de/">' in index
     )
+    assert '<link rel="alternate" hreflang="en" href="https://letsgau.de/en/">' in index
+    assert '<meta property="og:url" content="https://letsgau.de/de/">' in index
     assert 'href="../assets/style.css"' in index
     # no date in the title and the share preview of the start page
     assert "<title>Let&#39;s Gau - Events rund um Schongau</title>" in index
