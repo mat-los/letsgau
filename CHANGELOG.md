@@ -23,6 +23,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- SEO: the start pages (`/de/`, `/en/`) are their own canonical instead of pointing to
+  today's dated page, which is gone after its day; the sitemap lists the start pages, the
+  day pages of the next 7 days and the content pages instead of every displayed day.
 - `docs/CONCEPT.md` is translated from German to English, so all repo docs are English;
   German stays only in website content (`i18n/de.yaml`, `instance/content/*.de.md`).
 - Docs brought up to date with the code: CONCEPT (region as a list of municipalities,

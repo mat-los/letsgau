@@ -235,12 +235,20 @@ wrong or outdated. Please check with the organizer before you go.
 """
 
 
+SITEMAP_DAYS = 7
+"""Day pages listed in the sitemap, from tomorrow on. A day page is gone (404) after its day,
+so listing all of them invites crawlers to spend their budget on short-lived URLs; today's
+page shows the same list as the start page, which is listed instead."""
+
+
 def sitemap(site: Site, extra_pages: Sequence[dict[str, str]] = ()) -> str:
-    """All day pages plus ``extra_pages`` (lang -> path below the language, e.g. ``impressum/``)."""
+    """The start page, the next :data:`SITEMAP_DAYS` day pages and ``extra_pages`` (lang ->
+    path below the language, e.g. ``about/``)."""
     base = site.config.site.base_url.rstrip("/")
     langs = site.config.site.languages
-    days = [{lang: f"{d.isoformat()}/" for lang in langs} for d in site.days]
-    pages = days + list(extra_pages)
+    start = {lang: "" for lang in langs}
+    days = [{lang: f"{d.isoformat()}/" for lang in langs} for d in site.days[1 : SITEMAP_DAYS + 1]]
+    pages = [start, *days, *extra_pages]
     out = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '

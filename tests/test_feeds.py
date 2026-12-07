@@ -115,8 +115,14 @@ def test_ics_feed(site: Path) -> None:
 
 def test_sitemap_and_robots(site: Path) -> None:
     sitemap = (site / "sitemap.xml").read_text(encoding="utf-8")
-    # (21 days + about, missing event, privacy) x 2 languages; imprint and feedback are noindex
-    assert sitemap.count("<url>") == 48
+    # (start page + 7 days from tomorrow + about, missing event, privacy) x 2 languages;
+    # imprint and feedback are noindex
+    assert sitemap.count("<url>") == 22
+    assert "<loc>https://letsgau.de/de/</loc>" in sitemap
+    assert 'hreflang="en" href="https://letsgau.de/en/"' in sitemap
+    assert "/de/2026-11-13/" not in sitemap  # today: the start page shows it
+    assert "<loc>https://letsgau.de/de/2026-11-20/</loc>" in sitemap
+    assert "/de/2026-11-21/" not in sitemap
     assert "<loc>https://letsgau.de/de/datenschutz/</loc>" in sitemap
     assert 'hreflang="en" href="https://letsgau.de/en/privacy/"' in sitemap
     assert "impressum" not in sitemap and "imprint" not in sitemap and "feedback" not in sitemap
