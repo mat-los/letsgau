@@ -102,6 +102,7 @@ def entry_for(
         entry.sources_added = list(getattr(result, "added", []))[:LIST_LIMIT]
         entry.instagram_added = list(getattr(result, "instagram_added", []))[:LIST_LIMIT]
         entry.warnings = list(getattr(result, "warnings", []))[:LIST_LIMIT]
+        entry.notes = list(getattr(result, "notes", []))[:LIST_LIMIT]
     return entry
 
 
@@ -397,6 +398,8 @@ def report_markdown(
                 "nothing new",
             ),
         ]
+        if discovery.notes:
+            lines += ["", "Notes of the AI:", "", *_bullets(discovery.notes)]
     return "\n".join(lines) + "\n"
 
 

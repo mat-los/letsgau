@@ -374,6 +374,7 @@ class DiscoveryResult:
     instagram_rejected: int = 0
     instagram_cache: InstagramFile | None = None
     warnings: list[str] = field(default_factory=list)
+    notes: list[str] = field(default_factory=list)  # the AI's "notes", one per call
     usage: Usage = field(default_factory=Usage)
 
 
@@ -408,7 +409,6 @@ def merge_answer(
     sources: dict[str, Source],
     data: Mapping[str, Any],
     *,
-    batch_places: Sequence[str],
     resolve: Any,
     blocked: Sequence[str],
     today: date,
@@ -423,9 +423,9 @@ def merge_answer(
             continue
         if is_blocked(url, blocked) or is_social(url):
             continue
-        places = [p for p in (resolve(n) for n in item.get("places") or []) if p] or list(
-            batch_places
-        )
+        # No fallback to the batch's places: a page the AI could not tie to a municipality
+        # (often one in a neighbouring town) gets none, so the crawl never reads it.
+        places = [p for p in (resolve(n) for n in item.get("places") or []) if p]
         key = normalize_url(url)
         try:
             kind = SourceKind(item.get("kind", "other"))
@@ -834,7 +834,6 @@ def run(
         merge_answer(
             sources,
             answer.data,
-            batch_places=names,
             resolve=to_municipality,
             blocked=blocked,
             today=today,
@@ -869,6 +868,7 @@ def run(
                 print(f"discovery: {label}: Instagram accounts to check: {found}")
         note = str(answer.data.get("notes") or "").strip()
         if note:
+            result.notes.append(f"{label}: {note}")
             print(f"discovery: note from {label}: {note}")
     if result.instagram_cache is not None:
         candidates += instagram.listed_candidates(

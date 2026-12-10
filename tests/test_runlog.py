@@ -77,6 +77,27 @@ def test_events_entry_names_changes_and_drops() -> None:
     assert entry.usage.requests == 4 and entry.seconds == 12.3
 
 
+def test_discovery_entry_keeps_the_notes_of_the_ai() -> None:
+    result = SimpleNamespace(
+        added=["https://new.example/"],
+        instagram_added=[],
+        warnings=[],
+        notes=["batch 2 (venues): regioactive.de returned 403"],
+        usage=Usage(requests=3),
+    )
+    entry = runlog.entry_for("discovery", START, ok=True, result=result)
+    assert entry.notes == ["batch 2 (venues): regioactive.de returned 403"]
+    text = runlog.report_markdown(
+        RunsFile(updated_at=START, runs=[entry]),
+        state=State(),
+        sources=None,
+        instagram=None,
+        now=START,
+    )
+    assert "Notes of the AI:" in text
+    assert "- batch 2 (venues): regioactive.de returned 403" in text
+
+
 def test_failed_entry_keeps_only_the_error() -> None:
     entry = runlog.entry_for("events", START, ok=False, error="every batch failed")
     assert not entry.ok and entry.error == "every batch failed" and entry.added == []

@@ -407,7 +407,8 @@ report (`src/letsgau/runlog.py`). Read it on GitHub (branch `data`,
 - **Sources**: sources by status, unreachable ones, active sources without an
   event in 3+ runs in a row, dormant ones, Instagram accounts with errors.
 - **Waiting for review**: whitelist suggestions in `suggested.md`, Instagram
-  candidates not checked yet, and what the latest discovery run added.
+  candidates not checked yet, and what the latest discovery run added, with
+  the free-text notes of its AI calls (blocked sites, pages to check by hand).
 
 It holds counts, titles, reasons and URLs only: no AI transcripts and no
 secrets. A run log or report that cannot be written never fails the run.

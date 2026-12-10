@@ -169,6 +169,24 @@ def test_discovery_extends_sources_and_writes_suggestions(
     assert '- domain: "eventfinder-copy.example"' in suggested
     assert '- domain: "reaktor-sog.de"' in suggested  # rated 1
     assert "The Schongau town calendar is loaded with JavaScript." in capsys.readouterr().out
+    assert result.notes == ["batch 1: The Schongau town calendar is loaded with JavaScript."]
+
+
+def test_a_source_outside_the_municipalities_gets_no_places(config: Config, data_dir: Path) -> None:
+    # a page in a neighbouring town, or one the AI could not tie to a municipality, must not
+    # inherit the places of the batch: the crawl would read it for the wrong places
+    data = answer()
+    data["sources"] = [
+        {**data["sources"][0], "url": "https://elsewhere.example/a", "places": ["Weilheim"]},
+        {**data["sources"][0], "url": "https://elsewhere.example/b", "places": []},
+    ]
+    result = discovery.run(
+        config, runner=FakeRunner(answers=[data, data]), data_dir=data_dir, today=TODAY
+    )
+    by_url = {s.url: s for s in result.sources.sources}
+    assert by_url["https://elsewhere.example/a"].places == []
+    assert by_url["https://elsewhere.example/b"].places == []
+    assert discovery.known_sources_for(result.sources, ["Schongau", "Peiting"]) == []
 
 
 def test_second_discovery_rerates_and_keeps_stats(config: Config, data_dir: Path) -> None:

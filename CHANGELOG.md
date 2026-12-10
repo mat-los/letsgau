@@ -23,6 +23,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Discovery: a source the AI cannot tie to one of the municipalities (often a page in a
+  neighbouring town) gets no places instead of the places of its batch, so the crawl never
+  reads it for the wrong ones.
+- Run log: the notes of the discovery AI calls are kept in `data/runs.json` and listed in
+  `data/report.md` under the latest discovery run; before they were only in the Actions log.
 - Events prompt: an event made for seniors says so in its title and description
   ("Mittagessen für Senioren", not "Einladung zum gemeinsamen Mittagessen"), also when
   only the organizer or source page shows it.
