@@ -23,6 +23,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Events prompt: an event made for seniors says so in its title and description
+  ("Mittagessen für Senioren", not "Einladung zum gemeinsamen Mittagessen"), also when
+  only the organizer or source page shows it.
+
 - SEO: the start pages (`/de/`, `/en/`) are their own canonical instead of pointing to
   today's dated page, which is gone after its day; the sitemap lists the start pages, the
   day pages of the next 7 days and the content pages instead of every displayed day.

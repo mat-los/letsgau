@@ -270,7 +270,10 @@ separate entry at its new date).
 {%- if tags | selectattr("id", "equalto", "seniors") | list %}
   Events made for older people (Seniorennachmittag, Seniorenclub, Seniorentreff, courses for
   seniors) also get "seniors". Only these: an event that seniors may like too (a Christmas
-  market, a concert) does not get "seniors".
+  market, a concert) does not get "seniors". Say in the title and the description that such
+  an event is for seniors, so a reader sees it without knowing the organizer: "Mittagessen für
+  Senioren" / "Lunch for seniors", not "Einladung zum gemeinsamen Mittagessen". Do this also
+  when the source only shows it through its organizer or page (Seniorenbeirat, a senior club).
 {%- endif %}
 {%- if tags | selectattr("id", "equalto", "religion") | list %}
   An event organised by a parish, church or religious community (in a church or parish hall, or
