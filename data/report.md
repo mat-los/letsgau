@@ -1,6 +1,6 @@
 # Let's Gau run report
 
-Generated 2026-12-10 12:31 (Europe/Berlin) from `runs.json`, `state.json`, `sources.json` and `instagram.json`. Rewritten after every events or discovery run.
+Generated 2026-12-10 13:38 (Europe/Berlin) from `runs.json`, `state.json`, `sources.json` and `instagram.json`. Rewritten after every events or discovery run.
 
 ## Needs attention
 
@@ -13,6 +13,7 @@ Generated 2026-12-10 12:31 (Europe/Berlin) from `runs.json`, `state.json`, `sour
 
 | Started | Job | Result | Time | AI calls | Searches | Cost (est.) | Changes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 13:29 | discovery | ok | 527 s | 9 | 95 | $2.96 | 24 new sources, 0 new Instagram accounts |
 | 2026-12-10 12:25 | events | ok | 379 s | 9 | 0 | $0.56 | 3 new, 171 updated, 0 cancelled, 0 moved, 0 past deleted, 41 rejected, 0 excluded; 49/57 sources with events |
 | 2026-12-10 11:49 | events | ok | 705 s | 19 | 0 | $2.37 | 15 new, 171 updated, 0 cancelled, 0 moved, 21 past deleted, 35 rejected, 2 excluded; 48/60 sources with events |
 | 2026-12-07 12:08 | events | ok | 979 s | 21 | 7 | $3.05 | 43 new, 146 updated, 0 cancelled, 0 moved, 22 past deleted, 37 rejected, 3 excluded; 53/62 sources with events |
@@ -111,7 +112,7 @@ Started 2026-12-10 12:25; 210 events stored.
 
 ## Sources
 
-399 active, 14 blacklisted, 56 dormant.
+423 active, 14 blacklisted, 56 dormant.
 
 ### Unreachable in the latest run
 
@@ -201,5 +202,32 @@ Started 2026-12-10 12:25; 210 events stored.
 
 ## Waiting for review
 
-- Whitelist suggestions in `suggested.md`: 45
+- Whitelist suggestions in `suggested.md`: 44
 - Instagram candidates not checked yet (`instagram_candidates.yaml`): 0
+
+Latest discovery run (2026-12-10 13:29):
+
+- new source: https://www.landjugend-altenstadt.de
+- new source: https://bayern.vdk.de/vor-ort/ov-pfaffenwinkel/
+- new source: http://www.stadtkapelle-schongau.de
+- new source: https://prinz.de/events/pfadfinder-ferienbus-des-vcp-stamm-lechrain-ev-2026/2026-08-26/
+- new source: https://www.regioactive.de/location/schongau/schongauer-brauhaus-BdzJY7HVVT
+- new source: https://www.altenstadt-obb.de/gemeinde/rathaus/rundbriefe
+- new source: https://www.eventfinder.de/peiting/konzerte/dezember/
+- new source: https://www.trachtenverein-peiting.de/aktuelle-termine-2/
+- new source: https://www.trachtenverein-peiting.de
+- new source: https://www.eventfinder.de/peiting/konzerte/wochenende/
+- new source: https://www.peiting.de/wp-content/uploads/2024/06/2024.06.18-Gemeindemitteilung.pdf
+- new source: https://www.hohenfurch.de/fileadmin/Gemeinden/Hohenfurch/Schoenach-Kurier/Ausgabe_64_Internet.pdf
+- new source: https://www.hohenfurch.de/fileadmin/Gemeinden/Hohenfurch/Schoenach-Kurier/Ausgabe_25_Internet.pdf
+- new source: https://www.peiting.de/wp-content/uploads/2017/03/Landurlaub-im-Pfaffenwinkel-2025-online.pdf
+- new source: https://www.csu-hohenfurch.de
+- new source: https://www.hohenfurch.de/vereine/fischer
+- new source: https://www.hohenfurch.de/vereine/liedertafel/liedertafel
+- new source: https://www.hohenfurch.de/kirche/gottesdienstanzeiger
+- new source: https://giggle.tips/en/hosts/zursaegemuehle
+- new source: https://www.speisekarte.de/hohenfurch/restaurant/hotel_restaurant_piroska_familie_hajnal/speisekarte
+- new source: https://www.cvent.com/venues/de-DE/peiting/hotel/hotel-restaurant-dragoner/venue-38873e5b-7c22-4d70-ae1d-9d14db844539
+- new source: https://www.swipein.restaurant/en/place/hohenfurch/category/cafe
+- new source: https://www.swipein.restaurant/en/place/hohenfurch/category/tavern
+- new source: https://bandsintown.com/de/v/10070612-gasthof-hohensteiger

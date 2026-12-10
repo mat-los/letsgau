@@ -4,7 +4,7 @@
   "force_discovery": false,
   "last_run": {
     "geo": "2026-12-09T14:27:21Z",
-    "discovery": "2026-12-01T18:51:09Z",
+    "discovery": "2026-12-10T12:29:42Z",
     "events": "2026-12-10T11:25:22Z",
     "build": "2026-12-10T11:25:22Z"
   },
@@ -21,12 +21,12 @@
     },
     "discovery": {
       "requests": 9,
-      "web_searches": 75,
+      "web_searches": 95,
       "web_fetches": 0,
-      "input_tokens": 2549190,
-      "output_tokens": 136625,
-      "cost_usd": 2.4904,
-      "duration_s": 609.9999999999999
+      "input_tokens": 3362253,
+      "output_tokens": 156052,
+      "cost_usd": 2.9599,
+      "duration_s": 520.9
     }
   }
 }
