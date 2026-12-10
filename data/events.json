@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T11:31:41Z",
+  "updated_at": "2026-12-10T14:25:48Z",
   "events": [
     {
       "id": "2026-11-12-spielenachmittag-der-awo-schongau",
@@ -47,11 +47,11 @@
           "url": "https://seniorenbeirat-schongau.de/regelmaessige-veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-09",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-09",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-11-13-weibsdeifi-markt-freitag-schongau",
@@ -2413,11 +2413,11 @@
       "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
         "de": "Saxophonensemble auf dem Weihnachtsmarkt",
-        "en": "Saxophone ensemble at the Christmas market"
+        "en": "Saxophone Ensemble at the Christmas Market"
       },
       "description": {
-        "de": "Das Saxophonensemble der Musikschule spielt auf dem Weihnachtsmarkt am Marienplatz. Eintritt frei.",
-        "en": "The music school's saxophone ensemble plays at the Christmas market on Marienplatz. Free entry."
+        "de": "Auftritt des Saxophonensembles der Musikschule Pfaffenwinkel auf dem Weihnachtsmarkt am Marienplatz.",
+        "en": "Performance by the Musikschule Pfaffenwinkel saxophone ensemble at the Christmas market on Marienplatz."
       },
       "venue": {
         "name": "Marienplatz",
@@ -3636,7 +3636,7 @@
         "sports"
       ],
       "status": "scheduled",
-      "kind": "routine",
+      "kind": "event",
       "postponed_to": null,
       "sources": [
         {
@@ -3879,63 +3879,6 @@
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-10"
-    },
-    {
-      "id": "2026-12-14-traum-und-duftreise-im-saunaland-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Traum- und Duftreise im Saunaland",
-        "en": "Dream and fragrance journey in the sauna area"
-      },
-      "description": {
-        "de": "Kurze Entspannungsreise mit Düften im Saunaland des Plantsch, montags und mittwochs.",
-        "en": "Short relaxation session with scents in the Plantsch sauna area, Mondays and Wednesdays."
-      },
-      "venue": {
-        "name": "Plantsch",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-14",
-        "end_date": "2027-01-13",
-        "start_time": null,
-        "end_time": null,
-        "all_day": false,
-        "dates": [
-          "2026-12-14",
-          "2026-12-16",
-          "2026-12-28",
-          "2026-12-30",
-          "2027-01-11",
-          "2027-01-13"
-        ],
-        "opening_hours": [
-          {
-            "days": "mon,wed",
-            "from": "12:45",
-            "to": "13:00"
-          }
-        ]
-      },
-      "primary_tag": "family-kids",
-      "tags": [
-        "family-kids",
-        "sports"
-      ],
-      "status": "scheduled",
-      "kind": "routine",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.plantsch.de/service/veranstaltungen/",
-          "primary": true,
-          "first_seen": "2026-12-10",
-          "last_seen": "2026-12-10"
-        }
-      ],
-      "first_seen": "2026-12-10",
       "last_verified": "2026-12-10"
     },
     {
@@ -5965,6 +5908,56 @@
       "last_verified": "2026-12-10"
     },
     {
+      "id": "2026-12-20-gauadventsingen-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Gauadventsingen",
+        "en": "Gau Advent Singing"
+      },
+      "description": {
+        "de": "Gauadventsingen des Trachtenvereins in der Kirche St. Stephan in Burggen.",
+        "en": "Regional Advent singing event of the costume associations at St. Stephan church in Burggen."
+      },
+      "venue": {
+        "name": "St. Stephan Burggen",
+        "place": "Peiting",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-20",
+        "end_date": null,
+        "start_time": null,
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "concert",
+      "tags": [
+        "concert",
+        "art-culture"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.trachtenverein-peiting.de/events/gauadventsingen-2026/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
+    },
+    {
       "id": "2026-12-20-weihnachtsfreude-familienzauber-kreativmarkt-fuer-schongau",
       "parent_id": null,
       "title": {
@@ -6349,6 +6342,12 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
           "primary": false,
           "first_seen": "2026-12-03",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
+          "primary": false,
+          "first_seen": "2026-12-10",
           "last_seen": "2026-12-10"
         }
       ],
@@ -8084,6 +8083,55 @@
       "last_verified": "2026-12-10"
     },
     {
+      "id": "2027-01-08-weisswurstessen-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Weißwurstessen",
+        "en": "Weisswurst Breakfast"
+      },
+      "description": {
+        "de": "Weißwurstessen des Trachtenvereins im Trachtenheim „zum Buchberger“.",
+        "en": "Weisswurst meal hosted by the Trachtenverein at its Trachtenheim „zum Buchberger“."
+      },
+      "venue": {
+        "name": "Trachtenheim „zum Buchberger“",
+        "place": "Peiting",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2027-01-08",
+        "end_date": null,
+        "start_time": null,
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "food-drink",
+      "tags": [
+        "food-drink"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.trachtenverein-peiting.de/events/weisswurstessen-202701/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
+    },
+    {
       "id": "2027-01-08-ea-schongau-vfe-ulm-neu-ulm",
       "parent_id": null,
       "title": {
@@ -9209,6 +9257,55 @@
         }
       ],
       "first_seen": "2026-12-07",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2027-02-05-weisswurstessen-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Weißwurstessen",
+        "en": "Weisswurst Breakfast"
+      },
+      "description": {
+        "de": "Weißwurstessen des Trachtenvereins im Trachtenheim „zum Buchberger“.",
+        "en": "Weisswurst meal hosted by the Trachtenverein at its Trachtenheim „zum Buchberger“."
+      },
+      "venue": {
+        "name": "Trachtenheim „zum Buchberger“",
+        "place": "Peiting",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2027-02-05",
+        "end_date": null,
+        "start_time": null,
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "food-drink",
+      "tags": [
+        "food-drink"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.trachtenverein-peiting.de/events/weisswurstessen-202702/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
       "last_verified": "2026-12-10"
     },
     {

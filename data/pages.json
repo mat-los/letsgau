@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T11:30:54Z",
+  "updated_at": "2026-12-10T14:24:47Z",
   "pages": {
     "https://www.schongau.de/veranstaltungen": {
       "mode": "agent",
@@ -4542,7 +4542,7 @@
     "https://www.vhs-pfaffenwinkel.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "c652f529b1676fe788a099c3905210769310c3ee683502239b7c4321cc22b92c",
+      "sha256": "3a06d2124971ef2332de3ed21859e2e631afe0d2802b391b692ce3859a15c7e9",
       "version": 1,
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-10",
@@ -4557,14 +4557,157 @@
           "source_url": "https://www.vhs-pfaffenwinkel.de/",
           "kind": "event",
           "parent_ref": null
+        }
+      ]
+    },
+    "https://www.trachtenverein-peiting.de/aktuelle-termine-2/": {
+      "mode": "text",
+      "reason": "",
+      "sha256": "14b027dd0e2ec6bfb1040dc48cd23362a472520eb2b6b0a1520ddf6c5bb5a6d2",
+      "version": 1,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "last_changed": "2026-12-10",
+      "events": [
+        {
+          "ref": "e1",
+          "parent_ref": null,
+          "title": {
+            "de": "Gauadventsingen",
+            "en": "Gau Advent Singing"
+          },
+          "description": {
+            "de": "Gauadventsingen des Trachtenvereins in der Kirche St. Stephan in Burggen.",
+            "en": "Regional Advent singing event of the costume associations at St. Stephan church in Burggen."
+          },
+          "venue": {
+            "name": "St. Stephan Burggen",
+            "place": "Peiting",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2026-12-20",
+            "end_date": null,
+            "start_time": null,
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "concert",
+          "tags": [
+            "concert",
+            "art-culture"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
+              "primary": true
+            },
+            {
+              "url": "https://www.trachtenverein-peiting.de/events/gauadventsingen-2026/",
+              "primary": false
+            }
+          ]
         },
         {
-          "id": "2026-12-11-handlettering-x-mas-special-schongau",
+          "ref": "e2",
+          "parent_ref": null,
+          "title": {
+            "de": "Weißwurstessen",
+            "en": "Weisswurst Breakfast"
+          },
+          "description": {
+            "de": "Weißwurstessen des Trachtenvereins im Trachtenheim „zum Buchberger“.",
+            "en": "Weisswurst meal hosted by the Trachtenverein at its Trachtenheim „zum Buchberger“."
+          },
+          "venue": {
+            "name": "Trachtenheim „zum Buchberger“",
+            "place": "Peiting",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-08",
+            "end_date": null,
+            "start_time": null,
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "food-drink",
+          "tags": [
+            "food-drink"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
+              "primary": true
+            },
+            {
+              "url": "https://www.trachtenverein-peiting.de/events/weisswurstessen-202701/",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "e3",
+          "parent_ref": null,
+          "title": {
+            "de": "Weißwurstessen",
+            "en": "Weisswurst Breakfast"
+          },
+          "description": {
+            "de": "Weißwurstessen des Trachtenvereins im Trachtenheim „zum Buchberger“.",
+            "en": "Weisswurst meal hosted by the Trachtenverein at its Trachtenheim „zum Buchberger“."
+          },
+          "venue": {
+            "name": "Trachtenheim „zum Buchberger“",
+            "place": "Peiting",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-02-05",
+            "end_date": null,
+            "start_time": null,
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "food-drink",
+          "tags": [
+            "food-drink"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
+              "primary": true
+            },
+            {
+              "url": "https://www.trachtenverein-peiting.de/events/weisswurstessen-202702/",
+              "primary": false
+            }
+          ]
+        }
+      ],
+      "seen": [
+        {
+          "id": "2026-12-20-weihnachtskonzert-der-knappschafts-und-peiting",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/",
-          "kind": "course",
+          "source_url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
+          "kind": "event",
           "parent_ref": null
         }
       ]
