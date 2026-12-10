@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T11:00:25Z",
+  "updated_at": "2026-12-10T11:30:54Z",
   "accounts": {
     "loewenhof_schongau": {
       "origin": "whitelist",
@@ -67,10 +67,10 @@
       "places": [
         "Schongau"
       ],
-      "status": "active",
+      "status": "error",
       "first_seen": "2026-11-12",
       "last_checked": "2026-12-10",
-      "last_error": ""
+      "last_error": "(#4) Application request limit reached (code 4)"
     },
     "bistro.cafe.ballenhaus": {
       "origin": "mined",
@@ -9250,6 +9250,195 @@
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-10",
       "events": []
+    },
+    "18082013471753564": {
+      "username": "ea_schongau",
+      "permalink": "https://www.instagram.com/p/Dgw_xogE3Kz/",
+      "posted": "2026-12-10",
+      "version": 1,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "events": [
+        {
+          "ref": "e1",
+          "parent_ref": null,
+          "title": {
+            "de": "Derby: EA Schongau Mammuts – Miners",
+            "en": "Derby: EA Schongau Mammuts vs Miners"
+          },
+          "description": {
+            "de": "Bayernliga-Eishockey: Landkreis-Derby der Mammuts gegen die Miners im Stadion an der Lechuferstraße.",
+            "en": "Bayernliga ice hockey: district derby of the Mammuts against the Miners at the Lechuferstraße stadium."
+          },
+          "venue": {
+            "name": "Stadion an der Lechuferstraße",
+            "place": "Schongau",
+            "address": "Lechuferstraße, Schongau"
+          },
+          "schedule": {
+            "start_date": "2026-12-11",
+            "end_date": "2026-12-11",
+            "start_time": "20:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "sports",
+          "tags": [
+            "sports"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/Dgw_xogE3Kz/",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e2",
+          "parent_ref": null,
+          "title": {
+            "de": "Discolauf im Stadion",
+            "en": "Disco skating at the stadium"
+          },
+          "description": {
+            "de": "Discolauf auf dem Eis im Stadion an der Lechuferstraße.",
+            "en": "Disco skating session on the ice at the Lechuferstraße stadium."
+          },
+          "venue": {
+            "name": "Stadion an der Lechuferstraße",
+            "place": "Schongau",
+            "address": "Lechuferstraße, Schongau"
+          },
+          "schedule": {
+            "start_date": "2026-12-12",
+            "end_date": "2026-12-12",
+            "start_time": "19:40",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "party",
+          "tags": [
+            "party",
+            "sports"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/Dgw_xogE3Kz/",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e3",
+          "parent_ref": null,
+          "title": {
+            "de": "U7 Turnier",
+            "en": "U7 tournament"
+          },
+          "description": {
+            "de": "Eishockey-Turnier der U7 im Stadion an der Lechuferstraße.",
+            "en": "U7 ice hockey tournament at the Lechuferstraße stadium."
+          },
+          "venue": {
+            "name": "Stadion an der Lechuferstraße",
+            "place": "Schongau",
+            "address": "Lechuferstraße, Schongau"
+          },
+          "schedule": {
+            "start_date": "2026-12-12",
+            "end_date": "2026-12-12",
+            "start_time": "09:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "sports",
+          "tags": [
+            "sports",
+            "family-kids"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/Dgw_xogE3Kz/",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e4",
+          "parent_ref": null,
+          "title": {
+            "de": "Publikumslauf",
+            "en": "Public skating"
+          },
+          "description": {
+            "de": "Öffentlicher Eislauf im Stadion an der Lechuferstraße.",
+            "en": "Public skating at the Lechuferstraße stadium."
+          },
+          "venue": {
+            "name": "Stadion an der Lechuferstraße",
+            "place": "Schongau",
+            "address": "Lechuferstraße, Schongau"
+          },
+          "schedule": {
+            "start_date": "2026-12-11",
+            "end_date": "2026-12-13",
+            "start_time": null,
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2026-12-11",
+              "2026-12-12",
+              "2026-12-13"
+            ],
+            "opening_hours": [
+              {
+                "days": "2026-12-11",
+                "from": "13:30",
+                "to": "13:30"
+              },
+              {
+                "days": "2026-12-12",
+                "from": "15:30",
+                "to": "15:30"
+              },
+              {
+                "days": "2026-12-13",
+                "from": "14:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "primary_tag": "sports",
+          "tags": [
+            "sports",
+            "family-kids"
+          ],
+          "status": "scheduled",
+          "kind": "routine",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/Dgw_xogE3Kz/",
+              "primary": true
+            }
+          ]
+        }
+      ]
     }
   },
   "rejected": {

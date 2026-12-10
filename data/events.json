@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T11:01:33Z",
+  "updated_at": "2026-12-10T11:31:41Z",
   "events": [
     {
       "id": "2026-11-12-spielenachmittag-der-awo-schongau",
@@ -580,6 +580,12 @@
           "url": "https://brauhaus-schongau.de/wp-content/uploads/2026/09/Broschuere-2026-27-end-neu13.jpg",
           "primary": false,
           "first_seen": "2026-11-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://veranstaltungen.meinestadt.de/schongau/alle/alle",
+          "primary": false,
+          "first_seen": "2026-12-10",
           "last_seen": "2026-12-10"
         }
       ],
@@ -1498,49 +1504,6 @@
       "last_verified": "2026-12-07"
     },
     {
-      "id": "2026-12-09-weihnachtskonzert-der-big-band-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Weihnachtskonzert der Big-Band",
-        "en": "Big band Christmas concert"
-      },
-      "description": {
-        "de": "Weihnachtskonzert der Big-Band der Musikschule im Ballenhaus.",
-        "en": "Christmas concert of the music school's big band at the Ballenhaus."
-      },
-      "venue": {
-        "name": "Ballenhaus",
-        "place": "Schongau",
-        "address": "Marienplatz 2, Schongau"
-      },
-      "schedule": {
-        "start_date": "2026-12-09",
-        "end_date": null,
-        "start_time": "19:30",
-        "end_time": "21:30",
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "concert",
-      "tags": [
-        "concert"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://musikschule-pfaffenwinkel.de/termine/",
-          "primary": true,
-          "first_seen": "2026-12-01",
-          "last_seen": "2026-12-07"
-        }
-      ],
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07"
-    },
-    {
       "id": "2026-12-10-einladung-zum-gemeinsamen-mittagessen-peiting",
       "parent_id": null,
       "title": {
@@ -1633,7 +1596,7 @@
         "art-culture"
       ],
       "status": "scheduled",
-      "kind": "course",
+      "kind": "event",
       "postponed_to": null,
       "sources": [
         {
@@ -1737,6 +1700,49 @@
         }
       ],
       "first_seen": "2026-11-29",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-09-weihnachtskonzert-der-big-band-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Weihnachtskonzert der Big-Band",
+        "en": "Big band Christmas concert"
+      },
+      "description": {
+        "de": "Weihnachtskonzert der Big-Band der Musikschule im Ballenhaus.",
+        "en": "Christmas concert of the music school's big band at the Ballenhaus."
+      },
+      "venue": {
+        "name": "Ballenhaus",
+        "place": "Schongau",
+        "address": "Marienplatz 2, Schongau"
+      },
+      "schedule": {
+        "start_date": "2026-12-10",
+        "end_date": null,
+        "start_time": "19:30",
+        "end_time": "21:30",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "concert",
+      "tags": [
+        "concert"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://musikschule-pfaffenwinkel.de/termine/",
+          "primary": true,
+          "first_seen": "2026-12-01",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-01",
       "last_verified": "2026-12-10"
     },
     {
@@ -1955,6 +1961,70 @@
         }
       ],
       "first_seen": "2026-11-12",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-11-publikumslauf-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Publikumslauf",
+        "en": "Public skating"
+      },
+      "description": {
+        "de": "Öffentlicher Eislauf im Stadion an der Lechuferstraße.",
+        "en": "Public skating at the Lechuferstraße stadium."
+      },
+      "venue": {
+        "name": "Stadion an der Lechuferstraße",
+        "place": "Schongau",
+        "address": "Lechuferstraße, Schongau"
+      },
+      "schedule": {
+        "start_date": "2026-12-11",
+        "end_date": "2026-12-13",
+        "start_time": null,
+        "end_time": null,
+        "all_day": false,
+        "dates": [
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13"
+        ],
+        "opening_hours": [
+          {
+            "days": "2026-12-11",
+            "from": "13:30",
+            "to": "13:30"
+          },
+          {
+            "days": "2026-12-12",
+            "from": "15:30",
+            "to": "15:30"
+          },
+          {
+            "days": "2026-12-13",
+            "from": "14:00",
+            "to": "14:00"
+          }
+        ]
+      },
+      "primary_tag": "sports",
+      "tags": [
+        "sports",
+        "family-kids"
+      ],
+      "status": "scheduled",
+      "kind": "routine",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Dgw_xogE3Kz/",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
       "last_verified": "2026-12-10"
     },
     {
@@ -2346,8 +2416,8 @@
         "en": "Saxophone ensemble at the Christmas market"
       },
       "description": {
-        "de": "Auftritt des Saxophonensembles der Musikschule Pfaffenwinkel auf dem Weihnachtsmarkt am Marienplatz.",
-        "en": "Saxophone ensemble of the Musikschule Pfaffenwinkel performs at the Christmas market on Marienplatz."
+        "de": "Das Saxophonensemble der Musikschule spielt auf dem Weihnachtsmarkt am Marienplatz. Eintritt frei.",
+        "en": "The music school's saxophone ensemble plays at the Christmas market on Marienplatz. Free entry."
       },
       "venue": {
         "name": "Marienplatz",
@@ -2441,6 +2511,12 @@
         },
         {
           "url": "https://www.instagram.com/p/Dgu3cR7DWU4/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dgw_xogE3Kz/",
           "primary": false,
           "first_seen": "2026-12-10",
           "last_seen": "2026-12-10"
@@ -2933,7 +3009,7 @@
           "url": "https://www.vhs-pfaffenwinkel.de/",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche",
@@ -3179,6 +3255,50 @@
         }
       ],
       "first_seen": "2026-11-23",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-12-discolauf-im-stadion-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Discolauf im Stadion",
+        "en": "Disco skating at the stadium"
+      },
+      "description": {
+        "de": "Discolauf auf dem Eis im Stadion an der Lechuferstraße.",
+        "en": "Disco skating session on the ice at the Lechuferstraße stadium."
+      },
+      "venue": {
+        "name": "Stadion an der Lechuferstraße",
+        "place": "Schongau",
+        "address": "Lechuferstraße, Schongau"
+      },
+      "schedule": {
+        "start_date": "2026-12-12",
+        "end_date": "2026-12-12",
+        "start_time": "19:40",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "party",
+      "tags": [
+        "party",
+        "sports"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Dgw_xogE3Kz/",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
       "last_verified": "2026-12-10"
     },
     {
@@ -4088,10 +4208,10 @@
         "dates": null,
         "opening_hours": null
       },
-      "primary_tag": "party",
+      "primary_tag": "religion",
       "tags": [
-        "party",
-        "religion"
+        "religion",
+        "party"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -4105,6 +4225,56 @@
         },
         {
           "url": "https://www.pg-schongau.com/wp-content/uploads/2026/12/50_So-37-dritter-Advent.pdf",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-15-seniorentreff-weihnachtsfeier-mit-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Seniorentreff: Weihnachtsfeier mit Überraschungsgästen",
+        "en": "Seniors' meeting: Christmas party with surprise guests"
+      },
+      "description": {
+        "de": "Seniorentreff mit Weihnachtsfeier und Überraschungsgästen im Kirchenstüberl der Christuskirche.",
+        "en": "Seniors' meeting with a Christmas party and surprise guests in the Kirchenstüberl of the Christuskirche."
+      },
+      "venue": {
+        "name": "Kirchenstüberl in der Christuskirche",
+        "place": "Peiting",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-15",
+        "end_date": null,
+        "start_time": "14:00",
+        "end_time": "16:00",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "seniors",
+      "tags": [
+        "seniors",
+        "religion"
+      ],
+      "status": "scheduled",
+      "kind": "routine",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8026980.html?popup=3",
           "primary": false,
           "first_seen": "2026-12-10",
           "last_seen": "2026-12-10"
@@ -6789,6 +6959,12 @@
           "url": "https://allevents.in/schongau/all",
           "primary": false,
           "first_seen": "2026-11-26",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://allevents.in/schongau/bootshaus-wecome-home-christmas-strnd-fst/200031133519630",
+          "primary": false,
+          "first_seen": "2026-12-10",
           "last_seen": "2026-12-10"
         }
       ],
@@ -9685,12 +9861,12 @@
       "id": "2027-03-12-ton-steine-scherben-feat-birte-volta-keine-macht-schongau",
       "parent_id": null,
       "title": {
-        "de": "Ton Steine Scherben – Keine Macht für Niemand",
-        "en": "Ton Steine Scherben – Keine Macht für Niemand"
+        "de": "Kai & Funky von Ton Steine Scherben feat. Birte Volta – Keine Macht für Niemand",
+        "en": "Kai & Funky of Ton Steine Scherben feat. Birte Volta – Keine Macht für Niemand"
       },
       "description": {
-        "de": "Konzert von Kai & Funky von Ton Steine Scherben mit Birte Volta im Reaktor Schongau.",
-        "en": "Concert by Kai & Funky of Ton Steine Scherben feat. Birte Volta at the Reaktor in Schongau."
+        "de": "Konzert mit Kai und Funky von Ton Steine Scherben zusammen mit Birte Volta im Reaktor.",
+        "en": "Concert with Kai and Funky of Ton Steine Scherben together with Birte Volta at the Reaktor."
       },
       "venue": {
         "name": "Reaktor",
@@ -9746,6 +9922,12 @@
         },
         {
           "url": "https://www.instagram.com/p/DgpujCwIINy/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://allevents.in/schongau/kai-and-funky-von-ton-steine-scherben-featbirte-volta-in-schongau-im-reaktor/200031133762518",
           "primary": false,
           "first_seen": "2026-12-10",
           "last_seen": "2026-12-10"

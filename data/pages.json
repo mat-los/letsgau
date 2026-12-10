@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T11:00:25Z",
+  "updated_at": "2026-12-10T11:30:54Z",
   "pages": {
     "https://www.schongau.de/veranstaltungen": {
       "mode": "agent",
@@ -4542,7 +4542,7 @@
     "https://www.vhs-pfaffenwinkel.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "f7f7b373f6e69c020fa2a5531b3f3979764c0140ba9d5063e73016fb63426465",
+      "sha256": "c652f529b1676fe788a099c3905210769310c3ee683502239b7c4321cc22b92c",
       "version": 1,
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-10",
@@ -4555,16 +4555,16 @@
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.vhs-pfaffenwinkel.de/",
-          "kind": "course",
+          "kind": "event",
           "parent_ref": null
         },
         {
-          "id": "2026-12-05-die-baugeschichte-der-stadtmauer-von-schongau",
+          "id": "2026-12-11-handlettering-x-mas-special-schongau",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.vhs-pfaffenwinkel.de/",
-          "kind": "event",
+          "kind": "course",
           "parent_ref": null
         }
       ]
