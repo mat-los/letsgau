@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T11:24:59Z",
+  "updated_at": "2026-12-10T11:01:33Z",
   "events": [
     {
       "id": "2026-11-12-spielenachmittag-der-awo-schongau",
@@ -111,7 +111,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
           "primary": true,
           "first_seen": "2026-11-09",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.rce-event.de/output.php?id=1246&mode=printlist&os=10&send=foo",
@@ -193,7 +193,7 @@
         }
       ],
       "first_seen": "2026-11-09",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-11-13-wochenmarkt-schongau",
@@ -238,14 +238,14 @@
         "food-drink"
       ],
       "status": "scheduled",
-      "kind": "routine",
+      "kind": "event",
       "postponed_to": null,
       "sources": [
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
           "primary": true,
           "first_seen": "2026-11-09",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.rce-event.de/output.php?id=1246&mode=printlist&os=10&send=foo",
@@ -309,7 +309,7 @@
         }
       ],
       "first_seen": "2026-11-09",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-11-13-kinderspielenachmittag-am-freitag-schongau",
@@ -355,11 +355,11 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-09",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-09",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-11-13-museumsfuehrung-ja-so-ist-war-das-leben-schongau",
@@ -408,7 +408,7 @@
           "url": "https://www.schongau.de/de/Schongau-erleben/Schongau-entdecken/Stadt-und-Erlebnisfuehrungen/Museumsfuehrungen",
           "primary": false,
           "first_seen": "2026-11-09",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://veranstaltungen.pfaffen-winkel.de/schongau/museumsfuehrung-ja-so-ist-war-das-leben-e7794e47cb98393d8d3db85d90418a311.html",
@@ -460,84 +460,7 @@
         }
       ],
       "first_seen": "2026-11-09",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-11-14-lumora-das-weihnachtsmaerchen-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Lumora – Das Weihnachtsmärchen",
-        "en": "Lumora – The Christmas Fairy Tale"
-      },
-      "description": {
-        "de": "Winterliche Märchenwelt mit Licht und Geschichten für Kinder und Erwachsene im Schongauer Märchenwald und Tierpark.",
-        "en": "Winter fairy-tale world with lights and storytelling for children and adults at the Schongau fairy-tale forest and animal park."
-      },
-      "venue": {
-        "name": null,
-        "place": "Schongau",
-        "address": "Dießener Str. 6, Schongau"
-      },
-      "schedule": {
-        "start_date": "2026-11-14",
-        "end_date": "2026-12-06",
-        "start_time": null,
-        "end_time": null,
-        "all_day": false,
-        "dates": [
-          "2026-11-14",
-          "2026-11-15",
-          "2026-11-21",
-          "2026-11-22",
-          "2026-11-28",
-          "2026-11-29",
-          "2026-12-05",
-          "2026-12-06"
-        ],
-        "opening_hours": [
-          {
-            "days": "sat",
-            "from": "13:00",
-            "to": "20:30"
-          },
-          {
-            "days": "sun",
-            "from": "12:30",
-            "to": "20:00"
-          }
-        ]
-      },
-      "primary_tag": "family-kids",
-      "tags": [
-        "family-kids",
-        "theatre-cinema",
-        "market-festival"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://allevents.in/schongau/all",
-          "primary": true,
-          "first_seen": "2026-11-09",
-          "last_seen": "2026-12-01"
-        },
-        {
-          "url": "https://allevents.in/schongau/lumora-das-weihnachtsmärchen/200029783260824",
-          "primary": false,
-          "first_seen": "2026-11-09",
-          "last_seen": "2026-11-13"
-        },
-        {
-          "url": "https://allevents.in/schongau/lumora-das-weihnachtsmärchen/200030783260824",
-          "primary": false,
-          "first_seen": "2026-11-12",
-          "last_seen": "2026-11-12"
-        }
-      ],
-      "first_seen": "2026-11-09",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-11-14-bier-braukurs-mit-braumeister-stephan-albrecht-schongau",
@@ -580,13 +503,13 @@
           "url": "https://brauhaus-schongau.de/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-09",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://brauhaus-schongau.de/wp-content/uploads/2026/09/Broschuere-2026-27-end-neu9.jpg",
           "primary": false,
           "first_seen": "2026-11-09",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://brauhaus-schongau.de/braukurse/",
@@ -602,7 +525,7 @@
         }
       ],
       "first_seen": "2026-11-09",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-11-14-dine-crime-toedliche-familienbande-schongau",
@@ -645,72 +568,23 @@
           "url": "https://brauhaus-schongau.de/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-09",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://brauhaus-schongau.de/wp-content/uploads/2026/09/Broschuere-2026-27-end-neu9.jpg",
           "primary": false,
           "first_seen": "2026-11-09",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://brauhaus-schongau.de/wp-content/uploads/2026/09/Broschuere-2026-27-end-neu13.jpg",
           "primary": false,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-09",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-11-15-mammuts-eislaufschule-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Mammuts Eislaufschule mit Badbesuch",
-        "en": "Mammuts ice-skating school with discounted pool visit"
-      },
-      "description": {
-        "de": "Eislaufschule am Sonntagvormittag, danach Badbesuch zum halben Preis.",
-        "en": "Sunday morning ice-skating school, followed by a 50% discounted pool visit."
-      },
-      "venue": {
-        "name": "Plantsch",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-11-15",
-        "end_date": "2026-12-06",
-        "start_time": "10:00",
-        "end_time": "12:00",
-        "all_day": false,
-        "dates": [
-          "2026-11-15",
-          "2026-11-22",
-          "2026-11-29",
-          "2026-12-06"
-        ],
-        "opening_hours": null
-      },
-      "primary_tag": "sports",
-      "tags": [
-        "sports",
-        "family-kids"
-      ],
-      "status": "scheduled",
-      "kind": "routine",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.plantsch.de/service/veranstaltungen/",
-          "primary": true,
-          "first_seen": "2026-11-09",
-          "last_seen": "2026-12-03"
-        }
-      ],
-      "first_seen": "2026-11-09",
-      "last_verified": "2026-12-03"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-11-17-geselliges-mittagessen-fuer-senioren-schongau",
@@ -801,7 +675,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
           "primary": true,
           "first_seen": "2026-11-09",
-          "last_seen": "2026-11-16"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://veranstaltungen.pfaffen-winkel.de/schongau/vorlesen-fuer-kinder-ab-2-jahren-e7cbdbd1f152aee6fc64d30beb20c5592.html",
@@ -841,7 +715,7 @@
         }
       ],
       "first_seen": "2026-11-09",
-      "last_verified": "2026-12-03"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-11-25-honigbaeryoga-tsv-schongau",
@@ -961,17 +835,17 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
           "primary": false,
           "first_seen": "2026-11-16",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
           "primary": false,
           "first_seen": "2026-11-16",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-11-27-themenfuehrung-in-s-licht-gerueckt-schongau",
@@ -1033,7 +907,7 @@
           "url": "https://www.schongau.de/de/Schongau-erleben/Schongau-entdecken/Stadt-und-Erlebnisfuehrungen/Erlebnisfuehrungen",
           "primary": false,
           "first_seen": "2026-11-09",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://veranstaltungen.pfaffen-winkel.de/schongau/themenfuehrung-ins-licht-gerueckt-e9a08d8ee7a0b4ff8e456f55eb4bfeaf4.html",
@@ -1093,139 +967,11 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/?suche&spezial=1",
           "primary": false,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-03"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-09",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-12-04-adventsfest-im-tierheim-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Adventsfest im Tierheim Schongau",
-        "en": "Advent Festival at Tierheim Schongau"
-      },
-      "description": {
-        "de": "Weihnachtliches Wochenende mit Speisen, Tombola, Weinstand, Infos zur Tiernotrettung und Autogrammstunde mit Anita Eichhorn am Samstag 14–16 Uhr.",
-        "en": "Christmas weekend with food, raffle, wine stand, animal rescue info and an autograph session with Anita Eichhorn on Saturday 14–16."
-      },
-      "venue": {
-        "name": "Tierheim Schongau",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-04",
-        "end_date": "2026-12-06",
-        "start_time": null,
-        "end_time": null,
-        "all_day": false,
-        "dates": [
-          "2026-12-04",
-          "2026-12-05",
-          "2026-12-06"
-        ],
-        "opening_hours": [
-          {
-            "days": "2026-12-04",
-            "from": "14:00",
-            "to": "19:00"
-          },
-          {
-            "days": "2026-12-05,2026-12-06",
-            "from": "13:00",
-            "to": "19:00"
-          }
-        ]
-      },
-      "primary_tag": "market-festival",
-      "tags": [
-        "market-festival",
-        "family-kids"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.instagram.com/p/Df1hrWLOazv/",
-          "primary": true,
-          "first_seen": "2026-11-19",
-          "last_seen": "2026-11-25"
-        }
-      ],
-      "first_seen": "2026-11-19",
-      "last_verified": "2026-11-25"
-    },
-    {
-      "id": "2026-12-04-film-kommissar-jennerwein-hochsaison-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Film: Kommissar Jennerwein – Hochsaison",
-        "en": "Film: Kommissar Jennerwein – Hochsaison"
-      },
-      "description": {
-        "de": "Kinovorführung der Krimikomödie im Lagerhaus-Kino Schongau.",
-        "en": "Screening of the crime comedy at the Lagerhaus cinema in Schongau."
-      },
-      "venue": {
-        "name": "Lagerhaus-Kino",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-04",
-        "end_date": "2026-12-07",
-        "start_time": null,
-        "end_time": null,
-        "all_day": false,
-        "dates": [
-          "2026-12-04",
-          "2026-12-05",
-          "2026-12-06",
-          "2026-12-07"
-        ],
-        "opening_hours": [
-          {
-            "days": "2026-12-04",
-            "from": "20:00",
-            "to": "20:00"
-          },
-          {
-            "days": "2026-12-05",
-            "from": "18:00",
-            "to": "18:00"
-          },
-          {
-            "days": "2026-12-06",
-            "from": "20:00",
-            "to": "20:00"
-          },
-          {
-            "days": "2026-12-07",
-            "from": "20:00",
-            "to": "20:00"
-          }
-        ]
-      },
-      "primary_tag": "theatre-cinema",
-      "tags": [
-        "theatre-cinema"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://lagerhauskino.pfaffenwinkel.net",
-          "primary": true,
-          "first_seen": "2026-12-01",
-          "last_seen": "2026-12-07"
-        }
-      ],
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-04-schongauer-weihnachtszauber",
@@ -1266,7 +1012,7 @@
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": true,
           "first_seen": "2026-11-09",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.instagram.com/p/Dfkj7PXRX2I/",
@@ -1278,7 +1024,7 @@
           "url": "https://krencky24.de/troedelmarkt-flohmarkt_plzgebiet_869.html",
           "primary": false,
           "first_seen": "2026-11-12",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.instagram.com/p/DfxO7UjNUJA/",
@@ -1290,7 +1036,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
           "primary": false,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://veranstaltungen.pfaffen-winkel.de/schongau/schongauer-weihnachtszauber-e6fc4ba1bb04104eaf66362c4aac68fdb.html",
@@ -1302,25 +1048,25 @@
           "url": "https://www.instagram.com/p/Df7k5ggET6u/",
           "primary": false,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.instagram.com/reel/DgNUbw9xzd3/",
           "primary": false,
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.instagram.com/reel/DgSoBd4RAAH/",
           "primary": false,
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.oberland.de/magazin/kultur/christkindlmaerkte-im-oberland",
           "primary": false,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.instagram.com/reel/DgdJLo2xmyH/",
@@ -1330,198 +1076,7 @@
         }
       ],
       "first_seen": "2026-11-09",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-12-05-alphornensemble-auf-dem-weihnachtsmarkt-schongau",
-      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
-      "title": {
-        "de": "Alphornensemble auf dem Weihnachtsmarkt",
-        "en": "Alphorn ensemble at the Christmas market"
-      },
-      "description": {
-        "de": "Alphornklänge auf dem Schongauer Weihnachtsmarkt am Marienplatz.",
-        "en": "Alphorn music at the Schongau Christmas market on Marienplatz."
-      },
-      "venue": {
-        "name": "Marienplatz",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-05",
-        "end_date": "2026-12-08",
-        "start_time": null,
-        "end_time": null,
-        "all_day": false,
-        "dates": [
-          "2026-12-05",
-          "2026-12-08"
-        ],
-        "opening_hours": [
-          {
-            "days": "2026-12-05",
-            "from": "16:00",
-            "to": "17:30"
-          },
-          {
-            "days": "2026-12-08",
-            "from": "17:00",
-            "to": "19:30"
-          }
-        ]
-      },
-      "primary_tag": "concert",
-      "tags": [
-        "concert",
-        "market-festival"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://musikschule-pfaffenwinkel.de/termine/",
-          "primary": true,
-          "first_seen": "2026-12-01",
-          "last_seen": "2026-12-07"
-        },
-        {
-          "url": "https://www.schongauer-weihnachtszauber.com",
-          "primary": false,
-          "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
-        }
-      ],
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-12-05-film-frau-winkler-verlaesst-das-haus-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Film: Frau Winkler verlässt das Haus",
-        "en": "Film: Frau Winkler verlässt das Haus"
-      },
-      "description": {
-        "de": "Kinovorführung im Lagerhaus-Kino Schongau.",
-        "en": "Film screening at the Lagerhaus cinema in Schongau."
-      },
-      "venue": {
-        "name": "Lagerhaus-Kino",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-05",
-        "end_date": "2026-12-08",
-        "start_time": null,
-        "end_time": null,
-        "all_day": false,
-        "dates": [
-          "2026-12-05",
-          "2026-12-06",
-          "2026-12-08"
-        ],
-        "opening_hours": [
-          {
-            "days": "2026-12-05",
-            "from": "20:00",
-            "to": "20:00"
-          },
-          {
-            "days": "2026-12-06",
-            "from": "18:00",
-            "to": "18:00"
-          },
-          {
-            "days": "2026-12-08",
-            "from": "20:00",
-            "to": "20:00"
-          }
-        ]
-      },
-      "primary_tag": "theatre-cinema",
-      "tags": [
-        "theatre-cinema"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://lagerhauskino.pfaffenwinkel.net",
-          "primary": true,
-          "first_seen": "2026-12-01",
-          "last_seen": "2026-12-07"
-        }
-      ],
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-12-05-kindertheater-die-verschwunde-taschenuhr-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Kindertheater: Die verschwunde Taschenuhr",
-        "en": "Children's Theatre: The Vanished Pocket Watch"
-      },
-      "description": {
-        "de": "Die Kinder- und Jugendgruppe des Theaterstadls Schongau führt das Stück im Pfarrsaal auf.",
-        "en": "The children's and youth group of the Theaterstadl Schongau performs the play in the parish hall."
-      },
-      "venue": {
-        "name": "Pfarrsaal Pfarrei Verklärung Christi",
-        "place": "Schongau",
-        "address": "Schönlinderstr. 39, 86956 Schongau"
-      },
-      "schedule": {
-        "start_date": "2026-12-05",
-        "end_date": "2026-12-06",
-        "start_time": null,
-        "end_time": null,
-        "all_day": false,
-        "dates": [
-          "2026-12-05",
-          "2026-12-06"
-        ],
-        "opening_hours": [
-          {
-            "days": "2026-12-05,2026-12-06",
-            "from": "14:00",
-            "to": "14:00"
-          },
-          {
-            "days": "2026-12-05,2026-12-06",
-            "from": "16:00",
-            "to": "16:00"
-          }
-        ]
-      },
-      "primary_tag": "theatre-cinema",
-      "tags": [
-        "theatre-cinema",
-        "family-kids"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
-          "primary": true,
-          "first_seen": "2026-12-01",
-          "last_seen": "2026-12-03"
-        },
-        {
-          "url": "http://veranstaltungen.pfaffen-winkel.de/schongau/kindertheaterdie-verschwunde-taschenuhr-e4d2ad38aca116baa79cf0b974ffc4c7c.html",
-          "primary": false,
-          "first_seen": "2026-12-01",
-          "last_seen": "2026-12-03"
-        }
-      ],
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-03"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-06-schmidtreissend-schongau",
@@ -1562,8 +1117,9 @@
           }
         ]
       },
-      "primary_tag": "concert",
+      "primary_tag": "market-festival",
       "tags": [
+        "market-festival",
         "concert"
       ],
       "status": "scheduled",
@@ -1574,548 +1130,17 @@
           "url": "https://www.instagram.com/p/Df7k5ggET6u/",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-12-06-vorweihnacht-in-altenstadt",
-      "parent_id": null,
-      "title": {
-        "de": "Vorweihnacht in Altenstadt",
-        "en": "Pre-Christmas in Altenstadt"
-      },
-      "description": {
-        "de": "Vorweihnachtliche Veranstaltung am Marienplatz.",
-        "en": "Pre-Christmas event at Marienplatz."
-      },
-      "venue": {
-        "name": "Marienplatz",
-        "place": "Altenstadt",
-        "address": "86972 Altenstadt"
-      },
-      "schedule": {
-        "start_date": "2026-12-06",
-        "end_date": null,
-        "start_time": null,
-        "end_time": null,
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "market-festival",
-      "tags": [
-        "market-festival"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "http://veranstaltungen.pfaffen-winkel.de/altenstadt/vorweihnacht-in-altenstadt-e09bd395a57f49b4f099cd7e2916548b8.html",
-          "primary": true,
-          "first_seen": "2026-11-12",
-          "last_seen": "2026-11-13"
-        },
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/altenstadt/",
-          "primary": false,
-          "first_seen": "2026-11-23",
-          "last_seen": "2026-12-03"
-        }
-      ],
-      "first_seen": "2026-11-12",
-      "last_verified": "2026-12-03"
-    },
-    {
-      "id": "2026-12-06-25-jahre-plantsch-jubilaeumsfeier-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "25 Jahre Plantsch – Jubiläumsfeier",
-        "en": "Plantsch 25th Anniversary Celebration"
-      },
-      "description": {
-        "de": "Jubiläumsprogramm mit Showaufgüssen, Kinderanimation, Nikolaus-Verlosung, Ballonglühen und Beats & Badehosen ab 18 Uhr.",
-        "en": "Anniversary programme with show sauna infusions, children's entertainment, Nikolaus raffle, balloon glow and Beats & Badehosen from 6 pm."
-      },
-      "venue": {
-        "name": "Plantsch",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-06",
-        "end_date": null,
-        "start_time": "11:00",
-        "end_time": "22:00",
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "family-kids",
-      "tags": [
-        "family-kids",
-        "party"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.plantsch.de/service/veranstaltungen/",
-          "primary": true,
-          "first_seen": "2026-11-09",
-          "last_seen": "2026-12-03"
-        },
-        {
-          "url": "https://www.instagram.com/p/Df_1bzTCQNb/",
-          "primary": false,
-          "first_seen": "2026-11-23",
-          "last_seen": "2026-12-03"
-        }
-      ],
-      "first_seen": "2026-11-09",
-      "last_verified": "2026-12-03"
-    },
-    {
-      "id": "2026-12-06-family-day-ec-peiting-vs-deggendorfer-sc",
-      "parent_id": null,
-      "title": {
-        "de": "Family Day: EC Peiting vs. Deggendorfer SC",
-        "en": "Family Day: EC Peiting vs. Deggendorfer SC"
-      },
-      "description": {
-        "de": "Familientag in der Eishalle mit Tombola, Puckwerfen, Nikolausbesuch und Spiel gegen Deggendorf um 16 Uhr; Rahmenprogramm ab 15 Uhr.",
-        "en": "Family day at the ice rink with raffle, puck throwing, St. Nicholas visit and a game against Deggendorf at 16:00; programme from 15:00."
-      },
-      "venue": {
-        "name": "Eishalle Peiting",
-        "place": "Peiting",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-06",
-        "end_date": null,
-        "start_time": "15:00",
-        "end_time": null,
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "sports",
-      "tags": [
-        "sports",
-        "family-kids"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.instagram.com/p/DgasMkhBYoq/",
-          "primary": true,
-          "first_seen": "2026-12-03",
-          "last_seen": "2026-12-03"
-        }
-      ],
-      "first_seen": "2026-12-03",
-      "last_verified": "2026-12-03"
-    },
-    {
-      "id": "2026-12-06-stadtfuehrung-im-advent-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Themenführung – Stadtführung im Advent",
-        "en": "Themed tour – Advent city tour"
-      },
-      "description": {
-        "de": "Adventliche Stadtführung ab der Tourist Information.",
-        "en": "Advent-themed city tour starting at the tourist information."
-      },
-      "venue": {
-        "name": "Tourist Information",
-        "place": "Schongau",
-        "address": "Münzstraße, 86956 Schongau"
-      },
-      "schedule": {
-        "start_date": "2026-12-06",
-        "end_date": "2026-12-06",
-        "start_time": "15:30",
-        "end_time": null,
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "art-culture",
-      "tags": [
-        "art-culture",
-        "outdoor"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/?os=24",
-          "primary": true,
-          "first_seen": "2026-11-09",
-          "last_seen": "2026-11-09"
-        },
-        {
-          "url": "https://www.schongau.de/de/Schongau-erleben/Schongau-entdecken/Stadt-und-Erlebnisfuehrungen/Erlebnisfuehrungen",
-          "primary": false,
-          "first_seen": "2026-11-09",
-          "last_seen": "2026-12-07"
-        },
-        {
-          "url": "http://veranstaltungen.pfaffen-winkel.de/schongau/themenfuehrung-stadtfuehrung-im-advent-e2ab364fb7f98047e99a93647f89fc8fd.html",
-          "primary": false,
-          "first_seen": "2026-11-09",
-          "last_seen": "2026-12-03"
-        },
-        {
-          "url": "https://www.rce-event.de/output.php?id=1246&mode=printlist&os=20&send=foo",
-          "primary": false,
-          "first_seen": "2026-11-09",
-          "last_seen": "2026-11-10"
-        },
-        {
-          "url": "http://veranstaltungen.pfaffen-winkel.de/schongau/",
-          "primary": false,
-          "first_seen": "2026-11-09",
-          "last_seen": "2026-11-09"
-        },
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/?os=24&send=foo",
-          "primary": false,
-          "first_seen": "2026-11-09",
-          "last_seen": "2026-11-09"
-        },
-        {
-          "url": "https://veranstaltungen.erlebe.bayern/schongau/?os=20&send=foo",
-          "primary": false,
-          "first_seen": "2026-11-09",
-          "last_seen": "2026-11-09"
-        },
-        {
-          "url": "http://veranstaltungen.erlebe.bayern/schongau/themenfuehrung-stadtfuehrung-im-advent-e2ab364fb7f98047e99a93647f89fc8fd.html",
-          "primary": false,
-          "first_seen": "2026-11-09",
-          "last_seen": "2026-11-11"
-        },
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
-          "primary": false,
-          "first_seen": "2026-11-13",
-          "last_seen": "2026-12-03"
-        },
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/?suche&spezial=1",
-          "primary": false,
-          "first_seen": "2026-11-13",
-          "last_seen": "2026-11-16"
-        },
-        {
-          "url": "https://www.instagram.com/p/DgDKa9BjMRs/",
-          "primary": false,
-          "first_seen": "2026-11-23",
-          "last_seen": "2026-11-26"
-        }
-      ],
-      "first_seen": "2026-11-09",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-12-06-besuch-des-nikolaus-mit-geschenken-schongau",
-      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
-      "title": {
-        "de": "Besuch des Nikolaus mit Geschenken",
-        "en": "St. Nicholas visit with gifts"
-      },
-      "description": {
-        "de": "Der Nikolaus besucht den Weihnachtszauber und bringt Geschenke für Kinder.",
-        "en": "St. Nicholas visits the market and brings gifts for children."
-      },
-      "venue": {
-        "name": "Marienplatz",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-06",
-        "end_date": null,
-        "start_time": "16:00",
-        "end_time": "18:00",
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "family-kids",
-      "tags": [
-        "family-kids"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.instagram.com/p/Df7k5ggET6u/",
-          "primary": true,
-          "first_seen": "2026-11-23",
-          "last_seen": "2026-12-03"
-        }
-      ],
-      "first_seen": "2026-11-23",
-      "last_verified": "2026-12-03"
-    },
-    {
-      "id": "2026-12-06-ea-schongau-ersc-amberg",
-      "parent_id": null,
-      "title": {
-        "de": "EA Schongau Mammuts vs. ERSC Amberg",
-        "en": "EA Schongau Mammuts vs. ERSC Amberg"
-      },
-      "description": {
-        "de": "Bayernliga-Heimspiel der Mammuts am Nikolaustag gegen die Wild Lions aus Amberg.",
-        "en": "Bayernliga home game of the Mammuts against the Amberg Wild Lions on St. Nicholas Day."
-      },
-      "venue": {
-        "name": "Stadion an der Lechuferstraße",
-        "place": "Schongau",
-        "address": "Lechuferstraße"
-      },
-      "schedule": {
-        "start_date": "2026-12-06",
-        "end_date": null,
-        "start_time": "17:30",
-        "end_time": null,
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "sports",
-      "tags": [
-        "sports"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.schongau-mammuts.de/hockey-round/bayernliga-2021-22/",
-          "primary": true,
-          "first_seen": "2026-11-09",
-          "last_seen": "2026-12-07"
-        },
-        {
-          "url": "https://www.schongau-mammuts.de/",
-          "primary": false,
-          "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
-        },
-        {
-          "url": "https://www.instagram.com/p/DgcZaKZlPwZ/",
-          "primary": false,
-          "first_seen": "2026-12-03",
-          "last_seen": "2026-12-03"
-        }
-      ],
-      "first_seen": "2026-11-09",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-12-06-heimspiel-ec-peiting-deggendorfer-sc",
-      "parent_id": null,
-      "title": {
-        "de": "Heimspiel EC Peiting – Deggendorfer SC",
-        "en": "EC Peiting vs Deggendorfer SC"
-      },
-      "description": {
-        "de": "Oberliga-Süd-Heimspiel des EC Peiting.",
-        "en": "Oberliga Süd home game of EC Peiting."
-      },
-      "venue": {
-        "name": "Eissporthalle Peiting",
-        "place": "Peiting",
-        "address": "Alfons-Peter-Str. 4, 86971 Peiting"
-      },
-      "schedule": {
-        "start_date": "2026-12-06",
-        "end_date": null,
-        "start_time": "18:00",
-        "end_time": null,
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "sports",
-      "tags": [
-        "sports"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?suche&spezial=1",
-          "primary": true,
-          "first_seen": "2026-11-13",
-          "last_seen": "2026-12-03"
-        },
-        {
-          "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/heimspiel-ec-peiting-deggendorfer-sc-ea8c87ec2e76fee09b887ca918f618147.html",
-          "primary": false,
-          "first_seen": "2026-11-13",
-          "last_seen": "2026-12-03"
-        },
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24",
-          "primary": false,
-          "first_seen": "2026-11-13",
-          "last_seen": "2026-11-29"
-        },
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
-          "primary": false,
-          "first_seen": "2026-11-16",
-          "last_seen": "2026-12-03"
-        },
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
-          "primary": false,
-          "first_seen": "2026-11-19",
-          "last_seen": "2026-12-03"
-        },
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=36",
-          "primary": false,
-          "first_seen": "2026-11-25",
-          "last_seen": "2026-12-01"
-        },
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12",
-          "primary": false,
-          "first_seen": "2026-11-26",
-          "last_seen": "2026-11-26"
-        },
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/?suche&spezial=1",
-          "primary": false,
-          "first_seen": "2026-11-26",
-          "last_seen": "2026-11-26"
-        },
-        {
-          "url": "https://www.instagram.com/p/DgaVCIttZFF/",
-          "primary": false,
-          "first_seen": "2026-12-01",
-          "last_seen": "2026-12-03"
-        }
-      ],
-      "first_seen": "2026-11-13",
-      "last_verified": "2026-12-03"
-    },
-    {
-      "id": "2026-12-06-lebendiger-adventskalender-schongau",
-      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
-      "title": {
-        "de": "Lebendiger Adventskalender",
-        "en": "Living Advent calendar"
-      },
-      "description": {
-        "de": "Lebendiger Adventskalender mit Einfahrt in der Löwenstraße.",
-        "en": "Living Advent calendar at the Löwenstraße entrance."
-      },
-      "venue": {
-        "name": "Löwenstraße",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-06",
-        "end_date": null,
-        "start_time": "18:00",
-        "end_time": "18:30",
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "family-kids",
-      "tags": [
-        "family-kids",
-        "market-festival"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.instagram.com/p/Df7k5ggET6u/",
-          "primary": true,
-          "first_seen": "2026-11-23",
-          "last_seen": "2026-12-03"
-        }
-      ],
-      "first_seen": "2026-11-23",
-      "last_verified": "2026-12-03"
-    },
-    {
-      "id": "2026-12-07-adventliches-begegnungscafe-mit-nikolausbesuch-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Adventliches Begegnungscafé mit Nikolausbesuch",
-        "en": "Advent Meeting Café with Nicholas Visit"
-      },
-      "description": {
-        "de": "Begegnungscafé im Pfarrheim mit Nikolausbesuch, Kaffee, Kuchen und Gesprächen.",
-        "en": "Meeting café at the parish hall with a visit from St. Nicholas, coffee, cake and conversation."
-      },
-      "venue": {
-        "name": "Pfarrheim Verklärung Christi",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-07",
-        "end_date": null,
-        "start_time": "14:00",
-        "end_time": null,
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "family-kids",
-      "tags": [
-        "family-kids",
-        "religion",
-        "food-drink"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.pg-schongau.com/pfarrbrief/",
-          "primary": true,
-          "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
-        },
-        {
-          "url": "https://www.pg-schongau.com/wp-content/uploads/2026/12/49_So-36-zweiter-Advent.pdf",
-          "primary": false,
-          "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
-        }
-      ],
-      "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-07-familientag-auf-dem-weihnachtszauber-schongau",
@@ -2158,17 +1183,17 @@
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": true,
           "first_seen": "2026-11-09",
-          "last_seen": "2026-12-03"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.instagram.com/p/Df7k5ggET6u/",
           "primary": false,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-09",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-07-ballonzauber-mit-laura-schongau",
@@ -2263,257 +1288,6 @@
       "last_verified": "2026-12-07"
     },
     {
-      "id": "2026-12-07-nikolaus-on-tour-schongau",
-      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
-      "title": {
-        "de": "Nikolaus on Tour",
-        "en": "Nikolaus on Tour"
-      },
-      "description": {
-        "de": "Der Nikolaus besucht den Weihnachtszauber.",
-        "en": "St. Nicholas visits the Weihnachtszauber."
-      },
-      "venue": {
-        "name": "Marienplatz",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-07",
-        "end_date": null,
-        "start_time": "17:30",
-        "end_time": "18:30",
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "family-kids",
-      "tags": [
-        "family-kids"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.schongauer-weihnachtszauber.com",
-          "primary": true,
-          "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
-        }
-      ],
-      "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-12-07-bigband-welfengymnasium-und-musikschule-schongau",
-      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
-      "title": {
-        "de": "BigBand Welfengymnasium und Musikschule Pfaffenwinkel",
-        "en": "Big band of Welfengymnasium and Musikschule Pfaffenwinkel"
-      },
-      "description": {
-        "de": "Konzert der BigBand des Welfengymnasiums und der Musikschule.",
-        "en": "Concert by the school big band and music school."
-      },
-      "venue": {
-        "name": "Marienplatz",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-07",
-        "end_date": null,
-        "start_time": "19:00",
-        "end_time": "21:00",
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "concert",
-      "tags": [
-        "concert",
-        "market-festival"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.instagram.com/p/Df7k5ggET6u/",
-          "primary": true,
-          "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
-        },
-        {
-          "url": "https://musikschule-pfaffenwinkel.de/termine/",
-          "primary": false,
-          "first_seen": "2026-12-01",
-          "last_seen": "2026-12-07"
-        },
-        {
-          "url": "https://www.schongauer-weihnachtszauber.com",
-          "primary": false,
-          "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
-        }
-      ],
-      "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-12-08-kinderkino-mit-schatzsuche-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Kinderkino mit Schatzsuche",
-        "en": "Children's cinema with treasure hunt"
-      },
-      "description": {
-        "de": "Lebendiger Adventskalender: Kinderfilm und anschließende Schatzsuche für Kinder und Familien im Rathaussaal.",
-        "en": "Living Advent calendar: a children's film followed by a treasure hunt for kids and families in the town hall hall."
-      },
-      "venue": {
-        "name": "Rathaussaal Schongau",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-08",
-        "end_date": "2026-12-08",
-        "start_time": "18:00",
-        "end_time": null,
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "family-kids",
-      "tags": [
-        "family-kids",
-        "theatre-cinema"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.instagram.com/p/Dghgs4tiv-O/",
-          "primary": true,
-          "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
-        }
-      ],
-      "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-12-08-singkreis-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Singkreis",
-        "en": "Singkreis (singing circle)"
-      },
-      "description": {
-        "de": "Offener Singkreis im Evangelischen Gemeindehaus Schongau.",
-        "en": "Open singing circle at the Protestant parish hall in Schongau."
-      },
-      "venue": {
-        "name": "Evang. Gemeindehaus Schongau (Saal)",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-08",
-        "end_date": "2026-12-08",
-        "start_time": "18:30",
-        "end_time": null,
-        "all_day": false,
-        "dates": [
-          "2026-12-08"
-        ],
-        "opening_hours": null
-      },
-      "primary_tag": "art-culture",
-      "tags": [
-        "art-culture",
-        "religion"
-      ],
-      "status": "scheduled",
-      "kind": "routine",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
-          "primary": true,
-          "first_seen": "2026-11-19",
-          "last_seen": "2026-12-07"
-        },
-        {
-          "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8000204.html?popup=3",
-          "primary": false,
-          "first_seen": "2026-11-19",
-          "last_seen": "2026-11-19"
-        },
-        {
-          "url": "https://veranstaltungen.meinestadt.de/schongau/alle/alle",
-          "primary": false,
-          "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
-        }
-      ],
-      "first_seen": "2026-11-19",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-12-08-meditatives-tanzen-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Meditatives Tanzen",
-        "en": "Meditative Dancing"
-      },
-      "description": {
-        "de": "Meditatives Tanzen im Pfarrheim, offen für Jung und Alt.",
-        "en": "Meditative dancing at the parish hall, open to young and old."
-      },
-      "venue": {
-        "name": "Pfarrheim Verklärung Christi",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-08",
-        "end_date": null,
-        "start_time": "20:00",
-        "end_time": null,
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "art-culture",
-      "tags": [
-        "art-culture",
-        "religion"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.pg-schongau.com/pfarrbrief/",
-          "primary": true,
-          "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
-        },
-        {
-          "url": "https://www.pg-schongau.com/wp-content/uploads/2026/12/49_So-36-zweiter-Advent.pdf",
-          "primary": false,
-          "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
-        }
-      ],
-      "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
-    },
-    {
       "id": "2026-12-09-allgemeiner-lauf-in-der-peitinger-eishalle",
       "parent_id": null,
       "title": {
@@ -2569,60 +1343,6 @@
       "last_verified": "2026-12-07"
     },
     {
-      "id": "2026-12-09-museum-im-kloesterle-ein-ausflug-in-die-peiting",
-      "parent_id": null,
-      "title": {
-        "de": "Museum im Klösterle… ein Ausflug in die Vergangenheit",
-        "en": "Klösterle Museum – a trip into the past"
-      },
-      "description": {
-        "de": "Mittwochs geöffnetes Museum im Klösterle mit Einblicken in die Peitinger Geschichte.",
-        "en": "Wednesday opening of the Klösterle museum with insights into Peiting's history."
-      },
-      "venue": {
-        "name": "Museum im Klösterle",
-        "place": "Peiting",
-        "address": "Kapellenstr. 1, 86971 Peiting"
-      },
-      "schedule": {
-        "start_date": "2026-12-09",
-        "end_date": "2026-12-30",
-        "start_time": "14:00",
-        "end_time": null,
-        "all_day": false,
-        "dates": [
-          "2026-12-09",
-          "2026-12-16",
-          "2026-12-23",
-          "2026-12-30"
-        ],
-        "opening_hours": null
-      },
-      "primary_tag": "art-culture",
-      "tags": [
-        "art-culture"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/museum-im-kloesterle-ein-ausflug-in-die-vergangenheit-ec5b1d6bbda70fc7bee4c3d7a294f47e2.html",
-          "primary": true,
-          "first_seen": "2026-12-03",
-          "last_seen": "2026-12-03"
-        },
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
-          "primary": false,
-          "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
-        }
-      ],
-      "first_seen": "2026-12-03",
-      "last_verified": "2026-12-07"
-    },
-    {
       "id": "2026-12-09-seniorennachmittag-mit-bergsteigerchor-und-schongau",
       "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
@@ -2647,9 +1367,8 @@
         "dates": null,
         "opening_hours": null
       },
-      "primary_tag": "seniors",
+      "primary_tag": "concert",
       "tags": [
-        "seniors",
         "concert",
         "market-festival"
       ],
@@ -2720,11 +1439,11 @@
           "url": "https://fotogruppe-altenstadt.de/veranstaltungen",
           "primary": true,
           "first_seen": "2026-11-26",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-26",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-09-oekumenisches-bibelgespraech-peiting",
@@ -2871,60 +1590,17 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
           "primary": false,
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
           "primary": false,
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-12-05-die-baugeschichte-der-stadtmauer-von-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Die Baugeschichte der Stadtmauer von Schongau",
-        "en": "Building history of Schongau's town wall"
-      },
-      "description": {
-        "de": "vhs-Veranstaltung zur Baugeschichte der Schongauer Stadtmauer.",
-        "en": "Adult education session on the building history of the Schongau town wall."
-      },
-      "venue": {
-        "name": null,
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-10",
-        "end_date": null,
-        "start_time": "19:00",
-        "end_time": null,
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "talk-workshop",
-      "tags": [
-        "talk-workshop"
-      ],
-      "status": "scheduled",
-      "kind": "course",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/vd101-205/f/1",
-          "primary": true,
-          "first_seen": "2026-12-03",
-          "last_seen": "2026-12-07"
-        }
-      ],
-      "first_seen": "2026-12-03",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-10-gar-herrnmaessig-aufferbaut-mit-maurn-und-thuern-schongau",
@@ -2982,17 +1658,29 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.vhs-pfaffenwinkel.de/",
           "primary": false,
           "first_seen": "2026-12-07",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/vd101-205/f/1",
+          "primary": false,
+          "first_seen": "2026-12-03",
           "last_seen": "2026-12-07"
+        },
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-10-jazz-jam-session-peiting",
@@ -3033,7 +1721,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
           "primary": true,
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/jazz-jam-session-ea4d57c420abdd5dffda67f8da214630e.html",
@@ -3045,11 +1733,11 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
           "primary": false,
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-29",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-10-weihnachtskonzert-der-big-band-in-peiting",
@@ -3088,11 +1776,11 @@
           "url": "https://musikschule-pfaffenwinkel.de/termine/",
           "primary": true,
           "first_seen": "2026-12-01",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-11-film-wild-horse-nine-schongau",
@@ -3148,11 +1836,11 @@
           "url": "https://lagerhauskino.pfaffenwinkel.net",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-11-hoch2-stelzenkunst-schongau",
@@ -3187,19 +1875,20 @@
           {
             "days": "2026-12-11,2026-12-19,2026-12-20",
             "from": "17:00",
-            "to": "17:00"
+            "to": "18:00"
           },
           {
             "days": "2026-12-13,2026-12-18",
             "from": "16:00",
-            "to": "16:00"
+            "to": "17:00"
           }
         ]
       },
-      "primary_tag": "art-culture",
+      "primary_tag": "market-festival",
       "tags": [
-        "art-culture",
-        "family-kids"
+        "market-festival",
+        "family-kids",
+        "art-culture"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -3209,11 +1898,11 @@
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-11-maerchen-fuer-erwachsene-winter-kaelte-schongau",
@@ -3257,21 +1946,27 @@
           "primary": true,
           "first_seen": "2026-11-12",
           "last_seen": "2026-11-12"
+        },
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-12",
-      "last_verified": "2026-11-12"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-11-a-capella-chor-cantarella-schongau",
       "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
-        "de": "A-Capella Chor Cantarella",
-        "en": "A-Cappella Choir Cantarella"
+        "de": "A-Cappella-Chor Cantarella",
+        "en": "A Cappella Choir Cantarella"
       },
       "description": {
-        "de": "Auftritt des Chors Cantarella der Musikschule Pfaffenwinkel.",
-        "en": "Performance by the Cantarella choir of the Musikschule Pfaffenwinkel."
+        "de": "Chor der Musikschule Pfaffenwinkel auf dem Weihnachtszauber.",
+        "en": "Choir of the Musikschule Pfaffenwinkel at the Weihnachtszauber."
       },
       "venue": {
         "name": "Marienplatz",
@@ -3292,7 +1987,8 @@
       },
       "primary_tag": "concert",
       "tags": [
-        "concert"
+        "concert",
+        "market-festival"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -3302,11 +1998,11 @@
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-11-stadtfuehrung-romantischer-advent-schongau",
@@ -3350,7 +2046,7 @@
           "url": "https://www.schongau.de/de/Schongau-erleben/Schongau-entdecken/Stadt-und-Erlebnisfuehrungen/Erlebnisfuehrungen",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://veranstaltungen.pfaffen-winkel.de/schongau/themenfuehrung-romantischer-advent-in-schongau-e2b86c8e25fc90878166c2074bab6995d.html",
@@ -3380,7 +2076,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
           "primary": false,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/?suche&spezial=1",
@@ -3398,11 +2094,11 @@
           "url": "https://www.instagram.com/p/DgfgMcXjdoW/",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-11-grillen-weihnachts-special-peiting",
@@ -3494,17 +2190,17 @@
           "url": "https://www.pg-schongau.com/pfarrbrief/",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.pg-schongau.com/wp-content/uploads/2026/12/49_So-36-zweiter-Advent.pdf",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-11-lebendiger-adventskalender-im-weltladen-schongau",
@@ -3545,11 +2241,11 @@
           "url": "https://weltlaeden.de/schongau",
           "primary": true,
           "first_seen": "2026-11-12",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-12",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-11-heimspiel-ec-peiting-hoechstadt-alligators",
@@ -3588,7 +2284,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/heimspiel-ec-peiting-hoechstadt-alligators-e038a9e66979a355bbc3e94d868a5d431.html",
@@ -3600,13 +2296,13 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
           "primary": false,
           "first_seen": "2026-11-16",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
           "primary": false,
           "first_seen": "2026-11-16",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=36",
@@ -3640,18 +2336,18 @@
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-11-saxophonensemble-auf-dem-weihnachtsmarkt-schongau",
       "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
         "de": "Saxophonensemble auf dem Weihnachtsmarkt",
-        "en": "Saxophone Ensemble at the Christmas Market"
+        "en": "Saxophone ensemble at the Christmas market"
       },
       "description": {
-        "de": "Saxophonensemble spielt auf dem Schongauer Weihnachtsmarkt.",
-        "en": "Saxophone ensemble plays at the Schongau Christmas market."
+        "de": "Auftritt des Saxophonensembles der Musikschule Pfaffenwinkel auf dem Weihnachtsmarkt am Marienplatz.",
+        "en": "Saxophone ensemble of the Musikschule Pfaffenwinkel performs at the Christmas market on Marienplatz."
       },
       "venue": {
         "name": "Marienplatz",
@@ -3680,17 +2376,17 @@
           "url": "https://musikschule-pfaffenwinkel.de/termine/",
           "primary": true,
           "first_seen": "2026-12-01",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-11-ea-schongau-peissenberg-miners",
@@ -3729,17 +2425,29 @@
           "url": "https://www.schongau-mammuts.de/hockey-round/bayernliga-2021-22/",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.schongau-mammuts.de/",
           "primary": false,
           "first_seen": "2026-11-30",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgueHJ1m0A9/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dgu3cR7DWU4/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-11-hard-heavy-mit-djs-sepp-hubi-claudio-schongau",
@@ -3779,13 +2487,13 @@
           "url": "https://www.reaktor-sog.de/",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://www.reaktor-sog.de/wp-content/uploads/2026/10/Sepp-und-Hubi.jpg",
           "primary": false,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.instagram.com/p/Df4gmZ0ql1p/",
@@ -3797,11 +2505,11 @@
           "url": "http://www.reaktor-sog.de/wp-content/uploads/2026/11/Hard-and-Heavy-1.jpg",
           "primary": false,
           "first_seen": "2026-11-19",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-11-white-label-tasting-age-matters-peiting",
@@ -3840,11 +2548,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-12-film-ein-talent-fuers-morden-schongau",
@@ -3905,11 +2613,11 @@
           "url": "https://lagerhauskino.pfaffenwinkel.net",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-12-juze-jubilaeum-mumuzumundi-live-schongau",
@@ -3948,11 +2656,11 @@
           "url": "https://www.instagram.com/reel/Df7iwOwq1BK/",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-12-streumix-konzert-zum-40-jaehrigen-juze-jubilaeum-schongau",
@@ -4035,7 +2743,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://veranstaltungen.pfaffen-winkel.de/schongau/weibsdeifi-markt-in-schongau-e2e017d907a794571edc46e145578c5d8.html",
@@ -4045,7 +2753,7 @@
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-12-christkindlmarkt-am-saliterhof-peiting",
@@ -4088,11 +2796,11 @@
           "url": "https://www.instagram.com/p/DgC79I1MXYQ/",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-12-diy-weihnachtsgeschenke-herr-lose-schongau",
@@ -4145,8 +2853,8 @@
         "en": "Highroad – Pipe Band from the Allgäu"
       },
       "description": {
-        "de": "Dudelsack-Auftritt der Pipeband Highroad.",
-        "en": "Bagpipe performance by the pipe band Highroad."
+        "de": "Dudelsack-Band auf dem Weihnachtszauber.",
+        "en": "Pipe band at the Weihnachtszauber."
       },
       "venue": {
         "name": "Marienplatz",
@@ -4164,7 +2872,8 @@
       },
       "primary_tag": "concert",
       "tags": [
-        "concert"
+        "concert",
+        "market-festival"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -4174,11 +2883,11 @@
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-11-handlettering-x-mas-special-schongau",
@@ -4225,10 +2934,16 @@
           "primary": false,
           "first_seen": "2026-12-07",
           "last_seen": "2026-12-07"
+        },
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-12-film-shaun-das-schaf-spuk-im-kuerbisfeld-schongau",
@@ -4273,11 +2988,11 @@
           "url": "https://lagerhauskino.pfaffenwinkel.net",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-12-weihnachtsbasteln-des-lions-club-schongau",
@@ -4316,11 +3031,11 @@
           "url": "https://www.instagram.com/p/Df7k5ggET6u/",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-12-perchtenshow-beim-weihnachtszauber-schongau",
@@ -4330,8 +3045,8 @@
         "en": "Perchten Show: Lechroaner Pass Perchten"
       },
       "description": {
-        "de": "Perchtenshow der Lechroaner Pass Perchten.",
-        "en": "Perchten show by the Lechroaner Pass Perchten."
+        "de": "Perchtenshow auf dem Weihnachtszauber.",
+        "en": "Perchten show at the Weihnachtszauber."
       },
       "venue": {
         "name": "Marienplatz",
@@ -4347,11 +3062,11 @@
         "dates": null,
         "opening_hours": null
       },
-      "primary_tag": "art-culture",
+      "primary_tag": "market-festival",
       "tags": [
-        "art-culture",
+        "market-festival",
         "family-kids",
-        "market-festival"
+        "art-culture"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -4361,17 +3076,17 @@
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.instagram.com/p/Df7k5ggET6u/",
           "primary": false,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-12-salsa-party-mit-crashkurs-schongau",
@@ -4410,11 +3125,11 @@
           "url": "https://www.instagram.com/p/DgX1Zi8AorB/",
           "primary": true,
           "first_seen": "2026-12-01",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-12-raul-westley-live-schongau",
@@ -4443,7 +3158,8 @@
       },
       "primary_tag": "concert",
       "tags": [
-        "concert"
+        "concert",
+        "market-festival"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -4453,17 +3169,17 @@
           "url": "https://www.instagram.com/p/Df7k5ggET6u/",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-12-40-jahre-juze-jubilaeum-schongau",
@@ -4583,73 +3299,11 @@
           "url": "https://www.instagram.com/p/DgFyEBdKQBz/",
           "primary": false,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-12",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-12-12-adventskonzert-mit-dem-gaudeamus-chor-peiting",
-      "parent_id": null,
-      "title": {
-        "de": "Adventskonzert mit dem Gaudeamus-Chor",
-        "en": "Advent concert with the Gaudeamus choir"
-      },
-      "description": {
-        "de": "Adventskonzert des Gaudeamus-Chors in der evangelischen Kirchengemeinde.",
-        "en": "Advent concert by the Gaudeamus choir at the Protestant parish."
-      },
-      "venue": {
-        "name": "Evang.-Luth. Kirchengemeinde",
-        "place": "Peiting",
-        "address": "Kleberweg 5, 86971 Peiting"
-      },
-      "schedule": {
-        "start_date": "2026-12-12",
-        "end_date": "2026-12-12",
-        "start_time": "20:00",
-        "end_time": null,
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "concert",
-      "tags": [
-        "concert",
-        "religion"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
-          "primary": true,
-          "first_seen": "2026-12-03",
-          "last_seen": "2026-12-07"
-        },
-        {
-          "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/adventskonzert-mit-dem-gaudeamus-chor-ee7e96052b50ac63020ba776c5f1de2ba.html",
-          "primary": false,
-          "first_seen": "2026-12-03",
-          "last_seen": "2026-12-03"
-        },
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
-          "primary": false,
-          "first_seen": "2026-12-03",
-          "last_seen": "2026-12-07"
-        },
-        {
-          "url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-          "primary": false,
-          "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
-        }
-      ],
-      "first_seen": "2026-12-03",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-12-adventskonzert-mit-der-chorinitiative-peiting",
@@ -4689,17 +3343,35 @@
           "url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8321929.html?popup=3",
           "primary": false,
           "first_seen": "2026-11-23",
           "last_seen": "2026-11-23"
+        },
+        {
+          "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
+          "primary": false,
+          "first_seen": "2026-12-03",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/adventskonzert-mit-dem-gaudeamus-chor-ee7e96052b50ac63020ba776c5f1de2ba.html",
+          "primary": false,
+          "first_seen": "2026-12-03",
+          "last_seen": "2026-12-03"
+        },
+        {
+          "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
+          "primary": false,
+          "first_seen": "2026-12-03",
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-12-benno-und-seine-gitarre-birkland",
@@ -4738,7 +3410,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://veranstaltungen.pfaffen-winkel.de/peitting-birkland/benno-und-seine-gitarre-e078d7a2c184b152a04f4a8dc95a6143b.html",
@@ -4750,11 +3422,11 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-12-yokio-40-jahre-juze-schongau",
@@ -4851,11 +3523,11 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-13-juze-fuer-alle-40-jahre-jugendzentrum-schongau",
@@ -4895,11 +3567,11 @@
           "url": "https://www.instagram.com/p/DgQV6TxxTyr/",
           "primary": true,
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-29",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-13-kinderschminken-und-glitzertattoos-mit-anke-schongau",
@@ -4909,8 +3581,8 @@
         "en": "Face Painting and Glitter Tattoos with Anke Firlefanz"
       },
       "description": {
-        "de": "Kinderschminken und Glitzertattoos.",
-        "en": "Face painting and glitter tattoos for kids."
+        "de": "Kinderschminken auf dem Weihnachtszauber.",
+        "en": "Face painting for children at the Weihnachtszauber."
       },
       "venue": {
         "name": "Marienplatz",
@@ -4928,7 +3600,8 @@
       },
       "primary_tag": "family-kids",
       "tags": [
-        "family-kids"
+        "family-kids",
+        "market-festival"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -4938,11 +3611,11 @@
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-13-weihnachtsmarkt-schongau-auftritt-blaskapelle",
@@ -4982,17 +3655,17 @@
           "url": "https://www.blaskapelle-hohenfurch.de/termine",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-13-adventszauber-des-dav-schongau",
@@ -5032,11 +3705,11 @@
           "url": "https://www.instagram.com/p/DgYLeXtlGeM/",
           "primary": true,
           "first_seen": "2026-12-01",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-13-magdalena-echtler-live-schongau",
@@ -5046,8 +3719,8 @@
         "en": "Magdalena Echtler"
       },
       "description": {
-        "de": "Musikalischer Auftritt von Magdalena Echtler.",
-        "en": "Musical performance by Magdalena Echtler."
+        "de": "Live-Auftritt auf dem Weihnachtszauber.",
+        "en": "Live act at the Weihnachtszauber."
       },
       "venue": {
         "name": "Marienplatz",
@@ -5065,7 +3738,8 @@
       },
       "primary_tag": "concert",
       "tags": [
-        "concert"
+        "concert",
+        "market-festival"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -5075,38 +3749,190 @@
           "url": "https://www.instagram.com/p/Df7k5ggET6u/",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
-      "id": "2026-12-14-lebendiger-adventskalender-hl-kreuz-kapelle-schongau",
+      "id": "2026-12-14-traum-und-duftreise-im-saunaland-schongau",
       "parent_id": null,
       "title": {
-        "de": "Lebendiger Adventskalender bei der Kolpingsfamilie",
-        "en": "Living Advent calendar at Kolpingsfamilie"
+        "de": "Traum- und Duftreise im Saunaland",
+        "en": "Dream and fragrance journey in the sauna area"
       },
       "description": {
-        "de": "Die Kolpingsfamilie öffnet ihre Tür im Lebendigen Adventskalender von Schongau belebt e.V.",
-        "en": "Kolpingsfamilie opens its door in the living Advent calendar by Schongau belebt e.V."
+        "de": "Kurze Entspannungsreise mit Düften im Saunaland des Plantsch, montags und mittwochs.",
+        "en": "Short relaxation session with scents in the Plantsch sauna area, Mondays and Wednesdays."
       },
       "venue": {
-        "name": "Hl. Kreuz Kapelle",
+        "name": "Plantsch",
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-14",
+        "end_date": "2027-01-13",
+        "start_time": null,
+        "end_time": null,
+        "all_day": false,
+        "dates": [
+          "2026-12-14",
+          "2026-12-16",
+          "2026-12-28",
+          "2026-12-30",
+          "2027-01-11",
+          "2027-01-13"
+        ],
+        "opening_hours": [
+          {
+            "days": "mon,wed",
+            "from": "12:45",
+            "to": "13:00"
+          }
+        ]
+      },
+      "primary_tag": "family-kids",
+      "tags": [
+        "family-kids",
+        "sports"
+      ],
+      "status": "scheduled",
+      "kind": "routine",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.plantsch.de/service/veranstaltungen/",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-14-ballonzauber-mit-laura-schongau",
+      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
+      "title": {
+        "de": "Ballonzauber mit Laura",
+        "en": "Balloon Magic with Laura"
+      },
+      "description": {
+        "de": "Ballonkunst für Kinder auf dem Weihnachtszauber.",
+        "en": "Balloon art for children at the Weihnachtszauber."
+      },
+      "venue": {
+        "name": "Marienplatz",
         "place": "Schongau",
         "address": null
       },
       "schedule": {
         "start_date": "2026-12-14",
         "end_date": null,
-        "start_time": null,
+        "start_time": "16:30",
+        "end_time": "19:00",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "family-kids",
+      "tags": [
+        "family-kids",
+        "market-festival"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.schongauer-weihnachtszauber.com",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-14-kinderchor-auf-dem-weihnachtsmarkt-schongau",
+      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
+      "title": {
+        "de": "Weihnachtliche Geschichten mit Frau Funke und Schohu",
+        "en": "Christmas Stories with Frau Funke and Schohu"
+      },
+      "description": {
+        "de": "Weihnachtsgeschichten, musikalisch begleitet vom Kinderchor der Musikschule Pfaffenwinkel.",
+        "en": "Christmas stories with music by the children's choir of the Musikschule Pfaffenwinkel."
+      },
+      "venue": {
+        "name": "Marienplatz",
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-14",
+        "end_date": null,
+        "start_time": "17:00",
+        "end_time": "18:30",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "family-kids",
+      "tags": [
+        "family-kids",
+        "market-festival",
+        "concert"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://musikschule-pfaffenwinkel.de/termine/",
+          "primary": true,
+          "first_seen": "2026-12-01",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.schongauer-weihnachtszauber.com",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-01",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-14-lebendiger-adventskalender-hl-kreuz-kapelle-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Lebendiger Adventskalender: Türchen in der Heilig-Kreuz-Kapelle",
+        "en": "Living Advent Calendar: Door at Heilig-Kreuz Chapel"
+      },
+      "description": {
+        "de": "Die Kolpingsfamilie lädt zum Öffnen des Türchens des lebendigen Adventskalenders in der Heilig-Kreuz-Kapelle ein.",
+        "en": "The Kolpingsfamilie invites everyone to open a door of the living Advent calendar at the Heilig-Kreuz chapel."
+      },
+      "venue": {
+        "name": "Heilig-Kreuz-Kapelle",
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-14",
+        "end_date": null,
+        "start_time": "18:00",
         "end_time": null,
         "all_day": false,
         "dates": null,
@@ -5125,67 +3951,34 @@
           "url": "http://www.kolpingsfamilie-schongau.de/termine",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.pg-schongau.com/pfarrbrief/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.pg-schongau.com/wp-content/uploads/2026/12/50_So-37-dritter-Advent.pdf",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2026-12-14-kinderchor-auf-dem-weihnachtsmarkt-schongau",
-      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
-      "title": {
-        "de": "Kinderchor auf dem Weihnachtsmarkt",
-        "en": "Children's Choir at the Christmas Market"
-      },
-      "description": {
-        "de": "Kinderchor singt auf dem Schongauer Weihnachtsmarkt.",
-        "en": "Children's choir sings at the Schongau Christmas market."
-      },
-      "venue": {
-        "name": "Marienplatz",
-        "place": "Schongau",
-        "address": "Marienplatz, Schongau"
-      },
-      "schedule": {
-        "start_date": "2026-12-14",
-        "end_date": null,
-        "start_time": "17:00",
-        "end_time": "18:00",
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "concert",
-      "tags": [
-        "concert",
-        "family-kids",
-        "market-festival"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://musikschule-pfaffenwinkel.de/termine/",
-          "primary": true,
-          "first_seen": "2026-12-01",
-          "last_seen": "2026-12-07"
-        }
-      ],
-      "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-14-samira-und-dario-live-schongau",
       "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
         "de": "Samira und Dario",
-        "en": "Samira and Dario"
+        "en": "Samira und Dario"
       },
       "description": {
-        "de": "Musikalischer Auftritt von Samira und Dario.",
-        "en": "Musical performance by Samira and Dario."
+        "de": "Live-Auftritt auf dem Weihnachtszauber.",
+        "en": "Live act at the Weihnachtszauber."
       },
       "venue": {
         "name": "Marienplatz",
@@ -5203,7 +3996,8 @@
       },
       "primary_tag": "concert",
       "tags": [
-        "concert"
+        "concert",
+        "market-festival"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -5213,17 +4007,17 @@
           "url": "https://www.instagram.com/p/Df7k5ggET6u/",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-14-adventskonzert-des-welfen-gymnasiums-schongau",
@@ -5263,11 +4057,61 @@
           "url": "https://musikschule-pfaffenwinkel.de/termine/",
           "primary": true,
           "first_seen": "2026-12-01",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-15-adventsfeier-des-frauenbundes-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Adventsfeier des Frauenbundes Schongau",
+        "en": "Advent celebration of the Frauenbund Schongau"
+      },
+      "description": {
+        "de": "Adventsfeier mit dem Thema „Es fängt was Neues an“ für Mitglieder und Gäste im Jakob-Pfeiffer-Haus, für das leibliche Wohl ist gesorgt.",
+        "en": "Advent celebration on the theme \"Es fängt was Neues an\" for members and guests at the Jakob-Pfeiffer-Haus, with refreshments."
+      },
+      "venue": {
+        "name": "Jakob-Pfeiffer-Haus",
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-15",
+        "end_date": null,
+        "start_time": "14:00",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "party",
+      "tags": [
+        "party",
+        "religion"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.pg-schongau.com/pfarrbrief/",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.pg-schongau.com/wp-content/uploads/2026/12/50_So-37-dritter-Advent.pdf",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-15-chor-twardy-schongau",
@@ -5296,7 +4140,8 @@
       },
       "primary_tag": "concert",
       "tags": [
-        "concert"
+        "concert",
+        "market-festival"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -5306,11 +4151,11 @@
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-15-alphornblaeser-hohenfurch-schongau",
@@ -5339,7 +4184,8 @@
       },
       "primary_tag": "concert",
       "tags": [
-        "concert"
+        "concert",
+        "market-festival"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -5349,11 +4195,11 @@
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-15-singkreis-schongau",
@@ -5395,7 +4241,7 @@
           "url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8000205.html?popup=3",
@@ -5405,7 +4251,7 @@
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-16-begegnungscafe-der-pfarrei-altenstadt",
@@ -5438,7 +4284,7 @@
         "religion"
       ],
       "status": "scheduled",
-      "kind": "event",
+      "kind": "routine",
       "postponed_to": null,
       "sources": [
         {
@@ -5451,11 +4297,11 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/altenstadt/",
           "primary": true,
           "first_seen": "2026-11-30",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-30",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-16-jugendblaskapelle-lechrain-schongau",
@@ -5465,8 +4311,8 @@
         "en": "Jugendblaskapelle Lechrain"
       },
       "description": {
-        "de": "Auftritt der Jugendblaskapelle Lechrain.",
-        "en": "Performance by the youth brass band Lechrain."
+        "de": "Auftritt der Jugendblaskapelle auf dem Weihnachtszauber.",
+        "en": "Youth brass band at the Weihnachtszauber."
       },
       "venue": {
         "name": "Marienplatz",
@@ -5484,7 +4330,8 @@
       },
       "primary_tag": "concert",
       "tags": [
-        "concert"
+        "concert",
+        "market-festival"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -5494,11 +4341,11 @@
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-16-daemmerschoppen-des-soldaten-und-veteranenvereins-altenstadt",
@@ -5537,11 +4384,11 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/altenstadt/",
           "primary": true,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-17-gemeindenachmittag-im-advent-schongau",
@@ -5582,7 +4429,7 @@
           "url": "https://www.schongau-evangelisch.de/",
           "primary": true,
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.schongau-evangelisch.de/gemeindenachmittag-im-advent",
@@ -5592,18 +4439,18 @@
         }
       ],
       "first_seen": "2026-11-29",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-17-vorspielen-der-musikschule-schongau",
       "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
         "de": "Weihnachtsvorspiel der Musikschule Pfaffenwinkel",
-        "en": "Christmas Recital of the Music School"
+        "en": "Christmas Recital of the Musikschule Pfaffenwinkel"
       },
       "description": {
         "de": "Vorspiel der Musikschüler auf dem Weihnachtszauber.",
-        "en": "Recital by music school students at the Weihnachtszauber."
+        "en": "Music school pupils perform at the Weihnachtszauber."
       },
       "venue": {
         "name": "Marienplatz",
@@ -5622,8 +4469,8 @@
       "primary_tag": "concert",
       "tags": [
         "concert",
-        "family-kids",
-        "market-festival"
+        "market-festival",
+        "family-kids"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -5633,7 +4480,7 @@
           "url": "https://www.instagram.com/p/Df7k5ggET6u/",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://musikschule-pfaffenwinkel.de/termine/?page=2",
@@ -5645,17 +4492,17 @@
           "url": "https://musikschule-pfaffenwinkel.de/termine/",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-17-lange-tafel-der-kulturen-schongau",
@@ -5745,11 +4592,11 @@
           "url": "https://musikschule-pfaffenwinkel.de/termine/",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-17-rentenreform-kompakt-rente-realistisch-berechnen-schongau",
@@ -5795,10 +4642,16 @@
           "primary": false,
           "first_seen": "2026-12-07",
           "last_seen": "2026-12-07"
+        },
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-17-irische-weihnacht-besinnliches-und-schongau",
@@ -5838,7 +4691,7 @@
           "url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
           "primary": true,
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8330714.html?popup=3",
@@ -5850,7 +4703,7 @@
           "url": "https://www.schongau-evangelisch.de/",
           "primary": false,
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.schongau-evangelisch.de/kirchenkonzert-irische-weihnacht",
@@ -5866,7 +4719,7 @@
         }
       ],
       "first_seen": "2026-11-29",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-18-film-lieblingsmenschen-die-aussergewoehnliche-schongau",
@@ -5926,11 +4779,11 @@
           "url": "https://lagerhauskino.pfaffenwinkel.net",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-18-wochenmarkt-schongau",
@@ -5978,7 +4831,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/?suche&spezial=1",
           "primary": true,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-03"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
@@ -5988,7 +4841,7 @@
         }
       ],
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-18-kinderspielenachmittag-im-plantsch-schongau",
@@ -6049,11 +4902,99 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-18-blech17-schongau",
+      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
+      "title": {
+        "de": "Blech17",
+        "en": "Blech17"
+      },
+      "description": {
+        "de": "Blechbläser-Auftritt auf dem Weihnachtszauber.",
+        "en": "Brass performance at the Weihnachtszauber."
+      },
+      "venue": {
+        "name": "Marienplatz",
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-18",
+        "end_date": null,
+        "start_time": "16:00",
+        "end_time": "18:00",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "concert",
+      "tags": [
+        "concert",
+        "market-festival"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.schongauer-weihnachtszauber.com",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-18-flatout-schongau",
+      "parent_id": "2026-12-04-schongauer-weihnachtszauber",
+      "title": {
+        "de": "FlatOut",
+        "en": "FlatOut"
+      },
+      "description": {
+        "de": "Live-Auftritt auf dem Weihnachtszauber.",
+        "en": "Live act at the Weihnachtszauber."
+      },
+      "venue": {
+        "name": "Marienplatz",
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-18",
+        "end_date": null,
+        "start_time": "18:30",
+        "end_time": "21:30",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "concert",
+      "tags": [
+        "concert",
+        "market-festival"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.schongauer-weihnachtszauber.com",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-18-jugendtreff-peiting",
@@ -6095,7 +5036,7 @@
           "url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-03"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8117859.html?popup=3",
@@ -6111,7 +5052,7 @@
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-18-film-des-monats-herzogsaegmuehle",
@@ -6144,14 +5085,14 @@
         "religion"
       ],
       "status": "scheduled",
-      "kind": "event",
+      "kind": "routine",
       "postponed_to": null,
       "sources": [
         {
           "url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.evangelische-termine.de/veranstaltung_im_detail7913571.html?popup=3",
@@ -6161,7 +5102,7 @@
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-18-spitz-auf-knopf-schongau",
@@ -6200,17 +5141,17 @@
           "url": "https://brauhaus-schongau.de/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://brauhaus-schongau.de/wp-content/uploads/2026/09/Broschuere-2026-27-end-neu13.jpg",
           "primary": false,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-18-zoom-online-whisky-tasting-age-matters-peiting",
@@ -6249,22 +5190,22 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-19",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-19-seniorennachmittag-am-weihnachtszauber-schongau",
       "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
-        "de": "Seniorennachmittag beim Schongauer Weihnachtszauber",
-        "en": "Senior afternoon at the Schongau Weihnachtszauber"
+        "de": "Seniorennachmittag",
+        "en": "Seniors' Afternoon"
       },
       "description": {
-        "de": "Seniorennachmittag auf dem Weihnachtszauber am Marienplatz.",
-        "en": "Senior afternoon at the Christmas market on Marienplatz."
+        "de": "Seniorennachmittag auf dem Weihnachtszauber.",
+        "en": "Seniors' afternoon at the Weihnachtszauber."
       },
       "venue": {
         "name": "Marienplatz",
@@ -6293,11 +5234,11 @@
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": true,
           "first_seen": "2026-11-11",
-          "last_seen": "2026-12-03"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-11",
-      "last_verified": "2026-12-03"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-19-im-reich-der-wildtiere-spuren-lesen-und-peiting",
@@ -6361,17 +5302,72 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
           "primary": false,
           "first_seen": "2026-11-30",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
           "primary": false,
           "first_seen": "2026-11-30",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-19-8-monate-unterwegs-mit-dem-campingbus-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "8 Monate unterwegs mit dem Campingbus – Reisefilmvortrag",
+        "en": "8 Months on the Road with a Camper Van – Travel Film Talk"
+      },
+      "description": {
+        "de": "Reisefilmvortrag über acht Monate mit dem Campingbus durch Armenien, Georgien und die Türkei bis zurück nach Peiting.",
+        "en": "Travel film talk about eight months in a camper van through Armenia, Georgia and Turkey and back to Peiting."
+      },
+      "venue": {
+        "name": "Katholisches Jugendheim",
+        "place": "Peiting",
+        "address": "Pfarrweg 2, 86971 Peiting"
+      },
+      "schedule": {
+        "start_date": "2026-12-19",
+        "end_date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "talk-workshop",
+      "tags": [
+        "talk-workshop"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/8-monate-unterwegs-mit-dem-campingbus-reisefilmvortrag-ec233c3ce057d8521029e1c7a28b02b55.html",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-19-blech17-schongau",
@@ -6420,12 +5416,12 @@
       "id": "2026-12-19-flatout-live-schongau",
       "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
-        "de": "FlatOut",
-        "en": "FlatOut"
+        "de": "FlatOut live",
+        "en": "FlatOut live"
       },
       "description": {
-        "de": "Musikalischer Auftritt der Band FlatOut.",
-        "en": "Musical performance by FlatOut."
+        "de": "Live-Auftritt der Band FlatOut.",
+        "en": "Live performance by the band FlatOut."
       },
       "venue": {
         "name": "Marienplatz",
@@ -6453,7 +5449,7 @@
           "url": "https://www.instagram.com/p/Df7k5ggET6u/",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.schongauer-weihnachtszauber.com",
@@ -6463,7 +5459,63 @@
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-19-musik-zum-tagesausklang-unbekannt-unterschaetzt-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Musik zum Tagesausklang: Unbekannt – Unterschätzt – Unerhört",
+        "en": "Evening Music: Unknown – Underrated – Unheard"
+      },
+      "description": {
+        "de": "Juliane Aschenbrenner (Flöte) und Andreas Wiesmann (Orgel, Klavier) spielen Werke von Komponistinnen. Eintritt frei, Spenden für die Kirchenmusik.",
+        "en": "Flute and organ/piano recital of works by women composers, with Juliane Aschenbrenner and Andreas Wiesmann. Free entry, donations for church music."
+      },
+      "venue": {
+        "name": "Pfarrkirche Verklärung Christi",
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-19",
+        "end_date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "concert",
+      "tags": [
+        "concert",
+        "religion"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.pg-schongau.com/",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.pg-schongau.com/pfarrbrief/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.pg-schongau.com/wp-content/uploads/2026/12/50_So-37-dritter-Advent.pdf",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-19-let-it-swing-das-weihnachtskonzert-der-sog-bigband-schongau",
@@ -6557,11 +5609,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-19-1-loewen-dart-ranking-turnier-schongau",
@@ -6600,11 +5652,11 @@
           "url": "https://www.instagram.com/p/DgTFPuqlJvP/",
           "primary": true,
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-29",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-19-reaktor-vorgluehen-mit-dj-veiti-schongau",
@@ -6643,23 +5695,23 @@
           "url": "https://www.instagram.com/p/DgdUg3SqkM-/",
           "primary": true,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.reaktor-sog.de/",
           "primary": false,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://www.reaktor-sog.de/wp-content/uploads/2026/12/21256.png",
           "primary": false,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-20-ein-weihnachtsoratorium-festlich-barocke-schongau",
@@ -6730,17 +5782,17 @@
           "url": "https://www.bayregio-wm.de/veranstaltungen/",
           "primary": false,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.wieskonzerte.de",
           "primary": false,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-20-weihnachtsfreude-familienzauber-kreativmarkt-fuer-schongau",
@@ -6793,34 +5845,34 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/?suche&spezial=1",
           "primary": false,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-03"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.schongau-evangelisch.de/",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.schongau-evangelisch.de/adventsandacht-und-kreativmarkt-fuer-familien",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-24",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-20-maennerchor-schlossberger-trachtenverein-und-schongau",
       "parent_id": "2026-12-04-schongauer-weihnachtszauber",
       "title": {
-        "de": "Männerchor Schlossbergler mit Bläsergruppe der Stadtkapelle",
-        "en": "Men's Choir Schlossbergler with Town Band Brass Group"
+        "de": "Männerchor Schlossbergler mit Bläsergruppe der Stadtkapelle Schongau",
+        "en": "Men's Choir Schlossbergler with Stadtkapelle Brass Group"
       },
       "description": {
-        "de": "Männerchor des Trachtenvereins mit der Bläsergruppe der Stadtkapelle Schongau.",
-        "en": "Men's choir of the Trachtenverein with the Stadtkapelle brass group."
+        "de": "Männerchor des Trachtenvereins und Bläsergruppe auf dem Weihnachtszauber.",
+        "en": "Men's choir of the Trachtenverein and brass group at the Weihnachtszauber."
       },
       "venue": {
         "name": "Marienplatz",
@@ -6838,7 +5890,8 @@
       },
       "primary_tag": "concert",
       "tags": [
-        "concert"
+        "concert",
+        "market-festival"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -6848,17 +5901,17 @@
           "url": "https://www.instagram.com/p/Df7k5ggET6u/",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-20-steve-bohem-schongau",
@@ -6868,8 +5921,8 @@
         "en": "Steve Bohem"
       },
       "description": {
-        "de": "Musikalischer Auftritt von Steve Bohem.",
-        "en": "Musical performance by Steve Bohem."
+        "de": "Live-Auftritt auf dem Weihnachtszauber.",
+        "en": "Live act at the Weihnachtszauber."
       },
       "venue": {
         "name": "Marienplatz",
@@ -6887,7 +5940,8 @@
       },
       "primary_tag": "concert",
       "tags": [
-        "concert"
+        "concert",
+        "market-festival"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -6897,11 +5951,11 @@
           "url": "https://www.schongauer-weihnachtszauber.com",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-20-ea-schongau-esc-geretsried",
@@ -6940,11 +5994,11 @@
           "url": "https://www.schongau-mammuts.de/hockey-round/bayernliga-2021-22/",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-20-heimspiel-ec-peiting-selber-woelfe",
@@ -6983,7 +6037,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/heimspiel-ec-peiting-selber-woelfe-eb6767eb60564d76de55bd9120b2b1362.html",
@@ -6995,13 +6049,13 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
           "primary": false,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
           "primary": false,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=36",
@@ -7037,11 +6091,11 @@
           "url": "https://www.instagram.com/p/Dgme_KGgQb4/",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-20-weihnachtskonzert-der-knappschafts-und-peiting",
@@ -7083,7 +6137,7 @@
           "url": "https://www.knappschaftskapelle.de",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24",
@@ -7113,23 +6167,23 @@
           "url": "https://www.instagram.com/p/DgQF8ZzIJVd/",
           "primary": false,
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
           "primary": false,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
           "primary": false,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-21-junge-kuenstler-in-concert-peiting",
@@ -7169,10 +6223,16 @@
           "primary": true,
           "first_seen": "2026-12-01",
           "last_seen": "2026-12-01"
+        },
+        {
+          "url": "https://musikschule-pfaffenwinkel.de/termine/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-22-junge-kuenstler-in-concert-schongau",
@@ -7212,10 +6272,16 @@
           "primary": true,
           "first_seen": "2026-12-01",
           "last_seen": "2026-12-01"
+        },
+        {
+          "url": "https://musikschule-pfaffenwinkel.de/termine/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-22-singkreis-schongau",
@@ -7257,7 +6323,7 @@
           "url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8000206.html?popup=3",
@@ -7267,7 +6333,7 @@
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-23-oekumenisches-bibelgespraech-peiting",
@@ -7309,7 +6375,7 @@
           "url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8090285.html?popup=3",
@@ -7319,7 +6385,7 @@
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-24-nachtschwaermer-schwabniederhofen-gluehweinverkauf",
@@ -7358,7 +6424,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/altenstadt/",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://veranstaltungen.pfaffen-winkel.de/altenstadt/nachtschwaermer-schwabniederhofen-gluehweinverkauf-in-schwabniederhofen-ef8ba56c197bb65d95d548e12bdec6593.html",
@@ -7368,7 +6434,7 @@
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-24-weihnachtliche-weisen-unterm-christbaum-mit-altenstadt",
@@ -7408,7 +6474,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/altenstadt/",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://veranstaltungen.pfaffen-winkel.de/altenstadt/landjugend-und-blaskapelle-weihnachtliche-weisen-unterm-christbaum-mit-gluehweinverkauf-nach-der-christmette-ca-mitternacht-ef75092501432036637d002a97e748930.html",
@@ -7418,7 +6484,56 @@
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-24-weisswurstfruehschoppen-des-soldaten-und-altenstadt",
+      "parent_id": null,
+      "title": {
+        "de": "Weißwurstfrühschoppen des Soldaten- und Veteranenvereins",
+        "en": "Weisswurst Brunch of the Soldiers' and Veterans' Association"
+      },
+      "description": {
+        "de": "Weißwurstfrühschoppen des Soldaten- und Veteranenvereins Altenstadt im Bistro Lions.",
+        "en": "Traditional Weisswurst brunch hosted by the Altenstadt soldiers' and veterans' association at Bistro Lions."
+      },
+      "venue": {
+        "name": "Bistro Lions",
+        "place": "Altenstadt",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-24",
+        "end_date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "food-drink",
+      "tags": [
+        "food-drink"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://veranstaltungen.pfaffen-winkel.de/altenstadt/",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "http://veranstaltungen.pfaffen-winkel.de/altenstadt/soldaten-und-veteranenverein-altenstadt-weisswurstfruehschoppen-e6e6e676e4de60bd9b5eda54af29e6fef.html",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-24-lebendiger-adventskalender-trompetenquartett-schongau",
@@ -7458,10 +6573,66 @@
           "primary": true,
           "first_seen": "2026-12-01",
           "last_seen": "2026-12-01"
+        },
+        {
+          "url": "https://musikschule-pfaffenwinkel.de/termine/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-24-oekumenischer-weihnachtsweg-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Ökumenischer Weihnachtsweg",
+        "en": "Ecumenical Christmas walk"
+      },
+      "description": {
+        "de": "Die Weihnachtsgeschichte im Gehen erleben, Start am Rathaus Peiting.",
+        "en": "Experience the Christmas story on a walk, starting at the Peiting town hall."
+      },
+      "venue": {
+        "name": "Rathaus Peiting",
+        "place": "Peiting",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-24",
+        "end_date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "religion",
+      "tags": [
+        "religion",
+        "outdoor"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.evangelische-termine.de/veranstaltung_im_detail7311240.html?popup=3",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-25-film-schoene-seelen-schongau",
@@ -7517,11 +6688,11 @@
           "url": "https://lagerhauskino.pfaffenwinkel.net",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-25-1-und-2-weihnachtsfeiertag-im-brauhaus-schongau",
@@ -7563,17 +6734,17 @@
           "url": "https://brauhaus-schongau.de/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://brauhaus-schongau.de/wp-content/uploads/2026/09/Broschuere-2026-27-end-neu14-1.jpg",
           "primary": false,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-25-welcome-home-christmas-party-2026-schongau",
@@ -7618,11 +6789,11 @@
           "url": "https://allevents.in/schongau/all",
           "primary": false,
           "first_seen": "2026-11-26",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-26-waldweihnacht-schongau",
@@ -7663,11 +6834,11 @@
           "url": "http://www.kolpingsfamilie-schongau.de/termine",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-26-heimspiel-ec-peiting-esv-kaufbeuren",
@@ -7706,7 +6877,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/heimspiel-ec-peiting-esvkaufbeuren-e1636aea46eaaea5603075d322e16fa29.html",
@@ -7748,23 +6919,23 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?suche&spezial=1",
           "primary": false,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-03"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
           "primary": false,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-03"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.instagram.com/p/Dgme_KGgQb4/",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-26-christmas-party-vollmond-saunanacht-schongau",
@@ -7804,11 +6975,11 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-12",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-12",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-26-die-grosse-queen-party-schongau",
@@ -7850,7 +7021,7 @@
           "url": "https://www.reaktor-sog.de/",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://www.reaktor-sog.de/wp-content/uploads/2026/10/Queen-Party-2026.jpg",
@@ -7868,11 +7039,11 @@
           "url": "http://www.reaktor-sog.de/wp-content/uploads/2026/12/13656.jpg",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-26-fkk-badenacht-mit-lampion-schwimmen-schongau",
@@ -7911,7 +7082,7 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.plantsch.de/veranstaltungen/26-12-fkk-badenacht-mit-lampion-schwimmen/",
@@ -7921,7 +7092,7 @@
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-27-ea-schongau-ehc-koenigsbrunn",
@@ -7960,11 +7131,11 @@
           "url": "https://www.schongau-mammuts.de/hockey-round/bayernliga-2021-22/",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-29-frauenwanderung-schongau",
@@ -8004,11 +7175,11 @@
           "url": "http://www.kolpingsfamilie-schongau.de/termine",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-30-heimspiel-ec-peiting-ehf-passau-black-hawks",
@@ -8059,7 +7230,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24",
           "primary": false,
           "first_seen": "2026-11-16",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
@@ -8077,17 +7248,62 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?suche&spezial=1",
           "primary": false,
           "first_seen": "2026-11-30",
-          "last_seen": "2026-12-03"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
           "primary": false,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-03"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-31-wochenmarkt-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Wochenmarkt Schongau",
+        "en": "Schongau Weekly Market"
+      },
+      "description": {
+        "de": "Wochenmarkt auf dem Marienplatz; da der Freitag (1. Januar) ein Feiertag ist, findet er am Donnerstag davor statt.",
+        "en": "Weekly market on Marienplatz; because Friday 1 January is a holiday, it is held on the Thursday before."
+      },
+      "venue": {
+        "name": "Marienplatz",
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-31",
+        "end_date": "2026-12-31",
+        "start_time": "07:30",
+        "end_time": "13:00",
+        "all_day": false,
+        "dates": [
+          "2026-12-31"
+        ],
+        "opening_hours": null
+      },
+      "primary_tag": "market-festival",
+      "tags": [
+        "market-festival"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.schongau.de/de/Schongau-erleben/Wochenmarkt",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-31-neujahrsanblasen-blaskapelle-hohenfurch",
@@ -8127,11 +7343,11 @@
           "url": "https://www.blaskapelle-hohenfurch.de/termine",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-31-silvester-party-fuer-familien-mit-kindern-altenstadt",
@@ -8172,7 +7388,7 @@
           "url": "https://www.pg-schongau.com/pfarrbrief/",
           "primary": true,
           "first_seen": "2026-11-19",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.pg-schongau.com/wp-content/uploads/2026/11/48_So-Christkoenig.pdf",
@@ -8190,11 +7406,56 @@
           "url": "https://www.pg-schongau.com/wp-content/uploads/2026/12/49_So-36-zweiter-Advent.pdf",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2026-12-31-silvesterparty-fuer-familien-mit-kindern-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Silvesterparty für Familien mit Kindern",
+        "en": "New Year's Eve Party for Families with Children"
+      },
+      "description": {
+        "de": "Silvesterparty der Kolpingsfamilie für Familien mit Kindern; weitere Infos folgen.",
+        "en": "Kolping family New Year's Eve party for families with children; details to follow."
+      },
+      "venue": {
+        "name": null,
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2026-12-31",
+        "end_date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "party",
+      "tags": [
+        "party",
+        "family-kids",
+        "religion"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "http://www.kolpingsfamilie-schongau.de/termine",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2026-12-31-silvester-im-gasthof-janser-schongau",
@@ -8279,23 +7540,23 @@
           "url": "https://brauhaus-schongau.de/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://brauhaus-schongau.de/wp-content/uploads/2026/09/Broschuere-2026-27-end-neu14-1.jpg",
           "primary": false,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://brauhaus-schongau.de/wp-content/uploads/2026/09/Broschuere-2026-27-end-neu8.jpg",
           "primary": false,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-02-skikurs-hohenfurch",
@@ -8337,11 +7598,11 @@
           "url": "https://www.svhohenfurch.de/sportverein",
           "primary": true,
           "first_seen": "2026-11-19",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-02-fundsachen-flohmarkt-schongau",
@@ -8380,7 +7641,7 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.plantsch.de/veranstaltungen/2-januar-fundsachen-flohmarkt/",
@@ -8390,7 +7651,7 @@
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-02-oeffentliches-meerjungfrauen-schwimmen-schongau",
@@ -8436,11 +7697,11 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-03-ea-schongau-esc-kempten",
@@ -8479,11 +7740,11 @@
           "url": "https://www.schongau-mammuts.de/hockey-round/bayernliga-2021-22/",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-04-eine-zauber-hafte-nacht-rauhnaechte-im-stadtmuseum-schongau",
@@ -8523,11 +7784,11 @@
           "url": "https://www.schongau.de/de/Schongau-erleben/Schongau-entdecken/Stadt-und-Erlebnisfuehrungen/Museumsfuehrungen",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-05-christbaumversteigerung-der-feuerwehr-peiting",
@@ -8566,11 +7827,11 @@
           "url": "https://feuerwehr-peiting.de/termine/",
           "primary": true,
           "first_seen": "2026-11-16",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-16",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-06-baeume-im-winter-gehoelze-auch-ohne-blaetter-peiting",
@@ -8628,7 +7889,7 @@
           "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting",
           "primary": false,
           "first_seen": "2026-11-26",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting/vhs/vhs-peiting/v/vb109-202/f/1",
@@ -8640,11 +7901,11 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12",
           "primary": false,
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-08-ea-schongau-vfe-ulm-neu-ulm",
@@ -8683,11 +7944,11 @@
           "url": "https://www.schongau-mammuts.de/hockey-round/bayernliga-2021-22/",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-09-barrel-selection-whisky-tasting-peiting",
@@ -8726,11 +7987,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-11-kinder-schwimmkurs-mo-mi-14-00-schongau",
@@ -8776,11 +8037,11 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-26",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-26",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-12-einfuehrungskurs-fuer-ehrenamtliche-betreuung-und-peiting",
@@ -8821,7 +8082,7 @@
           "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting",
           "primary": true,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting/vhs/vhs-peiting/v/vb102-600/f/1",
@@ -8831,7 +8092,7 @@
         }
       ],
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-13-sanftes-yoga-auf-stuhl-matte-peiting",
@@ -8873,7 +8134,7 @@
           "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting",
           "primary": true,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting/vhs/vhs-peiting/v/vb301-207/f/1",
@@ -8883,7 +8144,7 @@
         }
       ],
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-13-zaubernde-aquarelle-magische-landschaften-in-schongau",
@@ -8930,10 +8191,16 @@
           "primary": false,
           "first_seen": "2026-12-07",
           "last_seen": "2026-12-07"
+        },
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-14-gefuehrte-kinder-sauna-schongau",
@@ -8969,18 +8236,18 @@
         "family-kids"
       ],
       "status": "scheduled",
-      "kind": "routine",
+      "kind": "event",
       "postponed_to": null,
       "sources": [
         {
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-14-arbeitskreis-fuchstalbahn-oeffentliches-treffen-hohenfurch",
@@ -9019,11 +8286,60 @@
           "url": "https://www.uip-online.de",
           "primary": true,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2027-01-14-das-andere-aethiopien-entdeckertour-vom-omo-tal-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Das «andere» Äthiopien – Entdeckertour vom Omo-Tal zum Erta Ale",
+        "en": "The \"other\" Ethiopia – discovery tour from the Omo Valley to Erta Ale"
+      },
+      "description": {
+        "de": "vhs-Vortrag über eine Entdeckertour durch Äthiopien.",
+        "en": "vhs talk about a discovery tour through Ethiopia."
+      },
+      "venue": {
+        "name": null,
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2027-01-14",
+        "end_date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "talk-workshop",
+      "tags": [
+        "talk-workshop"
+      ],
+      "status": "scheduled",
+      "kind": "course",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/vd109-102/f/1",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-15-wintergrillkurs-fire-ice-peiting",
@@ -9065,7 +8381,7 @@
           "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting",
           "primary": true,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting/vhs/vhs-peiting/v/vb305-314/f/1",
@@ -9075,7 +8391,7 @@
         }
       ],
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-15-ea-schongau-esv-buchloe",
@@ -9114,11 +8430,11 @@
           "url": "https://www.schongau-mammuts.de/hockey-round/bayernliga-2021-22/",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-16-zoom-tasting-peiting",
@@ -9157,11 +8473,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-19",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-23-whisky-dinner-peiting",
@@ -9200,11 +8516,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-23-faschingsball-der-kolpingsfamilie-schongau",
@@ -9244,11 +8560,11 @@
           "url": "http://www.kolpingsfamilie-schongau.de/termine",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-23-disney-night-vollmond-saunanacht-schongau",
@@ -9287,7 +8603,7 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.plantsch.de/veranstaltungen/23-1-disney-night-vollmond-saunanacht-mit-langer-oeffnungszeit-bis-23-uhr/",
@@ -9297,7 +8613,7 @@
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-23-fkk-badenacht-mit-lampion-schwimmen-schongau",
@@ -9336,7 +8652,7 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.plantsch.de/veranstaltungen/23-1-fkk-badenacht-mit-lampion-schwimmen/",
@@ -9346,7 +8662,7 @@
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-25-schafkopf-spieleabend-schongau",
@@ -9373,10 +8689,10 @@
         "dates": null,
         "opening_hours": null
       },
-      "primary_tag": "party",
+      "primary_tag": "religion",
       "tags": [
-        "party",
-        "religion"
+        "religion",
+        "party"
       ],
       "status": "scheduled",
       "kind": "routine",
@@ -9386,11 +8702,11 @@
           "url": "http://www.kolpingsfamilie-schongau.de/termine",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-29-kinderfasching-hohenfurch",
@@ -9430,11 +8746,11 @@
           "url": "https://www.svhohenfurch.de/sportverein",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-29-italienisch-fuer-urlauber-wochenendkurs-mit-peiting",
@@ -9473,7 +8789,7 @@
           "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting/vhs/vhs-peiting/v/vb409-106/f/1",
@@ -9483,7 +8799,7 @@
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-30-ball-der-vereine-hohenfurch",
@@ -9522,11 +8838,11 @@
           "url": "https://www.svhohenfurch.de/sportverein",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-01-30-r-auszeit-morgenrunde-im-forchetwald",
@@ -9707,7 +9023,7 @@
           "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting/vhs/vhs-peiting/v/vb109-203/f/1",
@@ -9717,7 +9033,7 @@
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-02-05-wintergrillkurs-fire-ice-peiting",
@@ -9757,7 +9073,7 @@
           "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting/vhs/vhs-peiting/v/vb305-316/f/1",
@@ -9767,7 +9083,7 @@
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-02-08-uip-treffen-peiting",
@@ -9806,11 +9122,111 @@
           "url": "https://www.uip-online.de",
           "primary": true,
           "first_seen": "2026-12-03",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-03",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2027-02-10-beazaubernde-aquarelle-lustige-elefanten-und-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "BeaZaubernde Aquarelle – Lustige Elefanten und kleine Mäuse",
+        "en": "BeaZaubernde watercolours – funny elephants and little mice"
+      },
+      "description": {
+        "de": "vhs-Aquarellkurs mit Elefanten und kleinen Mäusen als Motiven.",
+        "en": "vhs watercolour course with elephants and little mice as motifs."
+      },
+      "venue": {
+        "name": null,
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2027-02-10",
+        "end_date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "art-culture",
+      "tags": [
+        "art-culture",
+        "talk-workshop"
+      ],
+      "status": "scheduled",
+      "kind": "course",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/vd207-204/f/1",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2027-02-12-wintergrillkurs-fire-ice-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Wintergrillkurs: \"Fire & Ice\"",
+        "en": "Winter Grilling Course: \"Fire & Ice\""
+      },
+      "description": {
+        "de": "vhs-Grillkurs im Winter.",
+        "en": "Adult education winter grilling course."
+      },
+      "venue": {
+        "name": "vhs Peiting",
+        "place": "Peiting",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2027-02-12",
+        "end_date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "food-drink",
+      "tags": [
+        "food-drink",
+        "talk-workshop"
+      ],
+      "status": "scheduled",
+      "kind": "course",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting/vhs/vhs-peiting/v/vb305-317/f/1",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-02-12-zoom-tasting-peiting",
@@ -9849,11 +9265,60 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-19",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2027-02-17-vorstandsmitglieder-dringend-gesucht-impulse-und-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Vorstandsmitglieder dringend gesucht! Impulse und Lösungen für die Zukunft Ihres Vereins",
+        "en": "Board members urgently wanted! Ideas and solutions for your club's future"
+      },
+      "description": {
+        "de": "vhs-Veranstaltung mit Impulsen zur Vorstandssuche in Vereinen.",
+        "en": "vhs session with ideas on finding board members for clubs."
+      },
+      "venue": {
+        "name": null,
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2027-02-17",
+        "end_date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "talk-workshop",
+      "tags": [
+        "talk-workshop"
+      ],
+      "status": "scheduled",
+      "kind": "course",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+          "primary": true,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/vd102-600/f/1",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-02-17-elternkurs-kess-erziehen-schongau",
@@ -9894,11 +9359,11 @@
           "url": "http://www.kolpingsfamilie-schongau.de/termine",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-02-19-brothers-in-malt-whisky-tasting-peiting",
@@ -9937,11 +9402,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-02-20-90er-fete-vollmond-saunanacht-schongau",
@@ -9980,7 +9445,7 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.plantsch.de/veranstaltungen/20-2-90er-fete-vollmond-saunanacht-mit-langer-oeffnungszeit-bis-23-uhr/",
@@ -9990,7 +9455,7 @@
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-02-20-fkk-badenacht-mit-lampion-schwimmen-schongau",
@@ -10029,7 +9494,7 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.plantsch.de/veranstaltungen/20-2-fkk-badenacht-mit-lampion-schwimmen/",
@@ -10039,7 +9504,7 @@
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-02-20-xaver-lotto-7-aus-49-peiting",
@@ -10079,11 +9544,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-02-22-atempause-mal-wieder-richtig-luft-holen-schongau",
@@ -10123,11 +9588,11 @@
           "url": "http://www.kolpingsfamilie-schongau.de/termine",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-02-28-konzert-in-der-passion-altenstadt",
@@ -10166,72 +9631,11 @@
           "url": "https://www.wieskonzerte.de",
           "primary": true,
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-29",
-      "last_verified": "2026-12-07"
-    },
-    {
-      "id": "2027-03-12-ton-steine-scherben-feat-birte-volta-keine-macht-schongau",
-      "parent_id": null,
-      "title": {
-        "de": "Ton Steine Scherben: Keine Macht für Niemand",
-        "en": "Ton Steine Scherben: Keine Macht für Niemand"
-      },
-      "description": {
-        "de": "Konzert mit Kai & Funky von Ton Steine Scherben feat. Birte Volta. Vorverkauf ab Dezember.",
-        "en": "Concert with Kai & Funky of Ton Steine Scherben feat. Birte Volta. Advance sales from December."
-      },
-      "venue": {
-        "name": "Reaktor",
-        "place": "Schongau",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2027-03-12",
-        "end_date": null,
-        "start_time": null,
-        "end_time": null,
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "concert",
-      "tags": [
-        "concert"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.reaktor-sog.de/",
-          "primary": true,
-          "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
-        },
-        {
-          "url": "https://www.reaktor-sog.de/wp-content/uploads/2026/09/Ton-Steine-Scherben.jpg",
-          "primary": false,
-          "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
-        },
-        {
-          "url": "https://www.instagram.com/p/DgFq1W9IyLJ/",
-          "primary": false,
-          "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
-        },
-        {
-          "url": "https://allevents.in/schongau/all",
-          "primary": false,
-          "first_seen": "2026-11-26",
-          "last_seen": "2026-12-07"
-        }
-      ],
-      "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-03-12-sing-mit-schongau",
@@ -10271,11 +9675,84 @@
           "url": "http://www.kolpingsfamilie-schongau.de/termine",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
+    },
+    {
+      "id": "2027-03-12-ton-steine-scherben-feat-birte-volta-keine-macht-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Ton Steine Scherben – Keine Macht für Niemand",
+        "en": "Ton Steine Scherben – Keine Macht für Niemand"
+      },
+      "description": {
+        "de": "Konzert von Kai & Funky von Ton Steine Scherben mit Birte Volta im Reaktor Schongau.",
+        "en": "Concert by Kai & Funky of Ton Steine Scherben feat. Birte Volta at the Reaktor in Schongau."
+      },
+      "venue": {
+        "name": "Reaktor",
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2027-03-12",
+        "end_date": null,
+        "start_time": "20:00",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "concert",
+      "tags": [
+        "concert"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.reaktor-sog.de/",
+          "primary": true,
+          "first_seen": "2026-11-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.reaktor-sog.de/wp-content/uploads/2026/09/Ton-Steine-Scherben.jpg",
+          "primary": false,
+          "first_seen": "2026-11-10",
+          "last_seen": "2026-12-07"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgFq1W9IyLJ/",
+          "primary": false,
+          "first_seen": "2026-11-23",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://allevents.in/schongau/all",
+          "primary": false,
+          "first_seen": "2026-11-26",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.reaktor-sog.de/wp-content/uploads/2026/12/21840.png",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgpujCwIINy/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        }
+      ],
+      "first_seen": "2026-11-10",
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-03-12-zoom-tasting-peiting",
@@ -10314,11 +9791,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-19",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-03-13-the-last-drop-peiting",
@@ -10357,11 +9834,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-03-16-gedaechtnistraining-mit-senioren-schongau",
@@ -10402,11 +9879,11 @@
           "url": "http://www.kolpingsfamilie-schongau.de/termine",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-03-20-kraeuterzauber-vollmond-saunanacht-schongau",
@@ -10445,7 +9922,7 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.plantsch.de/veranstaltungen/20-3-kraeuterzauber-vollmond-saunanacht-mit-langer-oeffnungszeit-bis-23-uhr/",
@@ -10455,7 +9932,7 @@
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-03-20-fkk-badenacht-mit-lampion-schwimmen-schongau",
@@ -10494,7 +9971,7 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.plantsch.de/veranstaltungen/20-3-fkk-badenacht-mit-lampion-schwimmen/",
@@ -10504,7 +9981,7 @@
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-03-20-the-tasteful-8-whisky-tasting-peiting",
@@ -10543,11 +10020,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-03-27-flohmarkt-schongau-festplatz",
@@ -10591,7 +10068,7 @@
           "url": "https://krencky24.de/troedelmarkt-flohmarkt_plzgebiet_869.html",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "http://veranstaltungen.erlebe.bayern/schongau/flohmarkt-in-schongau-am-festplatz-fuer-jedermann-e3b88ae3c280189c8903df30a02cadb5c.html",
@@ -10633,7 +10110,7 @@
           "url": "https://meine-flohmarkt-termine.de/ort/schongau",
           "primary": false,
           "first_seen": "2026-11-12",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://meine-flohmarkt-termine.de/de/plz-gebiet/869",
@@ -10643,7 +10120,7 @@
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-04-03-fruehlingsfest-im-xaver-peiting",
@@ -10683,11 +10160,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-04-10-zoom-tasting-peiting",
@@ -10726,11 +10203,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-19",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-04-11-tag-der-offenen-tuer-feuerwehr-schongau",
@@ -10832,7 +10309,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24",
           "primary": false,
           "first_seen": "2026-11-16",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.eventfinder.de/peiting/veranstaltungen/",
@@ -10856,7 +10333,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?suche&spezial=1",
           "primary": false,
           "first_seen": "2026-11-30",
-          "last_seen": "2026-12-03"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12",
@@ -10869,10 +10346,16 @@
           "primary": false,
           "first_seen": "2026-12-07",
           "last_seen": "2026-12-07"
+        },
+        {
+          "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-04-17-wertungsspiele-des-mon-bezirk-oberland-schongau",
@@ -10955,7 +10438,7 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.plantsch.de/veranstaltungen/17-4-krimi-sauna-vollmond-saunanacht-mit-langer-oeffnungszeit-bis-23-uhr/",
@@ -10965,7 +10448,7 @@
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-04-17-fkk-badenacht-mit-lampion-schwimmen-schongau",
@@ -11004,7 +10487,7 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.plantsch.de/veranstaltungen/17-4-fkk-badenacht-mit-lampion-schwimmen/",
@@ -11014,7 +10497,7 @@
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-04-18-eroeffnungskonzert-schongau",
@@ -11053,11 +10536,11 @@
           "url": "https://www.wieskonzerte.de",
           "primary": true,
           "first_seen": "2026-11-29",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-29",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-04-23-14-lange-museumsnacht-im-kloesterle-peiting",
@@ -11108,7 +10591,7 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24",
           "primary": false,
           "first_seen": "2026-11-16",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
@@ -11126,17 +10609,23 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?suche&spezial=1",
           "primary": false,
           "first_seen": "2026-11-30",
-          "last_seen": "2026-12-03"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12",
           "primary": false,
           "first_seen": "2026-12-03",
           "last_seen": "2026-12-03"
+        },
+        {
+          "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-04-24-8-kampf-aktivlauf-hohenfurch",
@@ -11175,11 +10664,11 @@
           "url": "https://www.svhohenfurch.de/sportverein",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-04-24-fundsachen-flohmarkt-schongau",
@@ -11218,7 +10707,7 @@
           "url": "https://www.plantsch.de/service/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://www.plantsch.de/veranstaltungen/24-april-fundsachen-flohmarkt/",
@@ -11228,7 +10717,7 @@
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-04-24-tom-basti-zwoaschneidig-peiting",
@@ -11312,11 +10801,11 @@
           "url": "http://www.kolpingsfamilie-schongau.de/termine",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-05-01-sporttag-der-vielfalt-herzogsaegmuehle",
@@ -11356,11 +10845,11 @@
           "url": "https://www.herzogsaegmuehle.de/erleben/veranstaltungen",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-05-08-2-tages-flohmarkt-in-peiting-herzogsaegmuehle",
@@ -11414,7 +10903,7 @@
           "url": "https://krencky24.de/troedelmarkt-flohmarkt_plzgebiet_869.html",
           "primary": false,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://krencky24.de/troedelmarkt-flohmarkt_08-05-2027_herzogsaegmuehle_23872841.html",
@@ -11438,11 +10927,11 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12",
           "primary": false,
           "first_seen": "2026-11-30",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-05-08-laphroaig-tasting-mit-marc-armin-giesler-peiting",
@@ -11481,11 +10970,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-05-15-altstadtflohmarkt-in-schongau",
@@ -11524,7 +11013,7 @@
           "url": "https://krencky24.de/troedelmarkt-flohmarkt_plzgebiet_869.html",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://krencky24.de/troedelmarkt-flohmarkt_15-05-2027_schongau_23872848.html",
@@ -11534,7 +11023,7 @@
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-05-21-lotto-7-aus-49-peiting",
@@ -11574,11 +11063,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-05-22-whisky-dinner-peiting",
@@ -11617,11 +11106,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     },
     {
       "id": "2027-06-04-sebastian-reich-amanda-purer-zufall-peiting",
@@ -11673,17 +11162,29 @@
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24",
           "primary": false,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-10"
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/?suche&spezial=1",
           "primary": false,
           "first_seen": "2026-12-07",
           "last_seen": "2026-12-07"
+        },
+        {
+          "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?suche&spezial=1",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
+        },
+        {
+          "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
+          "primary": false,
+          "first_seen": "2026-12-10",
+          "last_seen": "2026-12-10"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-07"
+      "last_verified": "2026-12-10"
     }
   ]
 }
