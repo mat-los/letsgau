@@ -45,7 +45,8 @@
     <label class="search js-only"><span class="sr">{{ t('search') }}</span><input type="search" id="q" placeholder="{{ t('search_placeholder') }}" autocomplete="off"></label>
     <nav class="langs" aria-label="Language">
       {% for other in langs %}
-      {% if other == lang %}<span aria-current="true">{{ other | upper }}</span>{% else %}<a href="{{ root }}{{ other_url(other) }}" hreflang="{{ other }}" lang="{{ other }}" data-lang="{{ other }}">{{ other | upper }}</a>{% endif %}
+      {% set flag %}<img src="{{ root }}assets/flag-{{ other }}.svg" alt="{{ lang_names[other] }}" width="24" height="16">{% endset %}
+      {% if other == lang %}<span aria-current="true" title="{{ lang_names[other] }}">{{ flag }}</span>{% else %}<a href="{{ root }}{{ other_url(other) }}" hreflang="{{ other }}" lang="{{ other }}" data-lang="{{ other }}" title="{{ lang_names[other] }}">{{ flag }}</a>{% endif %}
       {% endfor %}
     </nav>
   </div>
