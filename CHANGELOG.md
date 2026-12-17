@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Language switcher in the header shows the German and British flags instead of `DE`/`EN`.
 - GoatCounter: the first page of a browser session also sends one `visit` event
   (remembered in `sessionStorage`), so the dashboard shows the number of visits next to
   the page counts, which add up every day a visitor opens; the privacy pages say so.

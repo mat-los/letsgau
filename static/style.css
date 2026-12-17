@@ -67,10 +67,12 @@ a { color: var(--accent); text-underline-offset: 2px; }
   .bar:has(.search input:focus) .brand-name, .bar:has(.search input:focus) .langs { display: none; }
   .bar:has(.search input:focus) .search input { font-size: 1rem; padding-top: 9px; padding-bottom: 9px; }
 }
-.langs { margin-left: auto; display: flex; gap: 2px; font-size: .8rem; font-weight: 700; }
-.langs > * { padding: 4px 7px; border-radius: 999px; text-decoration: none; }
+.langs { margin-left: auto; display: flex; align-items: center; gap: 2px; }
+.langs > * { display: flex; padding: 5px 6px; border-radius: 6px; }
+.langs img { display: block; width: 24px; height: 16px; border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, .35); }
 .langs [aria-current] { background: rgba(255, 255, 255, .2); }
-.langs a { opacity: .8; } .langs a:hover { opacity: 1; }
+.langs a { opacity: .6; } .langs a:hover, .langs a:focus-visible { opacity: 1; }
 /* coverage sentence with the info links: side by side on desktop, links below on a phone */
 .sub { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px;
   max-width: 1000px; margin: 6px auto 8px; }

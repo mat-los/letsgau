@@ -382,6 +382,8 @@ def base_context(site: Site, lang: str, depth: int) -> dict[str, Any]:
         "config": config,
         "lang": lang,
         "langs": config.site.languages,
+        # names for the flags of the language switcher ("Deutsch", "English")
+        "lang_names": {other: load_i18n(other)["lang_name"] for other in config.site.languages},
         "t": t,
         "root": "../" * depth,
         "base_url": config.site.base_url.rstrip("/") + "/",
