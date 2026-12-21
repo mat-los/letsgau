@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T08:21:15Z",
+  "updated_at": "2026-12-21T08:45:26Z",
   "pages": {
     "https://www.schongau.de/veranstaltungen": {
       "mode": "agent",
@@ -8,7 +8,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -19,7 +19,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -30,7 +30,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -41,7 +41,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -52,7 +52,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -63,7 +63,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -74,7 +74,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -85,7 +85,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -131,17 +131,6 @@
       "first_seen": "2026-11-13",
       "last_seen": "2026-12-14",
       "last_changed": "2026-12-14",
-      "events": [],
-      "seen": []
-    },
-    "https://www.altenstadt-obb.de/vereine/kultur": {
-      "mode": "agent",
-      "reason": "no dates in the text (loaded by JavaScript?)",
-      "sha256": "",
-      "version": 1,
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-19",
-      "last_changed": "2026-11-13",
       "events": [],
       "seen": []
     },
@@ -206,7 +195,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -217,7 +206,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -239,7 +228,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -250,7 +239,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -269,87 +258,146 @@
     "https://veranstaltungen.pfaffen-winkel.de/schongau/": {
       "mode": "text",
       "reason": "",
-      "sha256": "10f0ac68f865e11ddff6926d1c26400c0369ab89212f9bd1078fb010eaf9df9c",
+      "sha256": "853c1417d122e0de985c16e183767adb35a807d06e4a113a419ad8e1e183f6ad",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
-      "events": [],
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
+      "events": [
+        {
+          "ref": "e1",
+          "parent_ref": null,
+          "title": {
+            "de": "Nachhaltiger Faschingsspaß für alle: mobiler Faschingsmarkt",
+            "en": "Sustainable carnival fun: mobile carnival costume market"
+          },
+          "description": {
+            "de": "Mobiler Faschingsmarkt von aktion hoffnung und dem Katholischen Frauenbund Schongau mit nachhaltigen Faschingskostümen.",
+            "en": "Mobile carnival market by aktion hoffnung and the Katholischer Frauenbund Schongau offering sustainable carnival costumes."
+          },
+          "venue": {
+            "name": "Jakob-Pfeiffer-Haus",
+            "place": "Schongau",
+            "address": "Jakob-Pfeiffer-Straße 13, 86956 Schongau"
+          },
+          "schedule": {
+            "start_date": "2027-01-15",
+            "end_date": null,
+            "start_time": "15:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "market-festival",
+          "tags": [
+            "market-festival",
+            "family-kids"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
+              "primary": true
+            },
+            {
+              "url": "http://veranstaltungen.pfaffen-winkel.de/schongau/nachhaltiger-faschingsspass-fuer-alle-in-schongau-e5ac05abc2974e3b61683ac333cbd7489.html",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "e2",
+          "parent_ref": null,
+          "title": {
+            "de": "Fibromyalgie – Kostenloser Online-Informationsabend",
+            "en": "Fibromyalgia – free online information evening"
+          },
+          "description": {
+            "de": "Online-Infoabend per Zoom zum Krankheitsbild Fibromyalgie, einer chronischen Schmerzerkrankung.",
+            "en": "Online information evening via Zoom about fibromyalgia, a chronic pain condition."
+          },
+          "venue": {
+            "name": "Online per Zoom",
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-21",
+            "end_date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
+              "primary": true
+            },
+            {
+              "url": "http://veranstaltungen.pfaffen-winkel.de/schongau/fibromyalgie-kostenloser-online-informationsabend-e9553cbf1bdbf29ddfdddd868366cef29.html",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "e3",
+          "parent_ref": null,
+          "title": {
+            "de": "Flohmarkt in Schongau Altstadt für Jedermann",
+            "en": "Flea market in Schongau old town"
+          },
+          "description": {
+            "de": "Flohmarkt in der Fußgängerzone der Schongauer Altstadt am Marienplatz.",
+            "en": "Flea market in the pedestrian zone of Schongau's old town at Marienplatz."
+          },
+          "venue": {
+            "name": "Schongau Marienplatz",
+            "place": "Schongau",
+            "address": "Marienplatz, 86956 Schongau"
+          },
+          "schedule": {
+            "start_date": "2027-05-15",
+            "end_date": null,
+            "start_time": "07:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "market-festival",
+          "tags": [
+            "market-festival"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
+              "primary": true
+            },
+            {
+              "url": "http://veranstaltungen.pfaffen-winkel.de/schongau/flohmarkt-in-schongau-altstadt-fuer-jedermann-e729cbb304448aa96a7738b084d83fd92.html",
+              "primary": false
+            }
+          ]
+        }
+      ],
       "seen": [
         {
-          "id": "2026-12-04-schongauer-weihnachtszauber",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2026-12-17-lange-tafel-der-kulturen-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2026-12-17-rentenreform-kompakt-rente-realistisch-berechnen-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2026-12-18-weibsdeifi-markt-in-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
           "id": "2026-12-18-wochenmarkt-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2026-12-11-stadtfuehrung-romantischer-advent-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2026-12-19-let-it-swing-das-weihnachtskonzert-der-sog-bigband-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2026-12-20-ein-weihnachtsoratorium-festlich-barocke-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2026-12-20-weihnachtsfreude-familienzauber-kreativmarkt-fuer-schongau",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -365,46 +413,73 @@
           "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
           "kind": "event",
           "parent_ref": null
+        },
+        {
+          "id": "2026-11-13-museumsfuehrung-ja-so-ist-war-das-leben-schongau",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
+          "kind": "event",
+          "parent_ref": null
+        },
+        {
+          "id": "2027-03-27-flohmarkt-schongau-festplatz",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
+          "kind": "event",
+          "parent_ref": null
+        },
+        {
+          "id": "2027-04-11-tag-der-offenen-tuer-feuerwehr-schongau",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/schongau/",
+          "kind": "event",
+          "parent_ref": null
         }
       ]
     },
     "https://veranstaltungen.pfaffen-winkel.de/altenstadt/": {
       "mode": "text",
       "reason": "",
-      "sha256": "b4aecb6846fbe569d851e11f7b523f650ee38daf5df5fe0a8ac0a45391b1dff1",
+      "sha256": "433094542ff10a170ae74ce9aac58fc9d0a87c247b1518526d730dd721def9f7",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [
         {
-          "ref": "e1",
+          "ref": "e5",
           "parent_ref": null,
           "title": {
-            "de": "Feuerwerk der Freiwilligen Feuerwehr Altenstadt",
-            "en": "Fireworks by the Altenstadt Volunteer Fire Brigade"
+            "de": "Christbaumkugelschießen des Schützenvereins Altenstadt",
+            "en": "Christmas bauble shooting by Schützenverein Altenstadt"
           },
           "description": {
-            "de": "Silvesterfeuerwerk am Feuerwehrhaus in Altenstadt, veranstaltet von der Freiwilligen Feuerwehr.",
-            "en": "New Year's Eve fireworks at the fire station in Altenstadt, hosted by the volunteer fire brigade."
+            "de": "Christbaumkugelschießen im Schützenheim Altenstadt.",
+            "en": "Christmas bauble shooting at the Altenstadt shooting club house."
           },
           "venue": {
-            "name": "Feuerwehrhaus",
+            "name": "Schützenheim",
             "place": "Altenstadt",
-            "address": null
+            "address": "86972 Altenstadt"
           },
           "schedule": {
-            "start_date": "2026-12-31",
+            "start_date": "2026-12-27",
             "end_date": null,
-            "start_time": "22:00",
+            "start_time": "18:30",
             "end_time": null,
             "all_day": false,
             "dates": null,
             "opening_hours": null
           },
-          "primary_tag": "party",
+          "primary_tag": "sports",
           "tags": [
-            "party"
+            "sports"
           ],
           "status": "scheduled",
           "kind": "event",
@@ -415,7 +490,7 @@
               "primary": true
             },
             {
-              "url": "http://veranstaltungen.pfaffen-winkel.de/altenstadt/freiwillige-feuerwehr-altenstadt-feuerwerk-am-feuerwehrhaus-e04acbb3de546b6bc9c7645271f101131.html",
+              "url": "http://veranstaltungen.pfaffen-winkel.de/altenstadt/schuetzenverein-altenstadt-christbaumkugelschiessen-e49e662363e0cb16005cfb53f6f54aeb2.html",
               "primary": false
             }
           ]
@@ -457,6 +532,15 @@
           "source_url": "https://veranstaltungen.pfaffen-winkel.de/altenstadt/",
           "kind": "event",
           "parent_ref": null
+        },
+        {
+          "id": "2026-12-31-feuerwerk-der-freiwilligen-feuerwehr-altenstadt",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/altenstadt/",
+          "kind": "event",
+          "parent_ref": null
         }
       ]
     },
@@ -466,7 +550,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-11-24",
       "events": [],
       "seen": []
@@ -474,22 +558,13 @@
     "https://www.schongau-mammuts.de/hockey-round/bayernliga-2021-22/": {
       "mode": "text",
       "reason": "",
-      "sha256": "8084cc64021ea5bac792eb550d8135b728daeba2f3b69e02d4bbf01b27cc7fd2",
+      "sha256": "472671735625465f2030d57b91152adf733ff8334468fd9e38b87977b4140480",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-14",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": [
-        {
-          "id": "2026-12-20-ea-schongau-esc-geretsried",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.schongau-mammuts.de/hockey-round/bayernliga-2021-22/",
-          "kind": "event",
-          "parent_ref": null
-        },
         {
           "id": "2026-12-27-ea-schongau-ehc-koenigsbrunn",
           "status": "scheduled",
@@ -531,31 +606,13 @@
     "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982": {
       "mode": "text",
       "reason": "",
-      "sha256": "91b5ab6554a777d8df6b9ee7a3433925dd1589c4ca111dc1238b6e1848b0278a",
+      "sha256": "f0b86897b5bdf271cfc02292c15a6379e0be914085a0cde6c3ebe0513418bb14",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": [
-        {
-          "id": "2026-12-17-gemeindenachmittag-im-advent-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2026-12-17-irische-weihnacht-besinnliches-und-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
-          "kind": "event",
-          "parent_ref": null
-        },
         {
           "id": "2026-12-22-singkreis-schongau",
           "status": "scheduled",
@@ -573,52 +630,658 @@
           "source_url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
           "kind": "routine",
           "parent_ref": null
-        },
-        {
-          "id": "2026-12-18-jugendtreff-peiting",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
-          "kind": "routine",
-          "parent_ref": null
         }
       ]
     },
     "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht": {
       "mode": "text",
       "reason": "",
-      "sha256": "badf4e6fd619637c495f1d16fd2b19f5d2bb3888bcc55f471558ddb6750a045d",
+      "sha256": "e72f2178a70184e008ec658f6be0412f8343dd4d5b69cb74d775e9399896d898",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
-      "events": [],
-      "seen": [
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
+      "events": [
         {
-          "id": "2026-12-28-vortrag-geheimnisvolle-rauhnaechte-deutung-und-schongau",
+          "ref": "e1",
+          "parent_ref": null,
+          "title": {
+            "de": "Langsamer Walzer und Cha Cha Cha \"Crash-Kurs\"",
+            "en": "Slow Waltz and Cha Cha Cha crash course"
+          },
+          "description": {
+            "de": "Tanz-Crashkurs der VHS in Schongau für Langsamen Walzer und Cha Cha Cha.",
+            "en": "VHS dance crash course in Schongau for slow waltz and cha cha cha."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-07",
+            "end_date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2027-01-07"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
           "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2027-01-12-einfuehrungskurs-fuer-ehrenamtliche-betreuung-und-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche",
           "kind": "course",
-          "parent_ref": null
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/wd205-100/f/1",
+              "primary": false
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+              "primary": true
+            }
+          ]
         },
+        {
+          "ref": "e2",
+          "parent_ref": null,
+          "title": {
+            "de": "Jive und Tango \"Crash-Kurs\"",
+            "en": "Jive and Tango crash course"
+          },
+          "description": {
+            "de": "Tanz-Crashkurs der VHS in Schongau für Jive und Tango.",
+            "en": "VHS dance crash course in Schongau for jive and tango."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-07",
+            "end_date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2027-01-07"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/wd205-101/f/1",
+              "primary": false
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e3",
+          "parent_ref": null,
+          "title": {
+            "de": "Tanzmuffel \"Crash-Kurs\"",
+            "en": "Tanzmuffel dance crash course"
+          },
+          "description": {
+            "de": "Tanz-Crashkurs der VHS in Schongau für Tanzmuffel.",
+            "en": "VHS dance crash course in Schongau for dance beginners."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-07",
+            "end_date": null,
+            "start_time": "20:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2027-01-07"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/wd205-102/f/1",
+              "primary": false
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e4",
+          "parent_ref": null,
+          "title": {
+            "de": "Musik und Bewegung – gesellige Tänze für Junggebliebene",
+            "en": "Music and Movement – social dances for seniors"
+          },
+          "description": {
+            "de": "VHS-Kurs mit geselligen Tänzen für Junggebliebene (Senioren) in Schongau.",
+            "en": "VHS course with social dances for the young at heart (seniors) in Schongau."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-11",
+            "end_date": null,
+            "start_time": "14:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2027-01-11"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "seniors",
+          "tags": [
+            "seniors",
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/wd205-600/f/1",
+              "primary": false
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e5",
+          "parent_ref": null,
+          "title": {
+            "de": "Hatha Yoga – Anfänger ohne Vorkenntnisse",
+            "en": "Hatha Yoga – beginners"
+          },
+          "description": {
+            "de": "VHS-Yogakurs für Anfänger ohne Vorkenntnisse in Schongau.",
+            "en": "VHS yoga course for beginners without prior experience in Schongau."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-11",
+            "end_date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2027-01-11"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/wd301-200/f/1",
+              "primary": false
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e6",
+          "parent_ref": null,
+          "title": {
+            "de": "Yoga 50plus",
+            "en": "Yoga 50plus"
+          },
+          "description": {
+            "de": "VHS-Yogakurs für Menschen ab 50 in Schongau.",
+            "en": "VHS yoga course for people aged 50 and over in Schongau."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-11",
+            "end_date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2027-01-11"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "seniors",
+          "tags": [
+            "seniors",
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/wd301-209/f/1",
+              "primary": false
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e7",
+          "parent_ref": null,
+          "title": {
+            "de": "Hatha Yoga – Sanfte Mittelstufe",
+            "en": "Hatha Yoga – gentle intermediate"
+          },
+          "description": {
+            "de": "VHS-Yogakurs, sanfte Mittelstufe, in Schongau.",
+            "en": "VHS yoga course, gentle intermediate level, in Schongau."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-11",
+            "end_date": null,
+            "start_time": "19:45",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2027-01-11"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/wd301-201/f/1",
+              "primary": false
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e8",
+          "parent_ref": null,
+          "title": {
+            "de": "Die Wirbelsäule – Stütze des Lebens (12.01.)",
+            "en": "The Spine – Pillar of Life (12 Jan)"
+          },
+          "description": {
+            "de": "VHS-Gesundheitskurs zur Wirbelsäule in Schongau.",
+            "en": "VHS health course about the spine in Schongau."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-12",
+            "end_date": null,
+            "start_time": "17:45",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2027-01-12"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/wd302-206/f/1",
+              "primary": false
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e9",
+          "parent_ref": null,
+          "title": {
+            "de": "Mehr Lebensqualität ohne Rückenschmerzen (18:00)",
+            "en": "Better Quality of Life without Back Pain (18:00)"
+          },
+          "description": {
+            "de": "VHS-Kurs gegen Rückenschmerzen in Schongau.",
+            "en": "VHS course against back pain in Schongau."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-12",
+            "end_date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2027-01-12"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/wd302-200/f/1",
+              "primary": false
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e10",
+          "parent_ref": null,
+          "title": {
+            "de": "Mehr Lebensqualität ohne Rückenschmerzen (19:15)",
+            "en": "Better Quality of Life without Back Pain (19:15)"
+          },
+          "description": {
+            "de": "VHS-Kurs gegen Rückenschmerzen in Schongau, zweiter Termin am Abend.",
+            "en": "VHS course against back pain in Schongau, later evening group."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-12",
+            "end_date": null,
+            "start_time": "19:15",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2027-01-12"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/wd302-201/f/1",
+              "primary": false
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e11",
+          "parent_ref": null,
+          "title": {
+            "de": "Tanzkurs – Grundkurs 1 (Beginner)",
+            "en": "Dance course – Basic 1 (beginner)"
+          },
+          "description": {
+            "de": "VHS-Tanzkurs für Anfänger in Schongau.",
+            "en": "VHS dance course for beginners in Schongau."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-13",
+            "end_date": null,
+            "start_time": "17:30",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2027-01-13"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/wd205-103/f/1",
+              "primary": false
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e12",
+          "parent_ref": null,
+          "title": {
+            "de": "Tanzkurs – Grundkurs Teil 2 (Aufbaukurs)",
+            "en": "Dance course – Basic part 2 (continuation)"
+          },
+          "description": {
+            "de": "VHS-Tanzkurs, Aufbaukurs, in Schongau.",
+            "en": "VHS dance course, continuation level, in Schongau."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-13",
+            "end_date": null,
+            "start_time": "18:30",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2027-01-13"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/wd205-104/f/1",
+              "primary": false
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e13",
+          "parent_ref": null,
+          "title": {
+            "de": "Tanzkurs – Fortgeschrittene (Bronze)",
+            "en": "Dance course – advanced (Bronze)"
+          },
+          "description": {
+            "de": "VHS-Tanzkurs für Fortgeschrittene in Schongau.",
+            "en": "VHS dance course for advanced dancers in Schongau."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-13",
+            "end_date": null,
+            "start_time": "19:30",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2027-01-13"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/wd205-105/f/1",
+              "primary": false
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e14",
+          "parent_ref": null,
+          "title": {
+            "de": "Die Wirbelsäule – Stütze des Lebens (14.01.)",
+            "en": "The Spine – Pillar of Life (14 Jan)"
+          },
+          "description": {
+            "de": "VHS-Gesundheitskurs zur Wirbelsäule in Schongau.",
+            "en": "VHS health course about the spine in Schongau."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-14",
+            "end_date": null,
+            "start_time": "17:45",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2027-01-14"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/wd302-207/f/1",
+              "primary": false
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche?tx_kuportal_search%5B__referrer%5D%5B%40extension%5D=KuPortal&tx_kuportal_search%5B__referrer%5D%5B%40controller%5D=Kurs&tx_kuportal_search%5B__referrer%5D%5B%40action%5D=filter&tx_kuportal_search%5B__referrer%5D%5Barguments%5D=YTowOnt9f476d3ea6f6e28bdae763596ff8896fba845b20f&tx_kuportal_search%5B__referrer%5D%5B%40request%5D=%7B%22%40extension%22%3A%22KuPortal%22%2C%22%40controller%22%3A%22Kurs%22%2C%22%40action%22%3A%22filter%22%7Df4f9f8536f95347e69cda9b48bcbaada588a277e&tx_kuportal_search%5B__trustedProperties%5D=%7B%22pKursFilter%22%3A%7B%22suchbegriff%22%3A1%2C%22kategorie%22%3A1%2C%22inst%22%3A1%7D%7Db7e3477fac52339cc24927ec07548ef377d79a25&tx_kuportal_search%5BpKursFilter%5D%5Bsuchbegriff%5D=&tx_kuportal_search%5BpKursFilter%5D%5Bkategorie%5D=&tx_kuportal_search%5BpKursFilter%5D%5Binst%5D=4#kw-kursuebersicht",
+              "primary": true
+            }
+          ]
+        }
+      ],
+      "seen": [
         {
           "id": "2027-01-13-zaubernde-aquarelle-magische-landschaften-in-schongau",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche",
+          "source_url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/vd207-203/f/1",
           "kind": "course",
           "parent_ref": null
         },
@@ -627,34 +1290,7 @@
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2027-01-19-ehrenamt-mitglieder-gewinnen-halten-motivieren-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2027-02-10-beazaubernde-aquarelle-lustige-elefanten-und-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche",
-          "kind": "course",
-          "parent_ref": null
-        },
-        {
-          "id": "2027-02-17-vorstandsmitglieder-dringend-gesucht-impulse-und-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche",
+          "source_url": "https://www.vhs-pfaffenwinkel.de/kurse/kurssuche/vhs/vhs-schongau/v/vd109-102/f/1",
           "kind": "event",
           "parent_ref": null
         }
@@ -666,7 +1302,7 @@
       "sha256": "a4db5cb95f38e3d7783aadcbf2296b273dfbd7285adb22741bbbbeb732d53234",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-17",
       "events": [
         {
@@ -806,99 +1442,12 @@
     "https://www.plantsch.de/service/veranstaltungen/": {
       "mode": "text",
       "reason": "",
-      "sha256": "d710b07785c64fab63d7b984160d626d714454823c1d63d49340944f892b19f6",
+      "sha256": "e2e7d8ceb8ae61bd1fd341098c8ef5efd6c77ef7b4d936d97e9e5a048a16c78b",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
-      "events": [
-        {
-          "ref": "e10",
-          "parent_ref": null,
-          "title": {
-            "de": "AquaFITNESS-Kurs Donnerstag 19 Uhr",
-            "en": "Aqua fitness course Thursday 19:00"
-          },
-          "description": {
-            "de": "Aquafitness-Kurs im Plantsch mit 8 Einheiten, Buchung möglich.",
-            "en": "Aqua fitness course at the Plantsch pool, 8 sessions, booking required."
-          },
-          "venue": {
-            "name": "Plantsch Badewelt",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2027-01-14",
-            "end_date": "2027-03-09",
-            "start_time": "19:00",
-            "end_time": "19:45",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "sports",
-          "tags": [
-            "sports"
-          ],
-          "status": "scheduled",
-          "kind": "course",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.plantsch.de/service/veranstaltungen/",
-              "primary": true
-            },
-            {
-              "url": "https://www.plantsch.de/veranstaltungen/aquafitness-kurs-donnerstag-19-uhr-ab-14-1-2027-8-einheitenbuchung-ab-sofort-moeglich/",
-              "primary": false
-            }
-          ]
-        },
-        {
-          "ref": "e11",
-          "parent_ref": null,
-          "title": {
-            "de": "AquaFITNESS-Kurs Freitag",
-            "en": "Aqua fitness course Friday"
-          },
-          "description": {
-            "de": "Aquafitness-Kurs im Plantsch mit 8 Einheiten, Buchung möglich.",
-            "en": "Aqua fitness course at the Plantsch pool, 8 sessions, booking required."
-          },
-          "venue": {
-            "name": "Plantsch Badewelt",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2027-01-15",
-            "end_date": "2027-03-12",
-            "start_time": "11:15",
-            "end_time": "12:00",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "sports",
-          "tags": [
-            "sports"
-          ],
-          "status": "scheduled",
-          "kind": "course",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.plantsch.de/service/veranstaltungen/",
-              "primary": true
-            },
-            {
-              "url": "https://www.plantsch.de/veranstaltungen/aquafitness-kurs-freitag-19-uhr-ab-15-1-2027-8-einheitenbuchung-ab-sofort-moeglich/",
-              "primary": false
-            }
-          ]
-        }
-      ],
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
+      "events": [],
       "seen": [
         {
           "id": "2026-12-13-mammuts-eislaufschule-mit-badbesuch-schongau",
@@ -991,6 +1540,15 @@
           "parent_ref": null
         },
         {
+          "id": "2027-01-15-aquafitness-kurs-freitag-schongau",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://www.plantsch.de/service/veranstaltungen/",
+          "kind": "course",
+          "parent_ref": null
+        },
+        {
           "id": "2027-01-23-disney-night-vollmond-saunanacht-schongau",
           "status": "scheduled",
           "start_date": null,
@@ -1076,53 +1634,12 @@
     "https://www.pg-schongau.com/": {
       "mode": "text",
       "reason": "",
-      "sha256": "c9ddc41bf09142a86f606a8ac7bb8c426ea3a4445e9a8d6199f522a899b60a30",
+      "sha256": "eb62c64fcdf347a83e2e89f8384ccd69af7282f8599df31b131217f0e31c3a51",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-10",
-      "events": [
-        {
-          "ref": "e4",
-          "parent_ref": null,
-          "title": {
-            "de": "Musik zum Tagesausklang: Unbekannt – Unterschätzt – Unerhört",
-            "en": "Music to End the Day: Unknown – Underrated – Unheard"
-          },
-          "description": {
-            "de": "Juliane Aschenbrenner (Flöte) und Andreas Wiesmann (Orgel, Klavier) spielen Werke von Komponistinnen. Eintritt frei.",
-            "en": "Juliane Aschenbrenner (flute) and Andreas Wiesmann (organ, piano) play works by women composers. Free admission."
-          },
-          "venue": {
-            "name": "Pfarrkirche Verklärung Christi",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-19",
-            "end_date": null,
-            "start_time": "19:00",
-            "end_time": null,
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "concert",
-          "tags": [
-            "concert",
-            "religion"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.pg-schongau.com/",
-              "primary": true
-            }
-          ]
-        }
-      ],
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
+      "events": [],
       "seen": []
     },
     "https://www.schwarz-gelb-schongau.de": {
@@ -1139,22 +1656,13 @@
     "https://www.schongau-mammuts.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "5cfef525c2e5c0b4dbcfe17554ef0e542f6d4107b953df1035526915bb587d1f",
+      "sha256": "62dda0139cab3c53c3f984a9b0d8bb42f00fbf78aac6855ec965c1930566648d",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": [
-        {
-          "id": "2026-12-20-ea-schongau-esc-geretsried",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.schongau-mammuts.de/",
-          "kind": "event",
-          "parent_ref": null
-        },
         {
           "id": "2026-12-27-ea-schongau-ehc-koenigsbrunn",
           "status": "scheduled",
@@ -1169,33 +1677,60 @@
     "https://www.schongau-evangelisch.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "58770426c998fe2d0d5a519a91062a95f0afd517e8e2c391a0f8bcc45df3f9ae",
+      "sha256": "c118c14dc990b49b578ec29323de1df0125fc46c0b3a24507eee66dcb26c98b6",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
-      "events": [],
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
+      "events": [
+        {
+          "ref": "e3",
+          "parent_ref": null,
+          "title": {
+            "de": "Vernissage selbstgemalter Bilder zur Jahreslosung 2027",
+            "en": "Vernissage of self-painted pictures for the 2027 annual motto"
+          },
+          "description": {
+            "de": "Beim Altjahresabend-Gottesdienst in Herzogsägmühle werden selbstgemalte Bilder zur Jahreslosung 2027 präsentiert.",
+            "en": "Self-painted pictures for the 2027 annual motto are presented at the New Year's Eve service in Herzogsägmühle."
+          },
+          "venue": {
+            "name": "Martinskirche Herzogsägmühle",
+            "place": "Herzogsägmühle",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2026-12-31",
+            "end_date": null,
+            "start_time": "17:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "art-culture",
+          "tags": [
+            "art-culture",
+            "religion"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.schongau-evangelisch.de/",
+              "primary": true
+            },
+            {
+              "url": "https://www.schongau-evangelisch.de/gottesdienste-zum-jahreswechsel",
+              "primary": false
+            }
+          ]
+        }
+      ],
       "seen": [
         {
-          "id": "2026-12-17-gemeindenachmittag-im-advent-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.schongau-evangelisch.de/",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2026-12-17-irische-weihnacht-besinnliches-und-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.schongau-evangelisch.de/",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2026-12-20-weihnachtsfreude-familienzauber-kreativmarkt-fuer-schongau",
+          "id": "2027-01-30-r-auszeit-morgenrunde-im-forchetwald",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -1211,7 +1746,7 @@
       "sha256": "d0214d6629e4a8aad3671ff2dec498849dc025070b2bb0b36a5b804f2041bae5",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": [
@@ -1248,395 +1783,13 @@
     "https://www.schongauer-weihnachtszauber.com": {
       "mode": "text",
       "reason": "",
-      "sha256": "01a80226fa9bba38c75c6d4bf5e853827798e91c0104c1eda98efa363821db21",
+      "sha256": "f38c52c734482b1b0fbb819b30798caf99bb7c71e6513febb7348949891cd25d",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
-      "events": [
-        {
-          "ref": "e1",
-          "parent_ref": "2026-12-04-schongauer-weihnachtszauber",
-          "title": {
-            "de": "Weihnachtsvorspiel der Musikschule Pfaffenwinkel",
-            "en": "Christmas recital of the Musikschule Pfaffenwinkel"
-          },
-          "description": {
-            "de": "Schülerinnen und Schüler der Musikschule Pfaffenwinkel spielen beim Weihnachtszauber auf dem Marienplatz.",
-            "en": "Pupils of the Musikschule Pfaffenwinkel perform at the Christmas market on Marienplatz."
-          },
-          "venue": {
-            "name": "Marienplatz",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-17",
-            "end_date": "2026-12-17",
-            "start_time": "16:00",
-            "end_time": "20:00",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "concert",
-          "tags": [
-            "concert",
-            "family-kids"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.schongauer-weihnachtszauber.com",
-              "primary": true
-            }
-          ]
-        },
-        {
-          "ref": "e2",
-          "parent_ref": "2026-12-04-schongauer-weihnachtszauber",
-          "title": {
-            "de": "Hoch2 Stelzenkunst",
-            "en": "Hoch2 stilt art"
-          },
-          "description": {
-            "de": "Stelzenkunst-Auftritte beim Schongauer Weihnachtszauber.",
-            "en": "Stilt-walking performances at the Schongau Christmas market."
-          },
-          "venue": {
-            "name": "Marienplatz",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-17",
-            "end_date": "2026-12-19",
-            "start_time": null,
-            "end_time": null,
-            "all_day": false,
-            "dates": [
-              "2026-12-17",
-              "2026-12-18",
-              "2026-12-19"
-            ],
-            "opening_hours": [
-              {
-                "days": "2026-12-17",
-                "from": "16:00",
-                "to": "17:00"
-              },
-              {
-                "days": "2026-12-18,2026-12-19",
-                "from": "17:00",
-                "to": "18:00"
-              }
-            ]
-          },
-          "primary_tag": "market-festival",
-          "tags": [
-            "market-festival",
-            "family-kids",
-            "art-culture"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.schongauer-weihnachtszauber.com",
-              "primary": true
-            }
-          ]
-        },
-        {
-          "ref": "e3",
-          "parent_ref": "2026-12-04-schongauer-weihnachtszauber",
-          "title": {
-            "de": "A-Capella Chor Cantarella der Musikschule Pfaffenwinkel",
-            "en": "A-cappella choir Cantarella of the Musikschule Pfaffenwinkel"
-          },
-          "description": {
-            "de": "Auftritt des A-Capella-Chors Cantarella beim Weihnachtszauber.",
-            "en": "Performance by the a-cappella choir Cantarella at the Christmas market."
-          },
-          "venue": {
-            "name": "Marienplatz",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-17",
-            "end_date": "2026-12-17",
-            "start_time": "17:00",
-            "end_time": "19:30",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "concert",
-          "tags": [
-            "concert"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.schongauer-weihnachtszauber.com",
-              "primary": true
-            }
-          ]
-        },
-        {
-          "ref": "e4",
-          "parent_ref": "2026-12-04-schongauer-weihnachtszauber",
-          "title": {
-            "de": "Blech17",
-            "en": "Blech17"
-          },
-          "description": {
-            "de": "Blechbläser-Auftritt beim Schongauer Weihnachtszauber.",
-            "en": "Brass performance at the Schongau Christmas market."
-          },
-          "venue": {
-            "name": "Marienplatz",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-18",
-            "end_date": "2026-12-18",
-            "start_time": "16:00",
-            "end_time": "18:00",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "concert",
-          "tags": [
-            "concert"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.schongauer-weihnachtszauber.com",
-              "primary": true
-            }
-          ]
-        },
-        {
-          "ref": "e5",
-          "parent_ref": "2026-12-04-schongauer-weihnachtszauber",
-          "title": {
-            "de": "FlatOut",
-            "en": "FlatOut"
-          },
-          "description": {
-            "de": "Musikauftritt von FlatOut beim Weihnachtszauber.",
-            "en": "Live music by FlatOut at the Christmas market."
-          },
-          "venue": {
-            "name": "Marienplatz",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-18",
-            "end_date": "2026-12-18",
-            "start_time": "18:30",
-            "end_time": "21:30",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "concert",
-          "tags": [
-            "concert"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.schongauer-weihnachtszauber.com",
-              "primary": true
-            }
-          ]
-        },
-        {
-          "ref": "e6",
-          "parent_ref": "2026-12-04-schongauer-weihnachtszauber",
-          "title": {
-            "de": "Kostenlose Kutschfahrten und Kunstschmieden Holl live",
-            "en": "Free carriage rides and live blacksmith art Holl"
-          },
-          "description": {
-            "de": "Nachmittags kostenlose Kutschfahrten und Kunstschmieden live am Weihnachtszauber.",
-            "en": "Free carriage rides and live blacksmithing in the afternoon at the Christmas market."
-          },
-          "venue": {
-            "name": "Marienplatz",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-19",
-            "end_date": "2026-12-19",
-            "start_time": "14:00",
-            "end_time": null,
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "family-kids",
-          "tags": [
-            "family-kids",
-            "market-festival"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.schongauer-weihnachtszauber.com",
-              "primary": true
-            }
-          ]
-        },
-        {
-          "ref": "e7",
-          "parent_ref": "2026-12-04-schongauer-weihnachtszauber",
-          "title": {
-            "de": "Männerchor Schlossbergler mit Bläsergruppe der Stadtkapelle",
-            "en": "Men's choir Schlossbergler with brass group of the Stadtkapelle"
-          },
-          "description": {
-            "de": "Der Männerchor des Trachtenvereins singt mit der Bläsergruppe der Stadtkapelle Schongau.",
-            "en": "The Trachtenverein men's choir sings with the Stadtkapelle Schongau brass group."
-          },
-          "venue": {
-            "name": "Marienplatz",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-19",
-            "end_date": "2026-12-19",
-            "start_time": "15:00",
-            "end_time": "17:00",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "concert",
-          "tags": [
-            "concert"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.schongauer-weihnachtszauber.com",
-              "primary": true
-            }
-          ]
-        },
-        {
-          "ref": "e8",
-          "parent_ref": "2026-12-04-schongauer-weihnachtszauber",
-          "title": {
-            "de": "Steve Bohem",
-            "en": "Steve Bohem"
-          },
-          "description": {
-            "de": "Musikauftritt von Steve Bohem beim Weihnachtszauber.",
-            "en": "Live performance by Steve Bohem at the Christmas market."
-          },
-          "venue": {
-            "name": "Marienplatz",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-19",
-            "end_date": "2026-12-19",
-            "start_time": "17:00",
-            "end_time": "18:00",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "concert",
-          "tags": [
-            "concert"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.schongauer-weihnachtszauber.com",
-              "primary": true
-            }
-          ]
-        },
-        {
-          "ref": "e9",
-          "parent_ref": "2026-12-04-schongauer-weihnachtszauber",
-          "title": {
-            "de": "Seniorenachmittag auf dem Weihnachtszauber",
-            "en": "Seniors' afternoon at the Christmas market"
-          },
-          "description": {
-            "de": "Seniorenachmittag beim Schongauer Weihnachtszauber am 19. Dezember.",
-            "en": "Afternoon for seniors at the Schongau Christmas market on 19 December."
-          },
-          "venue": {
-            "name": "Marienplatz",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-19",
-            "end_date": "2026-12-19",
-            "start_time": null,
-            "end_time": null,
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "seniors",
-          "tags": [
-            "seniors",
-            "market-festival"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.schongauer-weihnachtszauber.com",
-              "primary": true
-            }
-          ]
-        }
-      ],
-      "seen": [
-        {
-          "id": "2026-12-04-schongauer-weihnachtszauber",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.schongauer-weihnachtszauber.com",
-          "kind": "event",
-          "parent_ref": null
-        }
-      ]
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
+      "events": [],
+      "seen": []
     },
     "https://seniorenbeirat-schongau.de/": {
       "mode": "text",
@@ -1644,7 +1797,7 @@
       "sha256": "f3881f8ecd1da5c0ae416e41b0f5c2c7b065e1cc84714e4705ca265b9799ccd8",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-11-30",
       "events": [],
       "seen": []
@@ -1655,7 +1808,7 @@
       "sha256": "75e46cd33a9c292f2cf7516c8ce61b7d702bde3e5c58e5c6a39b5a6c8a12b6cb",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": [
@@ -1681,7 +1834,7 @@
       "sha256": "6c8c5ea5bed3ff49695dd03cc87cc62983ef47186f787a3ba16dbfa348a1ee0c",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-17",
       "events": [
         {
@@ -1861,7 +2014,7 @@
       "sha256": "f33bd92827b0917e93a5c7f4aa845bf17948ca5b06d0bd9cee8bb5b914548982",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": [
@@ -1891,7 +2044,7 @@
       "sha256": "8f2da2969c6fbac70c221fd37ecd255b520acad1e681b07f487837380bc4b60e",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-11-19",
       "events": [],
       "seen": []
@@ -1899,66 +2052,13 @@
     "https://krencky24.de/troedelmarkt-flohmarkt_plzgebiet_869.html": {
       "mode": "text",
       "reason": "",
-      "sha256": "b3f04388ae9cb1c499ace456e960224286c1550ae51a56e7e9205b500159d7db",
+      "sha256": "3452beb02fc3681100b92d40107d5d2974ebb17d96d18c5b58259c7f185cba2f",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
-      "events": [
-        {
-          "ref": "e1",
-          "parent_ref": null,
-          "title": {
-            "de": "Flohmarkt in Peiting am Eisstadion",
-            "en": "Flea Market at the Ice Stadium in Peiting"
-          },
-          "description": {
-            "de": "Flohmarkt für Jedermann am Eisstadion in Peiting, veranstaltet von Flohmarkt-Pfaffenwinkel.",
-            "en": "Open flea market for everyone at the ice stadium in Peiting, organised by Flohmarkt-Pfaffenwinkel."
-          },
-          "venue": {
-            "name": "Eisstadion",
-            "place": "Peiting",
-            "address": "Alfons-Peter-Strasse 4"
-          },
-          "schedule": {
-            "start_date": "2027-06-12",
-            "end_date": null,
-            "start_time": null,
-            "end_time": null,
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "market-festival",
-          "tags": [
-            "market-festival"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://krencky24.de/troedelmarkt-flohmarkt_plzgebiet_869.html",
-              "primary": true
-            },
-            {
-              "url": "https://krencky24.de/troedelmarkt-flohmarkt_12-06-2027_peiting_23914256.html",
-              "primary": false
-            }
-          ]
-        }
-      ],
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
+      "events": [],
       "seen": [
-        {
-          "id": "2026-12-04-schongauer-weihnachtszauber",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://krencky24.de/troedelmarkt-flohmarkt_plzgebiet_869.html",
-          "kind": "event",
-          "parent_ref": null
-        },
         {
           "id": "2027-03-27-flohmarkt-schongau-festplatz",
           "status": "scheduled",
@@ -1985,6 +2085,15 @@
           "source_url": "https://krencky24.de/troedelmarkt-flohmarkt_plzgebiet_869.html",
           "kind": "event",
           "parent_ref": null
+        },
+        {
+          "id": "2027-06-12-flohmarkt-in-peiting-am-eisstadion",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://krencky24.de/troedelmarkt-flohmarkt_plzgebiet_869.html",
+          "kind": "event",
+          "parent_ref": null
         }
       ]
     },
@@ -2002,11 +2111,11 @@
     "https://www.bayregio-wm.de/veranstaltungen/": {
       "mode": "text",
       "reason": "",
-      "sha256": "6d494c1f067a77322450e37d618b446cb60f7c730d44b5bde5522df29f256db7",
+      "sha256": "d326873c791702c71b2906b05957c16568d689ae920c5166438fc90b67c03361",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
@@ -2024,11 +2133,11 @@
     "https://www.wieskonzerte.de": {
       "mode": "text",
       "reason": "",
-      "sha256": "37229fa2f3b213be75143f0376d773bf9e5882ecccb2e9b294aa999c449b9c9b",
+      "sha256": "26a03fe9cfd90cf03e85c365172fabaab7686b9450d681bc31f1ea5afb4de184",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": [
         {
@@ -2063,49 +2172,618 @@
     "https://www.vhs-pfaffenwinkel.de/vhs-schongau": {
       "mode": "text",
       "reason": "",
-      "sha256": "6bafdb60eaf10da602d4521ac32734a18eafd2f0b22aa6183b3b4eb5a913eb7a",
+      "sha256": "3cacfd38401a852f92e9bbc649255d3d094a8ace7ea7352b4287e91fce6049ef",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
-      "events": [],
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
+      "events": [
+        {
+          "ref": "v1",
+          "parent_ref": null,
+          "title": {
+            "de": "Langsamer Walzer und Cha Cha Cha \"Crash-Kurs\"",
+            "en": "Slow Waltz and Cha Cha Cha crash course"
+          },
+          "description": {
+            "de": "Tanz-Crashkurs der VHS Schongau für Langsamen Walzer und Cha Cha Cha.",
+            "en": "VHS Schongau dance crash course in slow waltz and cha cha cha."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-07",
+            "end_date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau/vhs/vhs-schongau/v/wd205-100/f/1",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "v2",
+          "parent_ref": null,
+          "title": {
+            "de": "Jive und Tango \"Crash-Kurs\"",
+            "en": "Jive and Tango crash course"
+          },
+          "description": {
+            "de": "Tanz-Crashkurs der VHS Schongau für Jive und Tango.",
+            "en": "VHS Schongau dance crash course in jive and tango."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-07",
+            "end_date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau/vhs/vhs-schongau/v/wd205-101/f/1",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "v3",
+          "parent_ref": null,
+          "title": {
+            "de": "Tanzmuffel \"Crash-Kurs\"",
+            "en": "Tanzmuffel dance crash course"
+          },
+          "description": {
+            "de": "Tanz-Crashkurs der VHS Schongau für Tanzmuffel.",
+            "en": "VHS Schongau dance crash course for dance-shy beginners."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-07",
+            "end_date": null,
+            "start_time": "20:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau/vhs/vhs-schongau/v/wd205-102/f/1",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "v4",
+          "parent_ref": null,
+          "title": {
+            "de": "Musik und Bewegung - gesellige Tänze für Junggebliebene",
+            "en": "Music and Movement - social dances for seniors"
+          },
+          "description": {
+            "de": "VHS-Kurs mit geselligen Tänzen, gedacht für Junggebliebene bzw. Senioren.",
+            "en": "VHS course of social dances aimed at the young at heart, i.e. seniors."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-11",
+            "end_date": null,
+            "start_time": "14:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "seniors",
+          "tags": [
+            "seniors",
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau/vhs/vhs-schongau/v/wd205-600/f/1",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "v5",
+          "parent_ref": null,
+          "title": {
+            "de": "Hatha Yoga - Anfänger ohne Vorkenntnisse",
+            "en": "Hatha Yoga - beginners"
+          },
+          "description": {
+            "de": "Yogakurs für Anfänger ohne Vorkenntnisse an der VHS Schongau.",
+            "en": "Yoga course for beginners without experience at VHS Schongau."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-11",
+            "end_date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau/vhs/vhs-schongau/v/wd301-200/f/1",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "v6",
+          "parent_ref": null,
+          "title": {
+            "de": "Yoga 50plus",
+            "en": "Yoga 50plus"
+          },
+          "description": {
+            "de": "Yogakurs der VHS Schongau für Menschen ab 50, also auch für Senioren.",
+            "en": "VHS Schongau yoga course for people aged 50 and over, seniors included."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-11",
+            "end_date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "seniors",
+          "tags": [
+            "seniors",
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau/vhs/vhs-schongau/v/wd301-209/f/1",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "v7",
+          "parent_ref": null,
+          "title": {
+            "de": "Hatha Yoga - Sanfte Mittelstufe",
+            "en": "Hatha Yoga - gentle intermediate"
+          },
+          "description": {
+            "de": "Sanfter Hatha-Yoga-Kurs für die Mittelstufe an der VHS Schongau.",
+            "en": "Gentle intermediate Hatha yoga course at VHS Schongau."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-11",
+            "end_date": null,
+            "start_time": "19:45",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau/vhs/vhs-schongau/v/wd301-201/f/1",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "v8",
+          "parent_ref": null,
+          "title": {
+            "de": "Die Wirbelsäule - Stütze des Lebens (Di.)",
+            "en": "The spine - pillar of life (Tue.)"
+          },
+          "description": {
+            "de": "Gesundheitskurs der VHS Schongau zur Wirbelsäule.",
+            "en": "VHS Schongau health course on the spine."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-12",
+            "end_date": null,
+            "start_time": "17:45",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau/vhs/vhs-schongau/v/wd302-206/f/1",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "v9",
+          "parent_ref": null,
+          "title": {
+            "de": "Mehr Lebensqualität ohne Rückenschmerzen (18:00)",
+            "en": "Better quality of life without back pain (18:00)"
+          },
+          "description": {
+            "de": "VHS-Gesundheitskurs gegen Rückenschmerzen.",
+            "en": "VHS health course against back pain."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-12",
+            "end_date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau/vhs/vhs-schongau/v/wd302-200/f/1",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "v10",
+          "parent_ref": null,
+          "title": {
+            "de": "Mehr Lebensqualität ohne Rückenschmerzen (19:15)",
+            "en": "Better quality of life without back pain (19:15)"
+          },
+          "description": {
+            "de": "VHS-Gesundheitskurs gegen Rückenschmerzen, zweiter Termin am Abend.",
+            "en": "VHS health course against back pain, later evening group."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-12",
+            "end_date": null,
+            "start_time": "19:15",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau/vhs/vhs-schongau/v/wd302-201/f/1",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "v11",
+          "parent_ref": null,
+          "title": {
+            "de": "Tanzkurs - Grundkurs 1 (Beginner)",
+            "en": "Dance course - basic course 1 (beginners)"
+          },
+          "description": {
+            "de": "Tanzkurs für Anfänger an der VHS Schongau.",
+            "en": "Dance course for beginners at VHS Schongau."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-13",
+            "end_date": null,
+            "start_time": "17:30",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau/vhs/vhs-schongau/v/wd205-103/f/1",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "v12",
+          "parent_ref": null,
+          "title": {
+            "de": "Tanzkurs - Grundkurs Teil 2 (Aufbaukurs)",
+            "en": "Dance course - basic course part 2"
+          },
+          "description": {
+            "de": "Aufbaukurs Tanzen an der VHS Schongau.",
+            "en": "Follow-up dance course at VHS Schongau."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-13",
+            "end_date": null,
+            "start_time": "18:30",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau/vhs/vhs-schongau/v/wd205-104/f/1",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "v13",
+          "parent_ref": null,
+          "title": {
+            "de": "Tanzkurs - Fortgeschrittene (Bronze)",
+            "en": "Dance course - advanced (Bronze)"
+          },
+          "description": {
+            "de": "Tanzkurs für Fortgeschrittene an der VHS Schongau.",
+            "en": "Dance course for advanced dancers at VHS Schongau."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-13",
+            "end_date": null,
+            "start_time": "19:30",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau/vhs/vhs-schongau/v/wd205-105/f/1",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "v14",
+          "parent_ref": null,
+          "title": {
+            "de": "Die Wirbelsäule - Stütze des Lebens (Do.)",
+            "en": "The spine - pillar of life (Thu.)"
+          },
+          "description": {
+            "de": "Gesundheitskurs der VHS Schongau zur Wirbelsäule.",
+            "en": "VHS Schongau health course on the spine."
+          },
+          "venue": {
+            "name": null,
+            "place": "Schongau",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-14",
+            "end_date": null,
+            "start_time": "17:45",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau/vhs/vhs-schongau/v/wd302-207/f/1",
+              "primary": false
+            }
+          ]
+        }
+      ],
       "seen": [
-        {
-          "id": "2026-12-19-im-reich-der-wildtiere-spuren-lesen-und-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
-          "kind": "course",
-          "parent_ref": null
-        },
-        {
-          "id": "2026-12-28-vortrag-geheimnisvolle-rauhnaechte-deutung-und-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2027-01-06-baeume-im-winter-gehoelze-auch-ohne-blaetter-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
-          "kind": "course",
-          "parent_ref": null
-        },
-        {
-          "id": "2027-01-12-einfuehrungskurs-fuer-ehrenamtliche-betreuung-und-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
-          "kind": "course",
-          "parent_ref": null
-        },
         {
           "id": "2027-01-13-zaubernde-aquarelle-magische-landschaften-in-schongau",
           "status": "scheduled",
@@ -2123,33 +2801,6 @@
           "source_url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
           "kind": "event",
           "parent_ref": null
-        },
-        {
-          "id": "2027-01-19-ehrenamt-mitglieder-gewinnen-halten-motivieren-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
-          "kind": "course",
-          "parent_ref": null
-        },
-        {
-          "id": "2027-02-10-beazaubernde-aquarelle-lustige-elefanten-und-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
-          "kind": "course",
-          "parent_ref": null
-        },
-        {
-          "id": "2027-02-17-vorstandsmitglieder-dringend-gesucht-impulse-und-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/vhs-schongau",
-          "kind": "course",
-          "parent_ref": null
         }
       ]
     },
@@ -2159,7 +2810,7 @@
       "sha256": "614e691d0444396735a2f667abb11f9acecc8f011ae2445a475a2d224ee71165",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -2200,7 +2851,7 @@
       "sha256": "bd77d0b8f6554e11f481026e4b10d5224dad0631103cf9babd07b9eac4801e96",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [
         {
@@ -2263,7 +2914,7 @@
       "sha256": "7d70b1a21f974b24cb61ee3d8b76964eb9f7d25d9bf81edbc14ce415928cd5cf",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-17",
       "events": [
         {
@@ -2435,11 +3086,11 @@
     "https://meine-flohmarkt-termine.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "c10c1a7898f4d1f59560498b3e11afb993eeb1b0b657b6825e5e99da495f1bc1",
+      "sha256": "6e619c7453d820c76cd5c3c42b5bef9869849d342c44057bc6fa3ce4a877dabc",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
@@ -2449,7 +3100,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -2460,8 +3111,8 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-13",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
@@ -2471,8 +3122,8 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-13",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
@@ -2482,8 +3133,8 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-13",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
@@ -2493,8 +3144,8 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-13",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
@@ -2504,7 +3155,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -2537,8 +3188,8 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-13",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
@@ -2548,49 +3199,76 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-13",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
     "https://veranstaltungen.pfaffen-winkel.de/peiting/": {
       "mode": "text",
       "reason": "",
-      "sha256": "66f09ffe032357839e8ffac5ffb50a57cab55fd5b32406f7101f42891e5d8489",
+      "sha256": "f39910a696e05cbc87ef16ce96df8466bb83d4b23775c35ebecdbcac79d5409b",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [
         {
-          "ref": "e2",
+          "ref": "e6",
           "parent_ref": null,
           "title": {
-            "de": "Mittagessen für Senioren im Gasthof Keppeler",
-            "en": "Lunch for seniors at Gasthof Keppeler"
+            "de": "Allgemeiner Lauf in der Peitinger Eishalle",
+            "en": "Public skating in the Peiting ice rink"
           },
           "description": {
-            "de": "Das Peitinger Seniorenteam lädt Senioren zum gemeinsamen Mittagessen mit einem Getränk ein.",
-            "en": "The Peiting senior team invites seniors to a shared lunch with one drink."
+            "de": "Öffentlicher Eislauf in der Eissporthalle Peiting.",
+            "en": "Public ice skating session at the Peiting ice sports hall."
           },
           "venue": {
-            "name": "Gasthof Keppeler",
+            "name": "Eissporthalle Peiting",
             "place": "Peiting",
-            "address": "Hauptplatz 15, 86971 Peiting"
+            "address": "Alfons-Peter-Str. 4, 86971 Peiting"
           },
           "schedule": {
-            "start_date": "2027-01-14",
-            "end_date": null,
-            "start_time": "11:30",
+            "start_date": "2026-12-23",
+            "end_date": "2027-01-01",
+            "start_time": null,
             "end_time": null,
             "all_day": false,
-            "dates": null,
-            "opening_hours": null
+            "dates": [
+              "2026-12-23",
+              "2026-12-26",
+              "2026-12-27",
+              "2026-12-29",
+              "2027-01-01"
+            ],
+            "opening_hours": [
+              {
+                "days": "2026-12-23",
+                "from": "14:30",
+                "to": "14:30"
+              },
+              {
+                "days": "2026-12-26,2026-12-27",
+                "from": "15:30",
+                "to": "15:30"
+              },
+              {
+                "days": "2026-12-29",
+                "from": "13:30",
+                "to": "13:30"
+              },
+              {
+                "days": "2027-01-01",
+                "from": "13:50",
+                "to": "13:50"
+              }
+            ]
           },
-          "primary_tag": "seniors",
+          "primary_tag": "sports",
           "tags": [
-            "seniors",
-            "food-drink"
+            "sports",
+            "family-kids"
           ],
           "status": "scheduled",
           "kind": "routine",
@@ -2599,42 +3277,53 @@
             {
               "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
               "primary": true
-            },
+            }
+          ]
+        },
+        {
+          "ref": "e7",
+          "parent_ref": null,
+          "title": {
+            "de": "Museum im Klösterle",
+            "en": "Museum im Klösterle"
+          },
+          "description": {
+            "de": "Öffnung des Museums im Klösterle mit ehrenamtlicher Betreuung.",
+            "en": "Opening of the Museum im Klösterle staffed by volunteers."
+          },
+          "venue": {
+            "name": "Museum im Klösterle",
+            "place": "Peiting",
+            "address": "Kapellenstr. 1, 86971 Peiting"
+          },
+          "schedule": {
+            "start_date": "2026-12-23",
+            "end_date": "2026-12-30",
+            "start_time": "14:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2026-12-23",
+              "2026-12-30"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "art-culture",
+          "tags": [
+            "art-culture"
+          ],
+          "status": "scheduled",
+          "kind": "offer",
+          "postponed_to_date": null,
+          "sources": [
             {
-              "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/einladung-zum-gemeinsamen-mittagessen-ef081c446fe6d7efae5fa559a08c8c109.html",
-              "primary": false
+              "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
+              "primary": true
             }
           ]
         }
       ],
       "seen": [
-        {
-          "id": "2026-12-19-im-reich-der-wildtiere-spuren-lesen-und-peiting",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2026-12-19-8-monate-unterwegs-mit-dem-campingbus-peiting",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2026-12-20-heimspiel-ec-peiting-selber-woelfe",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
-          "kind": "event",
-          "parent_ref": null
-        },
         {
           "id": "2026-12-20-weihnachtskonzert-der-knappschafts-und-peiting",
           "status": "scheduled",
@@ -2668,7 +3357,16 @@
           "start_date": null,
           "start_time": null,
           "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
-          "kind": "course",
+          "kind": "event",
+          "parent_ref": null
+        },
+        {
+          "id": "2027-01-14-mittagessen-fuer-senioren-im-gasthof-keppeler-peiting",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
+          "kind": "event",
           "parent_ref": null
         },
         {
@@ -2706,7 +3404,7 @@
       "sha256": "39bd79722488fa2a37ae0e28bc65acf25a3ded81f155da76ab935977c5d43d25",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-17",
       "events": [],
       "seen": [
@@ -2736,7 +3434,7 @@
       "sha256": "75b9c18f8c36b5ff540d3db62486d483334ae92dee32802031a46dbfdd92fe16",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-11-13",
       "events": [
         {
@@ -2861,11 +3559,11 @@
     "https://www.svhohenfurch.de/sportverein": {
       "mode": "text",
       "reason": "",
-      "sha256": "ee0177dc947ac7cbdfc4ff4ae422c6c8dbb4dab486e8d633ae439f9df9dfac3b",
+      "sha256": "3245b0bcff6cdd7a28776e73235d07afdad975160a1bee00cef73f9673ec7845",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": [
         {
@@ -2874,7 +3572,7 @@
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.svhohenfurch.de/sportverein",
-          "kind": "event",
+          "kind": "course",
           "parent_ref": null
         },
         {
@@ -2909,22 +3607,13 @@
     "https://www.vhs-pfaffenwinkel.de/vhs-peiting": {
       "mode": "text",
       "reason": "",
-      "sha256": "75fb4aff5bd9273ddf34773176f54607e29b8af7a67b3d91af508a2504b56757",
+      "sha256": "434b0df264f5623416e6738c26e1b39588361646a0358d41dc4b85978707d614",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": [
-        {
-          "id": "2026-12-19-im-reich-der-wildtiere-spuren-lesen-und-peiting",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting",
-          "kind": "course",
-          "parent_ref": null
-        },
         {
           "id": "2027-01-06-baeume-im-winter-gehoelze-auch-ohne-blaetter-peiting",
           "status": "scheduled",
@@ -3005,7 +3694,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
@@ -3013,11 +3702,11 @@
     "https://dav-peiting.de": {
       "mode": "text",
       "reason": "",
-      "sha256": "bef960cab5717f8a5345447d8d9cf09f235771048e54724d6a9e35932b68aabe",
+      "sha256": "271b7d7fa76420c2f96f05ca4f6a55c7b4f960e8a36aa0f39fd52354e2d75eca",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-13",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
@@ -3027,7 +3716,7 @@
       "sha256": "9600c5a700e790cc4a0cad438e7e9e5f6e273760ac7ccdb3021e100881a6be82",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -3038,7 +3727,7 @@
       "sha256": "10db03f05c9f1f0b8844270fb59c947bb1583c40431a21043e2c9833ae7b67ca",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-11-29",
       "events": [],
       "seen": [
@@ -3055,11 +3744,11 @@
     "https://www.trachtenverein-hohenfurch.de/startseite": {
       "mode": "text",
       "reason": "",
-      "sha256": "b12b86be038f07434001461b1e53000eb1eaa19a19a4de71e5aa7ef8bd3bd74d",
+      "sha256": "a5d4df6be3894d579ea9ceaa245c677eb343992f46cdb9b9c6c4fa1caee9b496",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-13",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
@@ -3069,8 +3758,8 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-13",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
@@ -3080,8 +3769,8 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-13",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
@@ -3091,8 +3780,8 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-13",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
@@ -3110,33 +3799,59 @@
     "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12": {
       "mode": "text",
       "reason": "",
-      "sha256": "859230ca5a6c363efa7cbb836d2bcd5746bb5d4d9c9af941e59bd0c71f3144e5",
+      "sha256": "a13387000e6b5cea8353d994f87a1a53acde3fe453d22f0d0f9a05063f1bee36",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-14",
-      "events": [],
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
+      "events": [
+        {
+          "ref": "e4",
+          "parent_ref": null,
+          "title": {
+            "de": "Flohmarkt in Peiting für Jedermann",
+            "en": "Flea market in Peiting"
+          },
+          "description": {
+            "de": "Flohmarkt am Parkplatz des Eisstadions Peiting für Schnäppchenjäger und Sammler.",
+            "en": "Flea market at the Peiting ice stadium car park for bargain hunters and collectors."
+          },
+          "venue": {
+            "name": "Eisstadion",
+            "place": "Peiting",
+            "address": "Alfons-Peter-Strasse 4, 86971 Peiting"
+          },
+          "schedule": {
+            "start_date": "2027-06-12",
+            "end_date": null,
+            "start_time": "07:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "market-festival",
+          "tags": [
+            "market-festival"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12",
+              "primary": true
+            },
+            {
+              "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/flohmarkt-in-peiting-fuer-jedermann-e8c1451c95e943ea09a864210750918fe.html",
+              "primary": false
+            }
+          ]
+        }
+      ],
       "seen": [
         {
-          "id": "2027-04-23-14-lange-museumsnacht-im-kloesterle-peiting",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
           "id": "2027-05-08-2-tages-flohmarkt-in-peiting-herzogsaegmuehle",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=12",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2027-06-04-sebastian-reich-amanda-purer-zufall-peiting",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -3149,22 +3864,13 @@
     "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24": {
       "mode": "text",
       "reason": "",
-      "sha256": "ab35967fa6d6b7808feb7e4a06a594f41b5d9558b0f36563b5b7a9c87c055823",
+      "sha256": "dfe0c32ecc3c0ee7dc8d1153d58a6bda5794ea6b700537226d5c6fd1f7a92b5c",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-14",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": [
-        {
-          "id": "2026-12-20-heimspiel-ec-peiting-selber-woelfe",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=24",
-          "kind": "event",
-          "parent_ref": null
-        },
         {
           "id": "2026-12-26-heimspiel-ec-peiting-esv-kaufbeuren",
           "status": "scheduled",
@@ -3215,42 +3921,134 @@
     "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=36": {
       "mode": "text",
       "reason": "",
-      "sha256": "67651b1e58fda088824538364e98c034b85712dda6a4cf9e43bbfc301928f8e7",
+      "sha256": "e3cad93d43ef51c2bbf4a0efe1335dda165727ebd2b882cb6074cecfdb506d1d",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-14",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
     "https://veranstaltungen.pfaffen-winkel.de/peiting/?os=48": {
       "mode": "text",
       "reason": "",
-      "sha256": "67651b1e58fda088824538364e98c034b85712dda6a4cf9e43bbfc301928f8e7",
+      "sha256": "439acb12023d70ae844726d8e3aaaf3c8df528262f00a1ebe7914c4be08aba1b",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-14",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
     "https://www.evangelische-termine.de/veranstaltungen?vid=1940": {
       "mode": "text",
       "reason": "",
-      "sha256": "9ecdbaa0752c77394bb78213680817d24b9c9c2c73625e39cbc79c7495d79296",
+      "sha256": "29d4f15504e363eb6f2bc14e6a4f84f850850ac6c6c7c0137136bb0b7823727d",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
-      "events": [],
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
+      "events": [
+        {
+          "ref": "e15",
+          "parent_ref": null,
+          "title": {
+            "de": "Seniorentreff mit Jahresbeginn",
+            "en": "Seniors' meeting: start of the year"
+          },
+          "description": {
+            "de": "Seniorentreff im Kirchenstüberl der Christuskirche Peiting, Jahresbeginn mit Pfarrerin B. Weggel.",
+            "en": "Seniors' meeting in the church parlour of the Christuskirche Peiting, new-year start with Pastor B. Weggel."
+          },
+          "venue": {
+            "name": "Kirchenstüberl in der Christuskirche",
+            "place": "Peiting",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-12",
+            "end_date": null,
+            "start_time": "14:00",
+            "end_time": "16:00",
+            "all_day": false,
+            "dates": [
+              "2027-01-12"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "seniors",
+          "tags": [
+            "seniors",
+            "religion"
+          ],
+          "status": "scheduled",
+          "kind": "routine",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
+              "primary": true
+            },
+            {
+              "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8026983.html?popup=3",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "e16",
+          "parent_ref": null,
+          "title": {
+            "de": "Ökumenisches Bibelgespräch",
+            "en": "Ecumenical Bible discussion"
+          },
+          "description": {
+            "de": "Gesprächsrunde anhand von Bibelabschnitten in der Kapelle Schöneckerhaus.",
+            "en": "Discussion group on Bible passages in the Schöneckerhaus chapel."
+          },
+          "venue": {
+            "name": "Kapelle Schöneckerhaus",
+            "place": "Peiting",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-13",
+            "end_date": null,
+            "start_time": "19:30",
+            "end_time": "21:00",
+            "all_day": false,
+            "dates": [
+              "2027-01-13"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "religion",
+          "tags": [
+            "religion"
+          ],
+          "status": "scheduled",
+          "kind": "routine",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
+              "primary": true
+            },
+            {
+              "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8291123.html?popup=3",
+              "primary": false
+            }
+          ]
+        }
+      ],
       "seen": [
         {
-          "id": "2026-12-18-film-des-monats-herzogsaegmuehle",
+          "id": "2026-12-23-oekumenisches-bibelgespraech-peiting",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-          "kind": "event",
+          "kind": "routine",
           "parent_ref": null
         },
         {
@@ -3261,15 +4059,6 @@
           "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
           "kind": "event",
           "parent_ref": null
-        },
-        {
-          "id": "2026-12-23-oekumenisches-bibelgespraech-peiting",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-          "kind": "routine",
-          "parent_ref": null
         }
       ]
     },
@@ -3279,7 +4068,7 @@
       "sha256": "4144735f19756e3cfe170c27fef0c64f595aeae68f08b64ad2c338d14f78b5a7",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-11-13",
       "events": [
         {
@@ -3353,22 +4142,22 @@
     "http://www.kleintierzuchtverein-peiting.de": {
       "mode": "text",
       "reason": "",
-      "sha256": "1c19a3cb5fc707c8c21879203afc5bcff03b9ec6f777eb39eb42d6120f018fb2",
+      "sha256": "23a284e96d8d7abf333d27e003bbf758d90e3377abf483634fd4c5558f467548",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-23",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
     "https://feuerwehr-peiting.de/termine/": {
       "mode": "text",
       "reason": "",
-      "sha256": "14be6001ab08a1d2f40e603b0da78f70e25af5efb1762f6bbde4433aad1ba142",
+      "sha256": "73c40a464bd5be9429b2f4bea6f2711b3ba4d8c28ee490fe40590e8768d3ff85",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": [
         {
@@ -3388,7 +4177,7 @@
       "sha256": "7d24e78e9d6114357cdd67b488c1c9ab59ba094eb052d0b46fa6f97157c1b84a",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-11-13",
       "events": [],
       "seen": []
@@ -3410,7 +4199,7 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-11-30",
       "events": [],
       "seen": []
@@ -3418,22 +4207,22 @@
     "https://www.herzogsaegmuehle.de/leben-im-dorf/aktuelles": {
       "mode": "text",
       "reason": "",
-      "sha256": "fd18aa5a74acdccb16294fc1f15c7a54bad2e00d8b637265fd5783de65d06dc4",
+      "sha256": "ffd41065da3b508360641007273634724fb1c81596a047d14455f05fe6054478",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-13",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
     "https://www.lernort-herzogsaegmuehle.de/veranstaltungen-und-projekte/2026": {
       "mode": "text",
       "reason": "",
-      "sha256": "bd12d16bbdf31ceb5e6e4d56ffae904a07b8fd7a506551d6bdf87a3cb25c9c5d",
+      "sha256": "8306ab75130b0cc0319975abe869d0e2655bbc40e337e289fec2cf2e1772ce1c",
       "version": 1,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-13",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
@@ -3443,8 +4232,8 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-16",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
@@ -3454,49 +4243,76 @@
       "sha256": "",
       "version": 1,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-16",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
     "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/": {
       "mode": "text",
       "reason": "",
-      "sha256": "8a6869ed2f9bc5988692cc436f5d8e66d82bd83127fcdfd18ac104e3842b581d",
+      "sha256": "f2e545a95e42dcf5939f9c1e482011c2bf0e9c7416d3d96a4eeb5ad9f4d2c649",
       "version": 1,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [
         {
-          "ref": "e12",
+          "ref": "e1",
           "parent_ref": null,
           "title": {
-            "de": "Mittagessen für Senioren im Gasthof Keppeler",
-            "en": "Lunch for seniors at Gasthof Keppeler"
+            "de": "Allgemeiner Lauf in der Peitinger Eishalle",
+            "en": "Public ice skating at Peiting ice rink"
           },
           "description": {
-            "de": "Das Peitinger Seniorenteam lädt zum gemeinsamen Mittagessen ein; ein Essen und ein Getränk für 13,50–15 Euro.",
-            "en": "The Peiting senior team invites seniors to a shared lunch; one meal and one drink for 13.50–15 EUR."
+            "de": "Öffentlicher Eislauf in der Eissporthalle Peiting zu mehreren Terminen über die Feiertage.",
+            "en": "Public skating sessions at the Peiting ice rink on several dates over the holidays."
           },
           "venue": {
-            "name": "Gasthof Keppeler",
+            "name": "Eissporthalle Peiting",
             "place": "Peiting",
-            "address": "Hauptplatz 15, 86971 Peiting"
+            "address": "Alfons-Peter-Str. 4, 86971 Peiting"
           },
           "schedule": {
-            "start_date": "2027-01-14",
-            "end_date": "2027-01-14",
-            "start_time": "11:30",
+            "start_date": "2026-12-23",
+            "end_date": "2027-01-01",
+            "start_time": null,
             "end_time": null,
             "all_day": false,
-            "dates": null,
-            "opening_hours": null
+            "dates": [
+              "2026-12-23",
+              "2026-12-26",
+              "2026-12-27",
+              "2026-12-29",
+              "2027-01-01"
+            ],
+            "opening_hours": [
+              {
+                "days": "2026-12-23",
+                "from": "14:30",
+                "to": "14:30"
+              },
+              {
+                "days": "2026-12-26,2026-12-27",
+                "from": "15:30",
+                "to": "15:30"
+              },
+              {
+                "days": "2026-12-29",
+                "from": "13:30",
+                "to": "13:30"
+              },
+              {
+                "days": "2027-01-01",
+                "from": "13:50",
+                "to": "13:50"
+              }
+            ]
           },
-          "primary_tag": "seniors",
+          "primary_tag": "sports",
           "tags": [
-            "seniors",
-            "food-drink"
+            "sports",
+            "family-kids"
           ],
           "status": "scheduled",
           "kind": "routine",
@@ -3505,42 +4321,53 @@
             {
               "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
               "primary": true
-            },
+            }
+          ]
+        },
+        {
+          "ref": "e2",
+          "parent_ref": null,
+          "title": {
+            "de": "Museum im Klösterle – Öffnungszeit",
+            "en": "Museum im Klösterle – opening hours"
+          },
+          "description": {
+            "de": "Das ehrenamtlich geführte Museum im Klösterle in Peiting ist ab 14 Uhr geöffnet.",
+            "en": "The volunteer-run Museum im Klösterle in Peiting is open from 2 pm."
+          },
+          "venue": {
+            "name": "Museum im Klösterle",
+            "place": "Peiting",
+            "address": "Kapellenstr. 1, 86971 Peiting"
+          },
+          "schedule": {
+            "start_date": "2026-12-23",
+            "end_date": "2026-12-30",
+            "start_time": "14:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2026-12-23",
+              "2026-12-30"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "art-culture",
+          "tags": [
+            "art-culture"
+          ],
+          "status": "scheduled",
+          "kind": "offer",
+          "postponed_to_date": null,
+          "sources": [
             {
-              "url": "http://veranstaltungen.pfaffen-winkel.de/peiting/einladung-zum-gemeinsamen-mittagessen-ef081c446fe6d7efae5fa559a08c8c109.html",
-              "primary": false
+              "url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
+              "primary": true
             }
           ]
         }
       ],
       "seen": [
-        {
-          "id": "2026-12-19-im-reich-der-wildtiere-spuren-lesen-und-peiting",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2026-12-19-8-monate-unterwegs-mit-dem-campingbus-peiting",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
-          "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2026-12-20-heimspiel-ec-peiting-selber-woelfe",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
-          "kind": "event",
-          "parent_ref": null
-        },
         {
           "id": "2026-12-20-weihnachtskonzert-der-knappschafts-und-peiting",
           "status": "scheduled",
@@ -3574,7 +4401,16 @@
           "start_date": null,
           "start_time": null,
           "source_url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
-          "kind": "event",
+          "kind": "course",
+          "parent_ref": null
+        },
+        {
+          "id": "2027-01-14-mittagessen-fuer-senioren-im-gasthof-keppeler-peiting",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://veranstaltungen.pfaffen-winkel.de/herzogsaegmuehle/",
+          "kind": "routine",
           "parent_ref": null
         },
         {
@@ -3609,11 +4445,11 @@
     "https://feuerwehr-peiting.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "358151c1d9caf37db41dd9edafd2b1cc7f34f0806a8fefdb6bb683ebcd897c03",
+      "sha256": "ea74808ed77c7c7e7e482f6b4a50eb1ca9aae036b0b95fa361d6296a313df6bd",
       "version": 1,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": [
         {
@@ -3633,7 +4469,7 @@
       "sha256": "d683f8a9f3819ebac1ad52215772452f10066c54c8b4373fcdfc9a34e839ba94",
       "version": 1,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-11-16",
       "events": [],
       "seen": []
@@ -3641,24 +4477,34 @@
     "https://www.rc72-peiting.de/termine/": {
       "mode": "text",
       "reason": "",
-      "sha256": "cde99d0b29274bdd0aa26d68d9ab70cff48127a08b259a083608ee27714ea92a",
+      "sha256": "fbd14fb1b8ba0c22677670fba0ebac1d3bd8a2e7ce851d7e336bb04f06aea120",
       "version": 1,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-16",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": []
     },
     "https://www.sc-hohenfurch.de": {
       "mode": "text",
       "reason": "",
-      "sha256": "dec39f07cc5ce460442bb3edbd7f89da9724f0330c7c0ce767fd567998c06b51",
+      "sha256": "1f44c922576550a7b09d50cd3cfcb54081fb90e85d217635c1009a9da3c74e05",
       "version": 1,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-23",
-      "last_changed": "2026-11-16",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
-      "seen": []
+      "seen": [
+        {
+          "id": "2027-01-02-skikurs-hohenfurch",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://www.sc-hohenfurch.de",
+          "kind": "event",
+          "parent_ref": null
+        }
+      ]
     },
     "https://aktuell.meinestadt.de/peiting": {
       "mode": "agent",
@@ -3674,11 +4520,11 @@
     "https://www.oberland.de/magazin/kultur/christkindlmaerkte-im-oberland": {
       "mode": "text",
       "reason": "",
-      "sha256": "766682749b4e071d99972ff6c4521167f34c32043ba41418715b540885e7f923",
+      "sha256": "4368577ee5e6a5e811eaad53a7605d8c91b4ef96ed0e7e730af87b0a7ebd5519",
       "version": 1,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
       "seen": [
         {
@@ -3698,7 +4544,7 @@
       "sha256": "6e541e0edf8f72e90b25db15f338276b9a42bc2743cf01290004cf69b1b97b0e",
       "version": 1,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-03",
       "events": [
         {
@@ -3796,157 +4642,54 @@
     "https://www.vhs-pfaffenwinkel.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "8172bf9dce3090cd5a5912ee8949a9f36d6d58adb31ed417d1577c71973b9eff",
+      "sha256": "c33d9e0d38c153dfe1300c9af6f60114c8112152531eaa86f83f87fd4d043217",
       "version": 1,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
       "events": [],
-      "seen": []
+      "seen": [
+        {
+          "id": "2027-01-29-italienisch-fuer-urlauber-wochenendkurs-mit-peiting",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://www.vhs-pfaffenwinkel.de/",
+          "kind": "course",
+          "parent_ref": null
+        }
+      ]
     },
     "https://www.trachtenverein-peiting.de/aktuelle-termine-2/": {
       "mode": "text",
       "reason": "",
-      "sha256": "14b027dd0e2ec6bfb1040dc48cd23362a472520eb2b6b0a1520ddf6c5bb5a6d2",
+      "sha256": "8796a235f0e42825a6e9a1a1591ab4154e49bc1d8821af48a77423ab3dde8495",
       "version": 1,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-17",
-      "last_changed": "2026-12-10",
-      "events": [
-        {
-          "ref": "e1",
-          "parent_ref": null,
-          "title": {
-            "de": "Gauadventsingen",
-            "en": "Gau Advent Singing"
-          },
-          "description": {
-            "de": "Gauadventsingen des Trachtenvereins in der Kirche St. Stephan in Burggen.",
-            "en": "Regional Advent singing event of the costume associations at St. Stephan church in Burggen."
-          },
-          "venue": {
-            "name": "St. Stephan Burggen",
-            "place": "Peiting",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2026-12-20",
-            "end_date": null,
-            "start_time": null,
-            "end_time": null,
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "concert",
-          "tags": [
-            "concert",
-            "art-culture"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
-              "primary": true
-            },
-            {
-              "url": "https://www.trachtenverein-peiting.de/events/gauadventsingen-2026/",
-              "primary": false
-            }
-          ]
-        },
-        {
-          "ref": "e2",
-          "parent_ref": null,
-          "title": {
-            "de": "Weißwurstessen",
-            "en": "Weisswurst Breakfast"
-          },
-          "description": {
-            "de": "Weißwurstessen des Trachtenvereins im Trachtenheim „zum Buchberger“.",
-            "en": "Weisswurst meal hosted by the Trachtenverein at its Trachtenheim „zum Buchberger“."
-          },
-          "venue": {
-            "name": "Trachtenheim „zum Buchberger“",
-            "place": "Peiting",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2027-01-08",
-            "end_date": null,
-            "start_time": null,
-            "end_time": null,
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "food-drink",
-          "tags": [
-            "food-drink"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
-              "primary": true
-            },
-            {
-              "url": "https://www.trachtenverein-peiting.de/events/weisswurstessen-202701/",
-              "primary": false
-            }
-          ]
-        },
-        {
-          "ref": "e3",
-          "parent_ref": null,
-          "title": {
-            "de": "Weißwurstessen",
-            "en": "Weisswurst Breakfast"
-          },
-          "description": {
-            "de": "Weißwurstessen des Trachtenvereins im Trachtenheim „zum Buchberger“.",
-            "en": "Weisswurst meal hosted by the Trachtenverein at its Trachtenheim „zum Buchberger“."
-          },
-          "venue": {
-            "name": "Trachtenheim „zum Buchberger“",
-            "place": "Peiting",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2027-02-05",
-            "end_date": null,
-            "start_time": null,
-            "end_time": null,
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "food-drink",
-          "tags": [
-            "food-drink"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
-              "primary": true
-            },
-            {
-              "url": "https://www.trachtenverein-peiting.de/events/weisswurstessen-202702/",
-              "primary": false
-            }
-          ]
-        }
-      ],
+      "last_seen": "2026-12-21",
+      "last_changed": "2026-12-21",
+      "events": [],
       "seen": [
         {
           "id": "2026-12-20-weihnachtskonzert-der-knappschafts-und-peiting",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
+          "kind": "event",
+          "parent_ref": null
+        },
+        {
+          "id": "2027-01-08-weisswurstessen-peiting",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
+          "kind": "event",
+          "parent_ref": null
+        },
+        {
+          "id": "2027-02-05-weisswurstessen-peiting",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -3962,7 +4705,7 @@
       "sha256": "3a8a076525ed661b9ecfb3dabb2d6edf9c416c5ff823cbe6ce87a9dbe673acde",
       "version": 1,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
       "last_changed": "2026-12-14",
       "events": [],
       "seen": []
