@@ -34,8 +34,8 @@ jobs:                                   # format: off | daily | weekly:mon,thu |
   build: "daily"                        # rebuild daily so "today" is correct
 
 models:                                 # Claude model IDs per step
-  discovery: "claude-sonnet-5-5"
-  events: "claude-sonnet-5-5"
+  discovery: "claude-sonnet-5-6"
+  events: "claude-sonnet-5-6"
   merge: "claude-haiku-5-5"
 
 ai:
