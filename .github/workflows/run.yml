@@ -47,7 +47,7 @@ jobs:
       INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # only for ai.auth: api_key
       DISABLE_AUTOUPDATER: "1"
-      CLAUDE_CODE_VERSION: "2.1.323"   # pinned: the pipeline relies on its flags and JSON output; bump after a Crawl check
+      CLAUDE_CODE_VERSION: "2.1.355"   # pinned: the pipeline relies on its flags and JSON output; bump after a Crawl check
       PYTHONUNBUFFERED: "1"
       # every AI answer and (subscription mode) the transcript of each call, kept 7 days
       # as the artifact "ai-recordings" for checking what the AI searched and read

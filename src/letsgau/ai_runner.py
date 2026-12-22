@@ -55,7 +55,9 @@ FILES_DIR = "files"
 
 # Estimates for the job summary (USD per million tokens), see docs/OPERATIONS.md.
 PRICES_PER_MTOK = {
+    "claude-opus-5-6": (4.0, 20.0),
     "claude-opus-5-5": (4.0, 20.0),
+    "claude-sonnet-5-6": (2.0, 10.0),
     "claude-sonnet-5-5": (2.0, 10.0),
     "claude-haiku-5-5": (0.10, 0.50),
 }
@@ -429,6 +431,13 @@ class ApiRunner:
                 message = stream.get_final_message()
             _record(request.step, message.model_dump(mode="json"))
             usage = usage.add(_api_usage(message, request.model))
+            # Checked before the content: a stopped answer can hold a cut-off submit_result.
+            if message.stop_reason == "refusal":
+                raise AiError(f"{request.step}: the model refused ({message.stop_details})")
+            if message.stop_reason == "max_tokens":
+                raise AiError(f"{request.step}: answer exceeded {API_MAX_TOKENS} tokens")
+            if message.stop_reason == "schema_enforcement_failed":
+                raise AiError(f"{request.step}: the answer did not match the schema")
             for block in message.content:
                 if block.type == "server_tool_use" and block.name == "web_fetch":
                     url = (block.input or {}).get("url")
@@ -439,10 +448,6 @@ class ApiRunner:
                         update={"duration_s": round(time.monotonic() - started, 1)}
                     )
                     return AiResult(data=dict(block.input), usage=usage, fetched_urls=fetched)
-            if message.stop_reason == "refusal":
-                raise AiError(f"{request.step}: the model refused ({message.stop_details})")
-            if message.stop_reason == "max_tokens":
-                raise AiError(f"{request.step}: answer exceeded {API_MAX_TOKENS} tokens")
             messages.append({"role": "assistant", "content": message.content})
             if message.stop_reason != "pause_turn":
                 messages.append(

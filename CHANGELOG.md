@@ -24,6 +24,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Models: discovery and the event crawl use `claude-sonnet-5-6` instead of
+  `claude-sonnet-5-5` (same price); the Claude Code CLI is pinned to 2.1.355, which knows
+  the model. API mode rejects answers that were cut off or did not match the schema.
 - Discovery: a source the AI cannot tie to one of the municipalities (often a page in a
   neighbouring town) gets no places instead of the places of its batch, so the crawl never
   reads it for the wrong ones.

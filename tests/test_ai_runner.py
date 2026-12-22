@@ -25,7 +25,7 @@ def _fixture(name: str) -> Any:
 def _request(**kw: Any) -> AiRequest:
     values: dict[str, Any] = {
         "step": "events batch 1/1",
-        "model": "claude-sonnet-5-5",
+        "model": "claude-sonnet-5-6",
         "prompt": "Find events.",
         "schema": answer_schema(TAGS),
         "blocked_domains": ["example-spam.de"],
@@ -69,7 +69,7 @@ def test_answer_schema_is_strict_and_uses_tag_enum() -> None:
 def test_cli_command_restricts_tools_and_blocks_domains() -> None:
     cmd = ClaudeCodeRunner().command(_request(system="Be thorough."))
     assert cmd[:2] == ["claude", "-p"]
-    assert cmd[cmd.index("--model") + 1] == "claude-sonnet-5-5"
+    assert cmd[cmd.index("--model") + 1] == "claude-sonnet-5-6"
     assert cmd[cmd.index("--output-format") + 1] == "json"
     assert json.loads(cmd[cmd.index("--json-schema") + 1]) == answer_schema(TAGS)
     assert cmd[cmd.index("--tools") + 1] == "WebSearch,WebFetch"
@@ -202,7 +202,7 @@ def test_api_runner_resumes_pause_turn_and_returns_submitted_result() -> None:
     assert tools["web_fetch"]["type"] == "web_fetch_20260209"
     assert tools["web_fetch"]["blocked_domains"] == ["example-spam.de"]
     assert tools["submit_result"]["strict"] is True
-    assert first["model"] == "claude-sonnet-5-5"
+    assert first["model"] == "claude-sonnet-5-6"
     assert first["fallbacks"] == "default"
     # pause_turn: the paused assistant turn is sent back without an extra user message.
     assert len(second["messages"]) == 2
@@ -214,7 +214,7 @@ def test_api_runner_reminds_to_submit_after_plain_answer() -> None:
         "id": "msg_x",
         "type": "message",
         "role": "assistant",
-        "model": "claude-sonnet-5-5",
+        "model": "claude-sonnet-5-6",
         "stop_reason": "end_turn",
         "stop_sequence": None,
         "content": [{"type": "text", "text": "I found some events."}],
@@ -234,7 +234,7 @@ def test_api_runner_refusal_raises() -> None:
         "id": "msg_r",
         "type": "message",
         "role": "assistant",
-        "model": "claude-sonnet-5-5",
+        "model": "claude-sonnet-5-6",
         "stop_reason": "refusal",
         "stop_sequence": None,
         "content": [],
@@ -242,6 +242,27 @@ def test_api_runner_refusal_raises() -> None:
     }
     with pytest.raises(AiError, match="refused"):
         ApiRunner(client=FakeClient([refusal])).run(_request())
+
+
+@pytest.mark.parametrize(
+    ("stop_reason", "match"),
+    [("schema_enforcement_failed", "did not match the schema"), ("max_tokens", "exceeded")],
+)
+def test_api_runner_rejects_cut_off_submit(stop_reason: str, match: str) -> None:
+    cut_off = {
+        "id": "msg_s",
+        "type": "message",
+        "role": "assistant",
+        "model": "claude-sonnet-5-6",
+        "stop_reason": stop_reason,
+        "stop_sequence": None,
+        "content": [
+            {"type": "tool_use", "id": "toolu_1", "name": "submit_result", "input": {"events": []}}
+        ],
+        "usage": {"input_tokens": 10, "output_tokens": 10},
+    }
+    with pytest.raises(AiError, match=match):
+        ApiRunner(client=FakeClient([cut_off])).run(_request())
 
 
 def test_api_runner_needs_key(monkeypatch: pytest.MonkeyPatch) -> None:

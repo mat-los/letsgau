@@ -143,7 +143,7 @@ def test_discovery_extends_sources_and_writes_suggestions(
     result = discovery.run(config, runner=runner, data_dir=data_dir, today=TODAY)
 
     # 7 municipalities (Herzogsägmühle belongs to Peiting) in batches of 6 -> 2 Opus calls
-    assert [r.model for r in runner.requests] == ["claude-sonnet-5-5"] * 2
+    assert [r.model for r in runner.requests] == ["claude-sonnet-5-6"] * 2
     assert runner.requests[0].blocked_domains == ["example-spam.de"]
     prompt = runner.requests[0].prompt
     assert "- Peiting (including Herzogsägmühle)" in prompt

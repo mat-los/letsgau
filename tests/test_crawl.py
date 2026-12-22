@@ -452,7 +452,7 @@ def test_run_writes_valid_events_for_28_days(config: Config, data_dir: Path) -> 
     assert state.last_usage["events"].requests == 2
     assert "events" in state.last_run
     # 8 places in batches of 6 -> 2 AI calls with the sonnet model
-    assert [r.model for r in runner.requests] == ["claude-sonnet-5-5"] * 2
+    assert [r.model for r in runner.requests] == ["claude-sonnet-5-6"] * 2
     assert "Schongau" in runner.requests[0].prompt and "Burggen" in runner.requests[1].prompt
     assert runner.requests[0].blocked_domains == ["example-spam.de"]
 

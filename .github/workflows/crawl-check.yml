@@ -36,7 +36,7 @@ jobs:
       LIMIT_PLACES: ${{ inputs.limit_places || '3' }}
       LETSGAU_RECORD_DIR: ${{ github.workspace }}/recordings
       DISABLE_AUTOUPDATER: "1"
-      CLAUDE_CODE_VERSION: "2.1.323"   # pinned: the pipeline relies on its flags and JSON output; bump after a Crawl check
+      CLAUDE_CODE_VERSION: "2.1.355"   # pinned: the pipeline relies on its flags and JSON output; bump after a Crawl check
       PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v7
