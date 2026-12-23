@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T12:52:45Z",
+  "updated_at": "2026-12-23T14:24:11Z",
   "pages": {
     "https://www.schongau.de/veranstaltungen": {
       "mode": "agent",
@@ -2225,7 +2225,7 @@
     "https://www.bayregio-wm.de/veranstaltungen/": {
       "mode": "text",
       "reason": "",
-      "sha256": "34cc5a122d8f55a2a286ce28ff5c7611b8a91bbf9f4e2347edd932b74e7d8f79",
+      "sha256": "f88c31bc119ba9913a7f1e60f74a89c402e1802e8f7460585e93be4cc0db1603",
       "version": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-12-23",
@@ -4820,7 +4820,7 @@
     "https://www.vhs-pfaffenwinkel.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "799693cf04e4544ab9262b71109bc7d2790ac3106578c3a980c8434760a17563",
+      "sha256": "8efc3996d0874fa55efbbfabe318eee97f599b1bb46f3577b7d07f0047e18882",
       "version": 1,
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-23",
@@ -4901,6 +4901,50 @@
       "seen": []
     },
     "https://pretix.eu/": {
+      "mode": "agent",
+      "reason": "no dates in the text (loaded by JavaScript?)",
+      "sha256": "",
+      "version": 1,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "last_changed": "2026-12-23",
+      "events": [],
+      "seen": []
+    },
+    "https://veranstaltungen.meinestadt.de/schongau/konzerte/alle": {
+      "mode": "agent",
+      "reason": "download failed: HTTP Error 403: Forbidden",
+      "sha256": "",
+      "version": 1,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "last_changed": "2026-12-23",
+      "events": [],
+      "seen": []
+    },
+    "https://www.eventim.de/cityd/peiting-3451/": {
+      "mode": "agent",
+      "reason": "download failed: The read operation timed out",
+      "sha256": "",
+      "version": 1,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "last_changed": "2026-12-23",
+      "events": [],
+      "seen": []
+    },
+    "https://altlandkreis.biz/": {
+      "mode": "agent",
+      "reason": "no dates in the text (loaded by JavaScript?)",
+      "sha256": "",
+      "version": 1,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "last_changed": "2026-12-23",
+      "events": [],
+      "seen": []
+    },
+    "https://www.xaver-peiting.de/": {
       "mode": "agent",
       "reason": "no dates in the text (loaded by JavaScript?)",
       "sha256": "",

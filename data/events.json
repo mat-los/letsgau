@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T12:53:29Z",
+  "updated_at": "2026-12-23T14:25:11Z",
   "events": [
     {
       "id": "2026-11-13-museumsfuehrung-ja-so-ist-war-das-leben-schongau",
@@ -670,6 +670,12 @@
           "primary": false,
           "first_seen": "2026-12-22",
           "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://altlandkreis.biz/event-type-2/peiting/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-13",
@@ -856,7 +862,7 @@
       "venue": {
         "name": "Eissporthalle Peiting",
         "place": "Peiting",
-        "address": "Alfons-Peter-Str. 4, 86971 Peiting"
+        "address": "Alfons-Peter-Str. 4"
       },
       "schedule": {
         "start_date": "2026-12-23",
@@ -917,6 +923,12 @@
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/region/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/allgemeiner-lauf-in-der-peitinger-eishalle-eb814cb2a268c622d42ba5b28ee5d2e5c.html",
           "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
@@ -1085,16 +1097,16 @@
       "parent_id": null,
       "title": {
         "de": "Weihnachtliche Weisen unterm Christbaum mit Glühweinverkauf",
-        "en": "Christmas Tunes under the Christmas Tree with Mulled Wine"
+        "en": "Christmas tunes under the tree with mulled wine"
       },
       "description": {
-        "de": "Landjugend und Blaskapelle spielen nach der Christmette (ca. Mitternacht) am Marienplatz an der Linde, dazu Glühwein.",
-        "en": "Landjugend and brass band play after Christmas Mass (around midnight) at the lime tree on Marienplatz, with mulled wine."
+        "de": "Landjugend und Blaskapelle laden nach der Christmette (ca. Mitternacht) zu Weihnachtsmusik unterm Christbaum mit Glühwein ein.",
+        "en": "The rural youth group and brass band offer Christmas music under the tree with mulled wine after midnight mass (around midnight)."
       },
       "venue": {
-        "name": "Marienplatz / an der Linde",
+        "name": "Marienplatz, an der Linde",
         "place": "Altenstadt",
-        "address": null
+        "address": "Marienplatz"
       },
       "schedule": {
         "start_date": "2026-12-24",
@@ -1108,8 +1120,8 @@
       "primary_tag": "concert",
       "tags": [
         "concert",
-        "food-drink",
-        "market-festival"
+        "market-festival",
+        "food-drink"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -1141,6 +1153,50 @@
         }
       ],
       "first_seen": "2026-12-07",
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "2026-12-24-wochenmarkt-schongau-vorverlegt-wegen-feiertag",
+      "parent_id": null,
+      "title": {
+        "de": "Wochenmarkt Schongau (vorverlegt wegen Feiertag)",
+        "en": "Schongau Weekly Market (moved due to holiday)"
+      },
+      "description": {
+        "de": "Wochenmarkt auf dem Marienplatz, wegen des Feiertags am Freitag auf Donnerstag vorverlegt.",
+        "en": "Weekly market on Marienplatz, brought forward to Thursday because Friday is a public holiday."
+      },
+      "venue": {
+        "name": "Marienplatz",
+        "place": "Schongau",
+        "address": "Marienplatz, 86956 Schongau"
+      },
+      "schedule": {
+        "start_date": "2026-12-24",
+        "end_date": null,
+        "start_time": "07:30",
+        "end_time": "13:00",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "market-festival",
+      "tags": [
+        "market-festival",
+        "food-drink"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.schongau.de/de/Schongau-erleben/Wochenmarkt",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
       "last_verified": "2026-12-23"
     },
     {
@@ -1986,6 +2042,12 @@
           "primary": false,
           "first_seen": "2026-12-07",
           "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://altlandkreis.biz/event-type-2/schongau/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-10",
@@ -2187,6 +2249,55 @@
         }
       ],
       "first_seen": "2026-11-10",
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "2026-12-27-christbaumkugelschiessen-des-schuetzenvereins-altenstadt",
+      "parent_id": null,
+      "title": {
+        "de": "Christbaumkugelschießen des Schützenvereins Altenstadt",
+        "en": "Christmas bauble shooting by Schützenverein Altenstadt"
+      },
+      "description": {
+        "de": "Christbaumkugelschießen im Schützenheim Altenstadt.",
+        "en": "Christmas bauble shooting at the Altenstadt shooting club house."
+      },
+      "venue": {
+        "name": "Schützenheim",
+        "place": "Altenstadt",
+        "address": "86972 Altenstadt"
+      },
+      "schedule": {
+        "start_date": "2026-12-27",
+        "end_date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "sports",
+      "tags": [
+        "sports"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://veranstaltungen.pfaffen-winkel.de/altenstadt/",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "http://veranstaltungen.pfaffen-winkel.de/altenstadt/schuetzenverein-altenstadt-christbaumkugelschiessen-e49e662363e0cb16005cfb53f6f54aeb2.html",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
       "last_verified": "2026-12-23"
     },
     {
@@ -2754,56 +2865,6 @@
       "last_verified": "2026-12-23"
     },
     {
-      "id": "2026-12-31-vernissage-selbstgemalter-bilder-zur-jahreslosung-herzogsaegmuehle",
-      "parent_id": null,
-      "title": {
-        "de": "Vernissage selbstgemalter Bilder zur Jahreslosung 2027",
-        "en": "Vernissage of self-painted pictures for the 2027 annual motto"
-      },
-      "description": {
-        "de": "Beim Altjahresabend-Gottesdienst in Herzogsägmühle werden selbstgemalte Bilder zur Jahreslosung 2027 präsentiert.",
-        "en": "Self-painted pictures for the 2027 annual motto are presented at the New Year's Eve service in Herzogsägmühle."
-      },
-      "venue": {
-        "name": "Martinskirche Herzogsägmühle",
-        "place": "Herzogsägmühle",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2026-12-31",
-        "end_date": null,
-        "start_time": "17:00",
-        "end_time": null,
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "art-culture",
-      "tags": [
-        "art-culture",
-        "religion"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.schongau-evangelisch.de/",
-          "primary": true,
-          "first_seen": "2026-12-23",
-          "last_seen": "2026-12-23"
-        },
-        {
-          "url": "https://www.schongau-evangelisch.de/gottesdienste-zum-jahreswechsel",
-          "primary": false,
-          "first_seen": "2026-12-23",
-          "last_seen": "2026-12-23"
-        }
-      ],
-      "first_seen": "2026-12-23",
-      "last_verified": "2026-12-23"
-    },
-    {
       "id": "2026-12-31-silvester-im-gasthof-janser-schongau",
       "parent_id": null,
       "title": {
@@ -3106,7 +3167,7 @@
         "sports"
       ],
       "status": "scheduled",
-      "kind": "event",
+      "kind": "course",
       "postponed_to": null,
       "sources": [
         {
@@ -3119,6 +3180,12 @@
           "url": "https://www.sc-hohenfurch.de",
           "primary": false,
           "first_seen": "2026-12-21",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.sc-hohenfurch.de/",
+          "primary": false,
+          "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
         }
       ],
@@ -3329,12 +3396,12 @@
       "id": "2027-01-04-eine-zauber-hafte-nacht-rauhnaechte-im-stadtmuseum-schongau",
       "parent_id": null,
       "title": {
-        "de": "Eine zauber-hafte Nacht! – Rauhnächte-Führung",
-        "en": "A magical night! – Rauhnächte tour"
+        "de": "Eine zauber-hafte Nacht – Veranstaltung zu den Rauhnächten",
+        "en": "Eine zauber-hafte Nacht – an evening for the Rauhnächte"
       },
       "description": {
-        "de": "Besondere Führung im Stadtmuseum zu den Rauhnächten. 15 € pro Person.",
-        "en": "Special museum tour about the Rauhnächte. 15 € per person."
+        "de": "Abend im Stadtmuseum zu den Rauhnächten, musikalisch begleitet von vier Musikern mit Ziach, Gitarre, Zither und Harfe. 15 € pro Person.",
+        "en": "An evening at the town museum on the Rauhnächte (the nights between the years), with four musicians on accordion, guitar, zither and harp. €15 per person."
       },
       "venue": {
         "name": "Stadtmuseum Schongau",
@@ -3343,7 +3410,7 @@
       },
       "schedule": {
         "start_date": "2027-01-04",
-        "end_date": "2027-01-04",
+        "end_date": null,
         "start_time": "19:30",
         "end_time": null,
         "all_day": false,
@@ -3353,6 +3420,7 @@
       "primary_tag": "art-culture",
       "tags": [
         "art-culture",
+        "concert",
         "talk-workshop"
       ],
       "status": "scheduled",
@@ -3890,55 +3958,6 @@
       "last_verified": "2026-12-23"
     },
     {
-      "id": "2027-01-08-weisswurstessen-peiting",
-      "parent_id": null,
-      "title": {
-        "de": "Weißwurstessen",
-        "en": "Weisswurst Breakfast"
-      },
-      "description": {
-        "de": "Weißwurstessen des Trachtenvereins im Trachtenheim „zum Buchberger“.",
-        "en": "Weisswurst meal hosted by the Trachtenverein at its Trachtenheim „zum Buchberger“."
-      },
-      "venue": {
-        "name": "Trachtenheim „zum Buchberger“",
-        "place": "Peiting",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2027-01-08",
-        "end_date": null,
-        "start_time": null,
-        "end_time": null,
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "food-drink",
-      "tags": [
-        "food-drink"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
-          "primary": true,
-          "first_seen": "2026-12-10",
-          "last_seen": "2026-12-23"
-        },
-        {
-          "url": "https://www.trachtenverein-peiting.de/events/weisswurstessen-202701/",
-          "primary": false,
-          "first_seen": "2026-12-10",
-          "last_seen": "2026-12-17"
-        }
-      ],
-      "first_seen": "2026-12-10",
-      "last_verified": "2026-12-23"
-    },
-    {
       "id": "2027-01-08-wochenmarkt-schongau",
       "parent_id": null,
       "title": {
@@ -4113,6 +4132,12 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/event/barrel-selection-whisky-tasting/",
+          "primary": false,
+          "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
         }
       ],
@@ -4660,6 +4685,49 @@
         }
       ],
       "first_seen": "2026-12-21",
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "2027-01-12-frauenstammtisch-der-fu-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Frauenstammtisch der FU Peiting",
+        "en": "FU Peiting women's get-together"
+      },
+      "description": {
+        "de": "Offener Stammtisch der Frauen-Union Peiting im Central Café; Gäste sind willkommen.",
+        "en": "Open regulars' table of the Frauen-Union Peiting at Central Café; guests are welcome."
+      },
+      "venue": {
+        "name": "Central Café Bistro Bar",
+        "place": "Peiting",
+        "address": "Hauptplatz 5, 86971 Peiting"
+      },
+      "schedule": {
+        "start_date": "2027-01-12",
+        "end_date": null,
+        "start_time": "15:00",
+        "end_time": "17:00",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "talk-workshop",
+      "tags": [
+        "talk-workshop"
+      ],
+      "status": "scheduled",
+      "kind": "routine",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://altlandkreis.biz/events/frauenstammtisch-der-fu-peiting-2/",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
       "last_verified": "2026-12-23"
     },
     {
@@ -5787,6 +5855,12 @@
           "primary": false,
           "first_seen": "2026-12-22",
           "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://veranstaltungen.meinestadt.de/schongau",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-12-22",
@@ -5963,6 +6037,12 @@
           "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://altlandkreis.biz/events/faschings-secondhand-kleidermarkt/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-12-21",
@@ -6062,13 +6142,13 @@
           "url": "https://veranstaltungen.meinestadt.de/peiting/freizeit-ausflug/alle",
           "primary": false,
           "first_seen": "2026-12-22",
-          "last_seen": "2026-12-22"
+          "last_seen": "2026-12-23"
         },
         {
           "url": "https://veranstaltungen.meinestadt.de/schongau/freizeit-ausflug/essen-trinken",
           "primary": false,
           "first_seen": "2026-12-22",
-          "last_seen": "2026-12-22"
+          "last_seen": "2026-12-23"
         },
         {
           "url": "https://veranstaltungen.meinestadt.de/peiting/freizeit-ausflug/essen-trinken",
@@ -6225,6 +6305,12 @@
           "primary": true,
           "first_seen": "2026-11-19",
           "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-19",
@@ -6327,6 +6413,59 @@
         {
           "url": "https://pretix.eu/ecpeiting/",
           "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "2027-01-20-treffen-der-fotogruppe-altenstadt",
+      "parent_id": null,
+      "title": {
+        "de": "Treffen der Fotogruppe Altenstadt",
+        "en": "Altenstadt photo group meeting"
+      },
+      "description": {
+        "de": "Offener, kostenloser Fotoabend für alle mit Kamera oder Smartphone.",
+        "en": "Open, free photography evening for anyone with a camera or smartphone."
+      },
+      "venue": {
+        "name": "Gemeindezentrum Miteinander (MIZ)",
+        "place": "Altenstadt",
+        "address": "Schulweg 10, 86972 Altenstadt"
+      },
+      "schedule": {
+        "start_date": "2027-01-20",
+        "end_date": "2027-03-03",
+        "start_time": "19:30",
+        "end_time": "21:00",
+        "all_day": false,
+        "dates": [
+          "2027-01-20",
+          "2027-02-03",
+          "2027-03-03"
+        ],
+        "opening_hours": null
+      },
+      "primary_tag": "art-culture",
+      "tags": [
+        "art-culture"
+      ],
+      "status": "scheduled",
+      "kind": "routine",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://altlandkreis.biz/events/treffen-fotogruppe-altenstadt/",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://altlandkreis.biz/event-type-2/altenstadt/",
+          "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
         }
@@ -6528,8 +6667,8 @@
         "en": "Brewing course at Schongauer Brauhaus"
       },
       "description": {
-        "de": "Bierbraukurs von 11 bis etwa 17 Uhr. Buchung über einen Gutschein, Anmeldung zum Termin per E-Mail beim Brauhaus.",
-        "en": "Beer brewing course from 11:00 to about 17:00. Booked with a voucher; register for a date by email with the brewery."
+        "de": "Ganztägiger Braukurs zum Buchen, von 11 bis etwa 17 Uhr, an mehreren Terminen.",
+        "en": "Bookable full-day beer brewing course, from 11:00 to about 17:00, offered on several dates."
       },
       "venue": {
         "name": "Schongauer Brauhaus",
@@ -6560,6 +6699,49 @@
       "sources": [
         {
           "url": "https://brauhaus-schongau.de/braukurse/",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "2027-01-23-neujahrsempfang-der-csu-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Neujahrsempfang der CSU Peiting",
+        "en": "CSU Peiting New Year reception"
+      },
+      "description": {
+        "de": "25. Neujahrsempfang des CSU-Ortsverbands mit Ehrengast Manfred Weber; alle Interessierten sind eingeladen.",
+        "en": "25th New Year reception of the local CSU branch with guest of honour Manfred Weber; open to everyone interested."
+      },
+      "venue": {
+        "name": "SparkassenSaal",
+        "place": "Peiting",
+        "address": "Hauptplatz 5, 86971 Peiting"
+      },
+      "schedule": {
+        "start_date": "2027-01-23",
+        "end_date": null,
+        "start_time": "14:00",
+        "end_time": "17:00",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "talk-workshop",
+      "tags": [
+        "talk-workshop"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://altlandkreis.biz/events/neujahrsempfang-der-csu-peiting/",
           "primary": true,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
@@ -6649,6 +6831,12 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
         }
       ],
@@ -6900,22 +7088,22 @@
       "id": "2027-01-27-gedenkfeier-fuer-die-opfer-und-verfolgten-der-ns-herzogsaegmuehle",
       "parent_id": null,
       "title": {
-        "de": "Gedenkfeier für die Opfer und Verfolgten der NS-Gesundheitspolitik",
-        "en": "Commemoration for the victims and persecuted of Nazi health policy"
+        "de": "Gedenkfeier für die Opfer der NS-Gesundheitspolitik 1936–1945",
+        "en": "Commemoration for victims of Nazi health policy 1936–1945"
       },
       "description": {
-        "de": "Gedenkfeier im Diakoniedorf Herzogsägmühle für die Opfer und Verfolgten der NS-Gesundheitspolitik.",
-        "en": "Commemoration ceremony in the Herzogsägmühle diaconal village for victims and persecuted people of Nazi health policy."
+        "de": "Gedenken am Denkmal in Herzogsägmühle an die Verfolgten der NS-Gesundheitspolitik, mit Lesung und Kerzen. Eintritt frei.",
+        "en": "Remembrance at the Herzogsägmühle memorial for those persecuted by Nazi health policy, with a reading and candles. Free."
       },
       "venue": {
-        "name": null,
+        "name": "Denkmal Herzogsägmühle",
         "place": "Herzogsägmühle",
-        "address": null
+        "address": "Von-Kahl-Str. 1, 86971 Peiting"
       },
       "schedule": {
         "start_date": "2027-01-27",
         "end_date": null,
-        "start_time": null,
+        "start_time": "15:00",
         "end_time": null,
         "all_day": false,
         "dates": null,
@@ -6940,6 +7128,18 @@
           "primary": false,
           "first_seen": "2026-12-14",
           "last_seen": "2026-12-14"
+        },
+        {
+          "url": "https://www.herzogsaegmuehle.de/veranstaltungen",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://altlandkreis.biz/events/gedenkfeier-fuer-die-opfer-und-verfolgten-der-ns-gesundheitspolitik-1936-1945/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-12-14",
@@ -7042,23 +7242,23 @@
       "id": "2027-01-28-kinderfasching-schongau",
       "parent_id": null,
       "title": {
-        "de": "Kinderfasching",
-        "en": "Children's carnival party"
+        "de": "Kinderfasching in Schongau",
+        "en": "Children's carnival party in Schongau"
       },
       "description": {
-        "de": "Faschingsfeier für Kinder im Jakob-Pfeiffer-Haus.",
-        "en": "Carnival party for children at the Jakob-Pfeiffer-Haus."
+        "de": "Faschingsparty für Kinder mit Essen und Getränken. Vorverkauf vom 2. bis 23. Januar bei Herr Lose am Marienplatz.",
+        "en": "Carnival party for children with food and drinks. Advance tickets 2–23 January at Herr Lose on Marienplatz."
       },
       "venue": {
         "name": "Jakob-Pfeiffer-Haus",
         "place": "Schongau",
-        "address": null
+        "address": "Jakob-Pfeiffer-Str. 13, Schongau"
       },
       "schedule": {
         "start_date": "2027-01-28",
         "end_date": null,
         "start_time": "14:30",
-        "end_time": null,
+        "end_time": "18:00",
         "all_day": false,
         "dates": null,
         "opening_hours": null
@@ -7081,6 +7281,12 @@
         },
         {
           "url": "https://www.pg-schongau.com/wp-content/uploads/2026/11/2026-Ki.kal_._Dez.-Maerz-27.pdf",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://altlandkreis.biz/events/kinderfasching-in-schongau/",
           "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
@@ -7214,7 +7420,7 @@
         "talk-workshop"
       ],
       "status": "scheduled",
-      "kind": "event",
+      "kind": "routine",
       "postponed_to": null,
       "sources": [
         {
@@ -7335,12 +7541,12 @@
       "id": "2027-01-30-ball-der-vereine-hohenfurch",
       "parent_id": null,
       "title": {
-        "de": "Ball der Vereine",
-        "en": "Ball of the Clubs"
+        "de": "Ball der Vereine Hohenfurch",
+        "en": "Hohenfurch clubs' ball"
       },
       "description": {
-        "de": "Faschingszeit-Ball der Vereine in Hohenfurch, angekündigt vom Sportverein Hohenfurch.",
-        "en": "A ball of the local clubs in Hohenfurch during carnival season, announced by Sportverein Hohenfurch."
+        "de": "Faschingsball der Vereine in Hohenfurch. Uhrzeit und Ort sind noch nicht angegeben.",
+        "en": "The joint ball of Hohenfurch's clubs. Time and venue are not yet stated."
       },
       "venue": {
         "name": null,
@@ -7680,6 +7886,50 @@
       "last_verified": "2026-12-23"
     },
     {
+      "id": "2027-01-31-faschingsball-der-original-tanzfreunde-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Faschingsball der Original Tanzfreunde Peiting",
+        "en": "Carnival ball of the Original Tanzfreunde Peiting"
+      },
+      "description": {
+        "de": "Faschingsnachmittag mit Musik, Tanz und Auftritt der Schongauer Prinzengarde. Kostüme erwünscht, Eintritt 8 €.",
+        "en": "Afternoon carnival ball with music, dancing and a show by the Schongau Prinzengarde. Costumes encouraged, admission €8."
+      },
+      "venue": {
+        "name": "Kath. Pfarrsaal St. Michael",
+        "place": "Peiting",
+        "address": "Pfarrweg 3, 86971 Peiting"
+      },
+      "schedule": {
+        "start_date": "2027-01-31",
+        "end_date": null,
+        "start_time": "14:30",
+        "end_time": "19:00",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "party",
+      "tags": [
+        "party",
+        "religion"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://altlandkreis.biz/events/die-original-tanzfreunde-peiting-laden-herzlich-ein-zum-faschingsball-in-peiting/",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23"
+    },
+    {
       "id": "2027-02-01-progressive-muskelentspannung-peiting",
       "parent_id": null,
       "title": {
@@ -7873,55 +8123,6 @@
       "last_verified": "2026-12-23"
     },
     {
-      "id": "2027-02-05-weisswurstessen-peiting",
-      "parent_id": null,
-      "title": {
-        "de": "Weißwurstessen",
-        "en": "Weisswurst Breakfast"
-      },
-      "description": {
-        "de": "Weißwurstessen des Trachtenvereins im Trachtenheim „zum Buchberger“.",
-        "en": "Weisswurst meal hosted by the Trachtenverein at its Trachtenheim „zum Buchberger“."
-      },
-      "venue": {
-        "name": "Trachtenheim „zum Buchberger“",
-        "place": "Peiting",
-        "address": null
-      },
-      "schedule": {
-        "start_date": "2027-02-05",
-        "end_date": null,
-        "start_time": null,
-        "end_time": null,
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "food-drink",
-      "tags": [
-        "food-drink"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
-          "primary": true,
-          "first_seen": "2026-12-10",
-          "last_seen": "2026-12-23"
-        },
-        {
-          "url": "https://www.trachtenverein-peiting.de/events/weisswurstessen-202702/",
-          "primary": false,
-          "first_seen": "2026-12-10",
-          "last_seen": "2026-12-17"
-        }
-      ],
-      "first_seen": "2026-12-10",
-      "last_verified": "2026-12-23"
-    },
-    {
       "id": "2027-02-05-wintergrillkurs-fire-ice-peiting",
       "parent_id": null,
       "title": {
@@ -8012,6 +8213,95 @@
       "sources": [
         {
           "url": "https://pretix.eu/ecpeiting/",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "2027-02-07-schongauer-faschingsumzug-mit-party",
+      "parent_id": null,
+      "title": {
+        "de": "Schongauer Faschingsumzug mit Party",
+        "en": "Schongau carnival parade with party"
+      },
+      "description": {
+        "de": "Faschingsumzug durch die Schongauer Altstadt mit anschließender Party; Ausschank ab 12 Uhr.",
+        "en": "Carnival parade through Schongau's old town followed by a party; bar open from noon."
+      },
+      "venue": {
+        "name": "Altstadt Schongau",
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2027-02-07",
+        "end_date": null,
+        "start_time": "14:00",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "market-festival",
+      "tags": [
+        "market-festival",
+        "party",
+        "family-kids"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://altlandkreis.biz/events/schongauer-faschingsumzug-mit-anschliessender-party/",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "2027-02-08-kinderfasching-am-rosenmontag-schongau",
+      "parent_id": null,
+      "title": {
+        "de": "Kinderfasching am Rosenmontag",
+        "en": "Children's carnival on Rose Monday"
+      },
+      "description": {
+        "de": "Faschingsfeier für Kinder am Rosenmontag in der Lechsporthalle.",
+        "en": "Carnival party for children on Rose Monday at the Lechsporthalle."
+      },
+      "venue": {
+        "name": "Lechsporthalle",
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2027-02-08",
+        "end_date": null,
+        "start_time": "14:00",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "family-kids",
+      "tags": [
+        "family-kids",
+        "party"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://altlandkreis.biz/events/kinderfasching-am-rosenmontag/",
           "primary": true,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
@@ -8225,9 +8515,59 @@
           "primary": true,
           "first_seen": "2026-11-19",
           "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-19",
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "2027-02-14-tanznachmittag-der-original-tanzfreunde-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Tanznachmittag der Original Tanzfreunde Peiting",
+        "en": "Afternoon dance of the Original Tanzfreunde Peiting"
+      },
+      "description": {
+        "de": "Tanznachmittag mit abwechslungsreicher Musik für Einzelgäste, Paare und Gruppen. Eintritt 8 €.",
+        "en": "Afternoon of dancing with varied music for singles, couples and groups. Admission €8."
+      },
+      "venue": {
+        "name": "Kath. Pfarrsaal St. Michael",
+        "place": "Peiting",
+        "address": "Pfarrweg 3, 86971 Peiting"
+      },
+      "schedule": {
+        "start_date": "2027-02-14",
+        "end_date": null,
+        "start_time": "14:30",
+        "end_time": "18:00",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "party",
+      "tags": [
+        "party",
+        "religion"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://altlandkreis.biz/events/die-original-tanzfreunde-peiting-laden-herzlich-ein-zum-tanznachmittag-in-peiting/",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
       "last_verified": "2026-12-23"
     },
     {
@@ -8386,6 +8726,12 @@
           "primary": true,
           "first_seen": "2026-11-13",
           "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-13",
@@ -8527,6 +8873,12 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
         }
       ],
@@ -8730,6 +9082,12 @@
           "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://altlandkreis.biz/event-type-2/schongau/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-12-23",
@@ -8789,11 +9147,11 @@
         "en": "Passiontide concert"
       },
       "description": {
-        "de": "Chor und Orchester der Stadt Schongau unter Markus Bauer mit Vokal- und Orchesterwerken aus verschiedenen Epochen. Einlass 16:30 Uhr, Eintritt frei, Spenden erbeten.",
-        "en": "The Schongau town choir and orchestra under Markus Bauer perform vocal and orchestral works from various eras. Doors 16:30, free entry, donations welcome."
+        "de": "Chor und Orchester der Stadt Schongau unter Markus Bauer in der Basilika Altenstadt. Eintritt frei, Spenden erbeten.",
+        "en": "Choir and orchestra of the town of Schongau under Markus Bauer at Altenstadt Basilica. Free, donations welcome."
       },
       "venue": {
-        "name": "Basilika Altenstadt",
+        "name": "Basilika St. Michael",
         "place": "Altenstadt",
         "address": "St.-Michael-Str. 4, 86972 Altenstadt"
       },
@@ -8822,6 +9180,12 @@
         },
         {
           "url": "https://altlandkreis.biz/events/konzert-in-der-passionszeit/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://altlandkreis.biz/event-type-2/altenstadt/",
           "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
@@ -9063,6 +9427,12 @@
           "primary": true,
           "first_seen": "2026-11-19",
           "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-19",
@@ -9105,6 +9475,12 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
         }
       ],
@@ -9297,6 +9673,12 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
         }
       ],
@@ -9544,6 +9926,12 @@
           "primary": true,
           "first_seen": "2026-11-13",
           "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-13",
@@ -9586,6 +9974,12 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-19",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
         }
       ],
@@ -9663,8 +10057,8 @@
         "en": "Harry G – Obacht"
       },
       "description": {
-        "de": "Der Kabarettist Harry G tritt mit seinem Programm „Obacht“ in der Schlossberghalle auf.",
-        "en": "Comedian Harry G performs his show \"Obacht\" at the Schlossberghalle."
+        "de": "Comedy-Abend mit dem Programm „Obacht“ von Harry G in der Schlossberghalle.",
+        "en": "Comedy night with Harry G and the show \"Obacht\" at the Schlossberghalle."
       },
       "venue": {
         "name": "Schlossberghalle",
@@ -9775,6 +10169,12 @@
         },
         {
           "url": "https://veranstaltungen.meinestadt.de/peiting/konzerte/alle",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://veranstaltungen.meinestadt.de/peiting/comedy-humor/alle",
           "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
@@ -10116,7 +10516,7 @@
           "url": "https://veranstaltungen.meinestadt.de/peiting/kurse-seminare/alle",
           "primary": false,
           "first_seen": "2026-12-22",
-          "last_seen": "2026-12-22"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-12-17",
@@ -10315,6 +10715,12 @@
           "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.eventim.de/en/artist/tom-basti/tom-basti-zwoaschneidig-3945596/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-12-07",
@@ -10402,6 +10808,12 @@
           "url": "https://www.herzogsaegmuehle.de/erleben/veranstaltungen",
           "primary": true,
           "first_seen": "2026-11-13",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.herzogsaegmuehle.de/veranstaltungen",
+          "primary": false,
+          "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
         }
       ],
@@ -10533,6 +10945,12 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
         }
       ],
@@ -10726,6 +11144,12 @@
           "primary": true,
           "first_seen": "2026-11-23",
           "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-23",
@@ -10768,6 +11192,12 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
         }
       ],
@@ -11020,6 +11450,12 @@
           "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-12-23",
@@ -11067,6 +11503,12 @@
         },
         {
           "url": "https://xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.xaver-peiting.de/events/",
           "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
