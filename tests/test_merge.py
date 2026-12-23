@@ -988,3 +988,39 @@ def test_two_items_of_one_market_in_one_slot_name_the_market(
     assert 'Both are programme items of "Schongauer Weihnachtszauber"' in prompt
     log = capsys.readouterr()
     assert "tie-break 1: 'BigBand" in log.err + log.out and "same event" in log.err + log.out
+
+
+DERBY_STORED = ev("Heimspiel EC Peiting – ESV Kaufbeuren", "2026-12-26", "Peiting")
+DERBY = ev("Eishockey-Derby: EC Peiting – ESV Kaufbeuren", "2026-12-26", "Peiting", time="18:00")
+DERBY_AGAIN = ev("Eishockey: EC Peiting – ESV Kaufbeuren", "2026-12-26", "Peiting", time="18:00")
+
+
+def test_a_duplicate_follows_its_target_into_a_stored_event() -> None:
+    """Seen live: "Eishockey-Derby" was merged into the stored "Heimspiel" by the AI, after
+    "Eishockey" had matched "Eishockey-Derby" by title. The second one must follow into the
+    stored event instead of being added next to it."""
+    stored = EventsFile(updated_at="2026-11-10T00:00:00Z", events=[DERBY_STORED])
+
+    def decide(pairs: Sequence[Pair], new: Sequence[Event], _classify: Any = ()) -> Decisions:
+        assert [(p.new.id, p.old.id) for p in pairs] == [(DERBY.id, DERBY_STORED.id)]
+        return Decisions(same={p.number for p in pairs})
+
+    result, report = run(stored, [DERBY, DERBY_AGAIN], DAY1, decide)
+    assert [e.id for e in result.events] == [DERBY_STORED.id]
+    assert {s.url for s in result.events[0].sources} == {
+        s.url for e in (DERBY_STORED, DERBY, DERBY_AGAIN) for s in e.sources
+    }
+    assert report.added == [] and report.updated == [DERBY_STORED.id]
+    assert report.merged_fuzzy == [
+        (DERBY.id, DERBY_STORED.id),
+        (DERBY_AGAIN.id, DERBY_STORED.id),
+    ]
+
+
+def test_a_duplicate_of_an_excluded_new_event_is_dropped_too() -> None:
+    def decide(_pairs: Sequence[Pair], _new: Sequence[Event], _classify: Any = ()) -> Decisions:
+        return Decisions(excluded={DERBY.id: "some topic"})
+
+    result, report = run(None, [DERBY, DERBY_AGAIN], DAY1, decide)
+    assert result.events == [] and report.added == []
+    assert report.excluded == {DERBY.id: "some topic"}
