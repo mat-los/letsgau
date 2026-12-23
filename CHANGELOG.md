@@ -147,6 +147,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Merge: a crawled event that matched another new one, which the AI then merged into a stored
+  event, follows it there instead of being added next to it (the derby EC Peiting – ESV
+  Kaufbeuren was listed twice). Duplicates of a new event on an excluded topic are dropped
+  with it.
 - Merge: a tie-break pair of two programme items of the same main event names that event, and the prompt says such items in one slot are usually one act from two sources; the log lists every tie-break decision.
 - Merge: stored events with the primary tag `seniors` go to the merge model's classification
   in every run, and a demoted `seniors` tag is dropped, so a wrong tag from one extraction no

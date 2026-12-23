@@ -900,15 +900,23 @@ def apply(
             index = next(i for i, e in enumerate(crawled) if e is pair.new)
             target[index] = alias.get(pair.old.id, pair.old.id)
     remap = {crawled[i].id: t for i, t in target.items() if t is not None and t != crawled[i].id}
+    # A crawled event may have matched an earlier crawled one that the AI then merged into a
+    # third: follow the chain to its end. It ends, as a target always comes earlier in the pool.
+    for i, t in target.items():
+        while t in remap:
+            t = remap[t]
+        target[i] = t
+    remap = {crawled[i].id: t for i, t in target.items() if t is not None and t != crawled[i].id}
     report.merged_fuzzy.extend(remap.items())
 
     # 3. Apply, remapping parent and postponement links to stored ids.
     events = dict(stored)
     found: set[str] = set()
     for i, event in enumerate(crawled):
-        if target[i] is None and event.id in decisions.excluded:
-            report.excluded[event.id] = decisions.excluded[event.id]
-            _log(f"dropped {event.title.de!r}: excluded topic {decisions.excluded[event.id]!r}")
+        new_id = target[i] or event.id  # a duplicate of an excluded new event goes with it
+        if new_id not in stored and new_id in decisions.excluded:
+            report.excluded[new_id] = decisions.excluded[new_id]
+            _log(f"dropped {event.title.de!r}: excluded topic {decisions.excluded[new_id]!r}")
             continue
         event = event.model_copy(
             update={
