@@ -6,10 +6,11 @@ import re
 import shutil
 from datetime import UTC, date, datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import pytest
 
-from letsgau import build
+from letsgau import build, feeds
 from letsgau.build import (
     BuildError,
     active_on,
@@ -450,6 +451,48 @@ def test_end_time_below_the_start_time() -> None:
     assert build.end_on(ev(start_time="20:00", end_time="22:00"), SATURDAY) == "22:00"
     assert build.end_on(ev(start_time="20:00"), SATURDAY) is None
     assert build.end_on(ev(end_time="22:00"), SATURDAY) is None  # no start time
+
+
+@pytest.mark.parametrize("end_time", ["04:00", "06:00"])
+def test_night_until_six_belongs_to_the_evening_before(end_time: str) -> None:
+    party = ev(start_time="21:00", end_time=end_time, end_date="2026-11-15")
+    sunday = date(2026, 11, 15)
+    assert active_on(party, SATURDAY) and not active_on(party, sunday)
+    assert is_timed(party) and not build.runs_daily(party)
+    assert (time_on(party, SATURDAY), build.end_on(party, SATURDAY)) == ("21:00", end_time)
+
+
+def test_night_rule_leaves_real_days_alone() -> None:
+    sunday = date(2026, 11, 15)
+    assert active_on(ev(start_time="21:00", end_time="06:01", end_date="2026-11-15"), sunday)
+    assert active_on(ev(start_time="21:00", end_date="2026-11-15"), sunday)  # end unknown
+    two_nights = ev(
+        start_time="21:00",
+        end_time="04:00",
+        end_date="2026-11-15",
+        dates=["2026-11-14", "2026-11-15"],
+    )
+    assert active_on(two_nights, sunday)
+    weekend = ev(start_time="18:00", end_time="03:00", end_date="2026-11-16")
+    assert active_on(weekend, sunday) and not active_on(weekend, date(2026, 11, 16))
+
+
+@pytest.mark.parametrize("end_date", [None, "2026-11-15"])
+def test_feeds_end_a_night_event_on_the_next_day(end_date: str | None) -> None:
+    party = ev(start_time="21:00", end_time="04:00", end_date=end_date)
+    config = load_config(CONFIG_PATH)
+    site = build.Site(
+        config=config,
+        events=[party],
+        places=None,
+        today=SATURDAY,
+        days=[SATURDAY],
+        generated_at=NOW,
+    )
+    text = feeds.ics(site, "de")
+    assert "DTSTART:20261114T200000Z" in text and "DTEND:20261115T030000Z" in text
+    data = feeds.event_ld(party, "de", "https://x.example/", ZoneInfo(config.site.timezone))
+    assert data["endDate"] == "2026-11-15T04:00:00+01:00"
 
 
 def test_join_names() -> None:

@@ -153,6 +153,7 @@ start date, start time and id.
 | `parent_id` | set for program items (e.g. a band at a medieval market); venue is inherited from the parent. The merge also sets it when it groups separately announced acts of one occasion under a main event it adds; a crawl result without it keeps the stored link |
 | `title`, `description` | always DE and EN; proper names unchanged; description ≤ `description_max_chars`, own words |
 | `schedule.start_time` | `null` if unknown; never guessed |
+| `schedule.end_date`, `schedule.end_time` | the real end. An event that ends by 06:00 counts for the evening before, not for the day it ends on (a party 21:00–04:00 is a single-day event), unless `dates` or `opening_hours` are set |
 | `schedule.dates` | list of single days if not continuous (e.g. only Advent weekends) |
 | `schedule.opening_hours` | optional, per weekday (`mon-fri`) or per date (`2026-11-21`, a date wins over its weekday); the site shows today's hours, or the start time if `from` equals `to` (screenings) |
 | `primary_tag` | exactly one; drives grouping by category |

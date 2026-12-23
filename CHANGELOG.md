@@ -24,6 +24,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Events that end by 06:00 no longer count for the day they end on: a party from 21:00 to
+  04:00 is listed on its first day only, with its times, instead of as a two-day event
+  without a time. The calendar feed and JSON-LD give the end on the correct day.
 - Bundled instance: Bible and faith meetings (Bibelgespräch, Bibelkreis, Kinderbibeltag,
   prayer groups, faith courses) are excluded by title patterns and an `excluded_topics`
   entry; stored ones are removed on the next events run. Other parish events stay.
