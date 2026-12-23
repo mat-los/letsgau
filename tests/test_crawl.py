@@ -990,6 +990,11 @@ def test_open_search_every_other_run_with_postcodes(tmp_path: Path, data_dir: Pa
         ("Neues Angebot der Bücherei", False),
         ("Ökumenischer Weihnachtsweg", False),
         ("Faschingsball der Kolpingsfamilie", False),
+        ("Weißwurstessen", True),
+        ("Weißwurstessen des Trachtenvereins", True),
+        ("Weißwurstessen mit Blasmusik", False),
+        ("Weißwurst-Frühschoppen an Silvester mit Eggbichl Musi", False),
+        ("Weißwurstfrühschoppen des Soldaten- und Veteranenvereins", False),
     ],
 )
 def test_instance_title_patterns(config: Config, title: str, excluded: bool) -> None:

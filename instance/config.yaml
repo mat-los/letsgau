@@ -81,7 +81,7 @@ excluded_topics:                        # topic blacklist: never include such ev
   - "Bible and faith meetings, also ecumenical ones: Bible talks and Bible study (Bibelgespräch, Bibelkreis, Bibelstunde), Bible days for children (Kinderbibeltag), prayer groups (Gebetskreis), house groups (Hauskreis) and faith courses (Glaubenskurs, Alpha-Kurs). This is about the content, not the organizer: a parish's concert, talk on a general topic, party, games evening, walk, or children's, seniors' or craft group is not excluded"
   - "Events in strip clubs, swinger clubs and erotic events"
   - "Events by far-right parties and groups"
-  - "Events only for members or a closed group: annual general meetings (Jahreshauptversammlung, Hauptversammlung), a club's own year-end, Christmas, St. Nicholas or New Year's Eve party (Jahresabschlussfeier, Weihnachtsfeier, Nikolausfeier, Silvesterfeier eines Vereins, also of its youth group), a club's commemoration day, members' outings such as company visits, internal club evenings, members' shooting practice, club shooting contests and their prize-giving, rehearsals (Probe) and preparation meetings of a choir or nativity play, confirmation classes (Konfirmandenunterricht), helpers' work sessions, invitations to a specific group (baptism families, care-home residents) and training sessions not open to the public"
+  - "Events only for members or a closed group: annual general meetings (Jahreshauptversammlung, Hauptversammlung), a club's own year-end, Christmas, St. Nicholas or New Year's Eve party (Jahresabschlussfeier, Weihnachtsfeier, Nikolausfeier, Silvesterfeier eines Vereins, also of its youth group), a club's commemoration day, members' outings such as company visits, internal club evenings, a club's plain meal or get-together in its own clubhouse with nothing that invites guests (Weißwurstessen im Trachtenheim; keep a Frühschoppen with a band, a ball or a festival), members' shooting practice, club shooting contests and their prize-giving, rehearsals (Probe) and preparation meetings of a choir or nativity play, confirmation classes (Konfirmandenunterricht), helpers' work sessions, invitations to a specific group (baptism families, care-home residents) and training sessions not open to the public"
 
 excluded_title_patterns:                # regexes (case-insensitive) on the German title: dropped without asking the AI
   - '\bJahreshauptversammlung\b'
@@ -91,6 +91,7 @@ excluded_title_patterns:                # regexes (case-insensitive) on the Germ
   - '\bKonfi(rmanden)?(nachmittag|unterricht|stunde|tag)\b'
   - '\b(Weihnachts|Nikolaus|Jahresabschluss)feier\b.*\b\w*(verein|vereins|jugend)\b'
   - '\w*verein\b.*\b(Jahresabschluss\w*|Weihnachtsfeier|Nikolausfeier)\b'
+  - '^\s*weißwurst-?essen(\s+(des|der|vom|beim)\s+\S*verein.*)?\s*$'   # a club's own meal (not "Weißwurstessen mit Blasmusik")
   - '\bÜbungsschießen\b'
   - '\bPreisverteilung\b.*schießen'
   # church services of any kind (excluded_topics has the same rule for titles these miss)
