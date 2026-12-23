@@ -981,6 +981,15 @@ def test_open_search_every_other_run_with_postcodes(tmp_path: Path, data_dir: Pa
         ("Öffentliche Generalprobe", False),
         ("Probetraining Tischtennis", False),
         ("Jugendtreff", False),
+        ("Ökumenisches Bibelgespräch", True),
+        ("Kinderbibeltag", True),
+        ("Ökumenisches Friedensgebet", True),
+        ("Gebetskreis", True),
+        ("Glaubenskurs", True),
+        ("Bibelausstellung im Stadtmuseum", False),
+        ("Neues Angebot der Bücherei", False),
+        ("Ökumenischer Weihnachtsweg", False),
+        ("Faschingsball der Kolpingsfamilie", False),
     ],
 )
 def test_instance_title_patterns(config: Config, title: str, excluded: bool) -> None:

@@ -24,6 +24,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Bundled instance: Bible and faith meetings (Bibelgespräch, Bibelkreis, Kinderbibeltag,
+  prayer groups, faith courses) are excluded by title patterns and an `excluded_topics`
+  entry; stored ones are removed on the next events run. Other parish events stay.
 - Models: discovery and the event crawl use `claude-sonnet-5-6` instead of
   `claude-sonnet-5-5` (same price); the Claude Code CLI is pinned to 2.1.355, which knows
   the model. API mode rejects answers that were cut off or did not match the schema.
