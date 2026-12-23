@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T08:47:32Z",
+  "updated_at": "2026-12-23T12:52:45Z",
   "accounts": {
     "loewenhof_schongau": {
       "origin": "whitelist",
@@ -709,6 +709,21 @@
       ],
       "status": "active",
       "first_seen": "2026-12-22",
+      "last_checked": "2026-12-23",
+      "last_error": ""
+    },
+    "msc_peiting": {
+      "origin": "mined",
+      "places": [
+        "Schongau",
+        "Altenstadt",
+        "Schwabniederhofen",
+        "Peiting",
+        "Herzogsägmühle",
+        "Hohenfurch"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-23",
       "last_checked": "2026-12-23",
       "last_error": ""
     }
@@ -11444,6 +11459,82 @@
     "18007652243809255": {
       "username": "xaverlounge",
       "permalink": "https://www.instagram.com/p/DhSGTXYKahn/",
+      "posted": "2026-12-23",
+      "version": 1,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "events": []
+    },
+    "18132716221882699": {
+      "username": "faschingsclub_hohenfurch",
+      "permalink": "https://www.instagram.com/p/DgkgG5_ABWJ/",
+      "posted": "2026-12-23",
+      "version": 1,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "events": []
+    },
+    "17920399317488965": {
+      "username": "tierheim_schongau",
+      "permalink": "https://www.instagram.com/p/DhSRMSsDgEW/",
+      "posted": "2026-12-23",
+      "version": 1,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "events": []
+    },
+    "18119577293270868": {
+      "username": "ea_schongau",
+      "permalink": "https://www.instagram.com/p/DhSeHlknNDv/",
+      "posted": "2026-12-23",
+      "version": 1,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "events": [
+        {
+          "ref": "e1",
+          "parent_ref": null,
+          "title": {
+            "de": "Eishockey: EA Schongau Mammuts – EHC Königsbrunn",
+            "en": "Ice hockey: EA Schongau Mammuts vs. EHC Königsbrunn"
+          },
+          "description": {
+            "de": "Heimspiel der Schongauer Mammuts in der Eishockey-Bayernliga gegen den Tabellenführer EHC Königsbrunn.",
+            "en": "Bayernliga ice hockey home game: the Schongau Mammuts take on league leaders EHC Königsbrunn."
+          },
+          "venue": {
+            "name": "Stadion an der Lechuferstraße",
+            "place": "Schongau",
+            "address": "Lechuferstraße"
+          },
+          "schedule": {
+            "start_date": "2026-12-27",
+            "end_date": null,
+            "start_time": "17:30",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "sports",
+          "tags": [
+            "sports"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DhSeHlknNDv/",
+              "primary": true
+            }
+          ]
+        }
+      ]
+    },
+    "18081949472777111": {
+      "username": "faschingsgesellschaft_schongau",
+      "permalink": "https://www.instagram.com/p/DhSgdcuAMTb/",
       "posted": "2026-12-23",
       "version": 1,
       "first_seen": "2026-12-23",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T08:47:32Z",
+  "updated_at": "2026-12-23T12:52:45Z",
   "pages": {
     "https://www.schongau.de/veranstaltungen": {
       "mode": "agent",
@@ -547,7 +547,7 @@
     "https://lagerhauskino.pfaffenwinkel.net": {
       "mode": "text",
       "reason": "",
-      "sha256": "47ac0b4e55e2f15c5572ad0d0a61685d8a10afa89698df3f60804015a3e32f92",
+      "sha256": "4bc5b902bfd95cf898ef609d90719e6589e8a28f31e7ad3356476a7afab38895",
       "version": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-12-23",
@@ -1470,66 +1470,22 @@
     "https://www.plantsch.de/service/veranstaltungen/": {
       "mode": "text",
       "reason": "",
-      "sha256": "6b49e7c84777f5afcea8f94e7938b98859f4dc6860aee6ac2291a36c90e278fa",
+      "sha256": "fee8bde1f9341a87cdef14e68603ce9d3908d915df9cb955110c930aefc81eaf",
       "version": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-12-23",
-      "last_changed": "2026-12-22",
+      "last_changed": "2026-12-23",
       "events": [
         {
           "ref": "e1",
-          "parent_ref": null,
-          "title": {
-            "de": "Kinder-Schwimmkurs (Di+Do, 14:00) im Plantsch",
-            "en": "Children's swimming course (Tue+Thu, 14:00) at Plantsch"
-          },
-          "description": {
-            "de": "Schwimmkurs für Kinder dienstags und donnerstags, 11 Einheiten, 170 €. Anmeldung seit 10. Dezember möglich.",
-            "en": "Swimming course for children on Tuesdays and Thursdays, 11 sessions, €170. Registration open since 10 December."
-          },
-          "venue": {
-            "name": "Plantsch",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2027-01-12",
-            "end_date": "2027-02-25",
-            "start_time": "14:00",
-            "end_time": "14:45",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "sports",
-          "tags": [
-            "sports",
-            "family-kids"
-          ],
-          "status": "scheduled",
-          "kind": "course",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.plantsch.de/service/veranstaltungen/",
-              "primary": true
-            },
-            {
-              "url": "https://www.plantsch.de/veranstaltungen/kinder-schwimmkursdido-14-uhr-ab-12-01-2026-11-einheiten-170eanmeldung-ab-10-dezember-9-uhr-moeglich/",
-              "primary": false
-            }
-          ]
-        },
-        {
-          "ref": "e2",
           "parent_ref": null,
           "title": {
             "de": "Abnahmetermin Jugendschwimm-Abzeichen im Plantsch",
             "en": "Youth swimming badge test at Plantsch"
           },
           "description": {
-            "de": "Termine zur Abnahme des Jugendschwimm-Abzeichens im Plantsch.",
-            "en": "Appointments for taking the youth swimming badge test at Plantsch."
+            "de": "Termine im Plantsch, an denen das Jugendschwimm-Abzeichen abgenommen wird.",
+            "en": "Test dates at Plantsch for the German youth swimming badge."
           },
           "venue": {
             "name": "Plantsch",
@@ -1577,7 +1533,7 @@
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.plantsch.de/service/veranstaltungen/",
-          "kind": "routine",
+          "kind": "course",
           "parent_ref": null
         },
         {
@@ -1635,21 +1591,21 @@
           "parent_ref": null
         },
         {
+          "id": "2027-01-11-kinder-schwimmkurs-mo-mi-14-00-schongau",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://www.plantsch.de/service/veranstaltungen/",
+          "kind": "course",
+          "parent_ref": null
+        },
+        {
           "id": "2027-01-14-gefuehrte-kinder-sauna-schongau",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.plantsch.de/service/veranstaltungen/",
           "kind": "event",
-          "parent_ref": null
-        },
-        {
-          "id": "2027-01-15-aquafitness-kurs-freitag-schongau",
-          "status": "scheduled",
-          "start_date": null,
-          "start_time": null,
-          "source_url": "https://www.plantsch.de/service/veranstaltungen/",
-          "kind": "course",
           "parent_ref": null
         },
         {
@@ -3684,12 +3640,145 @@
     "https://www.vhs-pfaffenwinkel.de/vhs-peiting": {
       "mode": "text",
       "reason": "",
-      "sha256": "434b0df264f5623416e6738c26e1b39588361646a0358d41dc4b85978707d614",
+      "sha256": "6294e191459c3ff11b65dcf06afe48073863f6b7a5286dee1eb67c3e95b27ca9",
       "version": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-12-23",
-      "last_changed": "2026-12-21",
-      "events": [],
+      "last_changed": "2026-12-23",
+      "events": [
+        {
+          "ref": "e1",
+          "parent_ref": null,
+          "title": {
+            "de": "Punzierte Lederschnittarbeiten",
+            "en": "Tooled and Carved Leatherwork"
+          },
+          "description": {
+            "de": "vhs-Kurs in Peiting zum Gestalten von Leder mit Lederschnitt und Punziertechnik.",
+            "en": "Adult education course in Peiting on decorating leather by carving and stamping it."
+          },
+          "venue": {
+            "name": null,
+            "place": "Peiting",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-27",
+            "end_date": null,
+            "start_time": "18:30",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop",
+            "art-culture"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting/vhs/vhs-peiting/v/wb210-400/f/1",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "e2",
+          "parent_ref": null,
+          "title": {
+            "de": "Progressive Muskelentspannung",
+            "en": "Progressive Muscle Relaxation"
+          },
+          "description": {
+            "de": "vhs-Kurs in Peiting zum Erlernen der Progressiven Muskelentspannung.",
+            "en": "Adult education course in Peiting for learning progressive muscle relaxation."
+          },
+          "venue": {
+            "name": null,
+            "place": "Peiting",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-02-01",
+            "end_date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "talk-workshop",
+          "tags": [
+            "talk-workshop",
+            "sports"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting/vhs/vhs-peiting/v/wb301-101/f/1",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "e3",
+          "parent_ref": null,
+          "title": {
+            "de": "Airfryer für Einsteiger: Knusprig, gesund & genial einfach!",
+            "en": "Air Fryer for Beginners: Crispy, Healthy and Easy"
+          },
+          "description": {
+            "de": "vhs-Kochkurs in Peiting für alle, die das Kochen mit der Heißluftfritteuse kennenlernen möchten.",
+            "en": "Adult education cooking course in Peiting introducing cooking with an air fryer."
+          },
+          "venue": {
+            "name": null,
+            "place": "Peiting",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-02-02",
+            "end_date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "food-drink",
+          "tags": [
+            "food-drink",
+            "talk-workshop"
+          ],
+          "status": "scheduled",
+          "kind": "course",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting",
+              "primary": true
+            },
+            {
+              "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting/vhs/vhs-peiting/v/wb305-200/f/1",
+              "primary": false
+            }
+          ]
+        }
+      ],
       "seen": [
         {
           "id": "2027-01-06-baeume-im-winter-gehoelze-auch-ohne-blaetter-peiting",
@@ -4297,7 +4386,7 @@
     "https://feuerwehr-peiting.de/termine/": {
       "mode": "text",
       "reason": "",
-      "sha256": "d2374f3f43821cb6be284272e5789196641eb6013681e7a803c13af5cf8c87c3",
+      "sha256": "31a8ec6e16f9d314b0e724a88ed27fa272f748021b745d8c28b991a954138d49",
       "version": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-12-23",
@@ -4731,7 +4820,7 @@
     "https://www.vhs-pfaffenwinkel.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "8060199cf66380234b7f8a25c6320260c655f20f3030434a4433e5be9ec82a46",
+      "sha256": "799693cf04e4544ab9262b71109bc7d2790ac3106578c3a980c8434760a17563",
       "version": 1,
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-23",
@@ -4803,6 +4892,17 @@
     "https://www.reservix.de/": {
       "mode": "agent",
       "reason": "download failed: HTTP Error 403: Forbidden",
+      "sha256": "",
+      "version": 1,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "last_changed": "2026-12-23",
+      "events": [],
+      "seen": []
+    },
+    "https://pretix.eu/": {
+      "mode": "agent",
+      "reason": "no dates in the text (loaded by JavaScript?)",
       "sha256": "",
       "version": 1,
       "first_seen": "2026-12-23",

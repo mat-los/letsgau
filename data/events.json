@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T08:48:29Z",
+  "updated_at": "2026-12-23T12:53:29Z",
   "events": [
     {
       "id": "2026-11-13-museumsfuehrung-ja-so-ist-war-das-leben-schongau",
@@ -273,7 +273,7 @@
         "sports"
       ],
       "status": "scheduled",
-      "kind": "routine",
+      "kind": "course",
       "postponed_to": null,
       "sources": [
         {
@@ -914,6 +914,12 @@
           "primary": false,
           "first_seen": "2026-12-21",
           "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://veranstaltungen.pfaffen-winkel.de/region/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-12-21",
@@ -1039,7 +1045,8 @@
       },
       "primary_tag": "food-drink",
       "tags": [
-        "food-drink"
+        "food-drink",
+        "market-festival"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -1059,6 +1066,12 @@
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/altenstadt/nachtschwaermer-schwabniederhofen-gluehweinverkauf-in-schwabniederhofen-ef8ba56c197bb65d95d548e12bdec6593.html",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://veranstaltungen.pfaffen-winkel.de/region/",
           "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
@@ -1095,7 +1108,8 @@
       "primary_tag": "concert",
       "tags": [
         "concert",
-        "food-drink"
+        "food-drink",
+        "market-festival"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -1115,6 +1129,12 @@
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/altenstadt/landjugend-und-blaskapelle-weihnachtliche-weisen-unterm-christbaum-mit-gluehweinverkauf-nach-der-christmette-ca-mitternacht-ef75092501432036637d002a97e748930.html",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://veranstaltungen.pfaffen-winkel.de/region/",
           "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
@@ -1477,17 +1497,17 @@
           "url": "https://brauhaus-schongau.de/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         },
         {
           "url": "https://brauhaus-schongau.de/wp-content/uploads/2026/09/Broschuere-2026-27-end-neu14-1.jpg",
           "primary": false,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-10",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2026-12-25-publikumslauf-im-eisstadion-schongau",
@@ -1586,7 +1606,7 @@
           "url": "https://allevents.in/schongau/bootshaus-wecome-home-christmas-strnd-fst/200031133519630",
           "primary": false,
           "first_seen": "2026-12-10",
-          "last_seen": "2026-12-10"
+          "last_seen": "2026-12-23"
         },
         {
           "url": "https://www.instagram.com/reel/DhLBXWTMW9_/",
@@ -1699,55 +1719,6 @@
       "last_verified": "2026-12-23"
     },
     {
-      "id": "2026-12-26-eishockey-ec-peiting-esv-kaufbeuren",
-      "parent_id": null,
-      "title": {
-        "de": "Eishockey: EC Peiting – ESV Kaufbeuren",
-        "en": "Ice hockey: EC Peiting vs ESV Kaufbeuren"
-      },
-      "description": {
-        "de": "Heimspiel des EC Peiting gegen den ESV Kaufbeuren.",
-        "en": "EC Peiting home game against ESV Kaufbeuren."
-      },
-      "venue": {
-        "name": "Eissporthalle Peiting",
-        "place": "Peiting",
-        "address": "Alfons-Peter-Str. 4, 86971 Peiting"
-      },
-      "schedule": {
-        "start_date": "2026-12-26",
-        "end_date": null,
-        "start_time": "18:00",
-        "end_time": null,
-        "all_day": false,
-        "dates": null,
-        "opening_hours": null
-      },
-      "primary_tag": "sports",
-      "tags": [
-        "sports"
-      ],
-      "status": "scheduled",
-      "kind": "event",
-      "postponed_to": null,
-      "sources": [
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/heimspiel-ec-peiting-esvkaufbeuren-e1636aea46eaaea5603075d322e16fa29.html",
-          "primary": true,
-          "first_seen": "2026-12-23",
-          "last_seen": "2026-12-23"
-        },
-        {
-          "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/",
-          "primary": false,
-          "first_seen": "2026-12-23",
-          "last_seen": "2026-12-23"
-        }
-      ],
-      "first_seen": "2026-12-23",
-      "last_verified": "2026-12-23"
-    },
-    {
       "id": "2026-12-26-heimspiel-ec-peiting-esv-kaufbeuren",
       "parent_id": null,
       "title": {
@@ -1854,6 +1825,12 @@
         },
         {
           "url": "https://www.ec-peiting.de/2026/12/22/reise-nach-dornbirn-u-derby-steht-an/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/heimspiel-ec-peiting-esvkaufbeuren-e1636aea46eaaea5603075d322e16fa29.html",
           "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
@@ -2155,17 +2132,17 @@
       "id": "2026-12-27-ea-schongau-ehc-koenigsbrunn",
       "parent_id": null,
       "title": {
-        "de": "Eishockey Bayernliga: EA Schongau Mammuts – Königsbrunn",
-        "en": "Ice hockey Bayernliga: EA Schongau Mammuts vs Königsbrunn"
+        "de": "Eishockey: EA Schongau Mammuts – EHC Königsbrunn",
+        "en": "Ice hockey: EA Schongau Mammuts vs. EHC Königsbrunn"
       },
       "description": {
-        "de": "Heimspiel der Schongauer Mammuts in der Eishockey-Bayernliga gegen Königsbrunn.",
-        "en": "Home game of the Schongau Mammuts against Königsbrunn in the Bavarian ice hockey league."
+        "de": "Heimspiel der Schongauer Mammuts in der Eishockey-Bayernliga gegen den Tabellenführer EHC Königsbrunn.",
+        "en": "Bayernliga ice hockey home game: the Schongau Mammuts take on league leaders EHC Königsbrunn."
       },
       "venue": {
-        "name": "Eisstadion Schongau",
+        "name": "Stadion an der Lechuferstraße",
         "place": "Schongau",
-        "address": null
+        "address": "Lechuferstraße"
       },
       "schedule": {
         "start_date": "2026-12-27",
@@ -2200,6 +2177,12 @@
           "url": "https://www.instagram.com/p/DhP5UgJDXEZ/",
           "primary": false,
           "first_seen": "2026-12-22",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.instagram.com/p/DhSeHlknNDv/",
+          "primary": false,
+          "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
         }
       ],
@@ -2903,19 +2886,19 @@
           "url": "https://brauhaus-schongau.de/veranstaltungen/",
           "primary": true,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         },
         {
           "url": "https://brauhaus-schongau.de/wp-content/uploads/2026/09/Broschuere-2026-27-end-neu14-1.jpg",
           "primary": false,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         },
         {
           "url": "https://brauhaus-schongau.de/wp-content/uploads/2026/09/Broschuere-2026-27-end-neu8.jpg",
           "primary": false,
           "first_seen": "2026-11-10",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         },
         {
           "url": "https://www.reservix.de/schongau/venue/schongauer-brauhaus/v45113",
@@ -3140,6 +3123,58 @@
         }
       ],
       "first_seen": "2026-11-19",
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "2027-01-02-eisstock-turnier-freies-duo-auf-eis-beim-tsv-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Eisstock-Turnier: Freies Duo auf Eis beim TSV Peiting",
+        "en": "Ice stock tournament: open duo on ice at TSV Peiting"
+      },
+      "description": {
+        "de": "Offenes Eisstock-Turnier für Zweierteams mit Pass an zwei Samstagen, in mehreren Durchgängen. Startgeld 40 Euro.",
+        "en": "Open ice stock sport tournament for pairs (player pass required) on two Saturdays, played in several rounds. Entry fee 40 euros."
+      },
+      "venue": {
+        "name": "TSV Peiting",
+        "place": "Peiting",
+        "address": "Alfons-Peter-Str. 4, 86971 Peiting"
+      },
+      "schedule": {
+        "start_date": "2027-01-02",
+        "end_date": "2027-01-09",
+        "start_time": "07:30",
+        "end_time": "17:00",
+        "all_day": false,
+        "dates": [
+          "2027-01-02",
+          "2027-01-09"
+        ],
+        "opening_hours": null
+      },
+      "primary_tag": "sports",
+      "tags": [
+        "sports"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.ec-neuried-ev.de/termin/v-peiting-freies-duo-auf-eis/",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.ec-neuried-ev.de/termin/tsv-peiting-freies-duo-auf-eis/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
       "last_verified": "2026-12-23"
     },
     {
@@ -4078,11 +4113,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2027-01-10-eishockey-ec-peiting-deggendorfer-sc",
@@ -5751,7 +5786,7 @@
           "url": "https://veranstaltungen.meinestadt.de/schongau/konzerte/alle",
           "primary": false,
           "first_seen": "2026-12-22",
-          "last_seen": "2026-12-22"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-12-22",
@@ -5909,7 +5944,7 @@
           "url": "https://veranstaltungen.meinestadt.de/schongau/partys-feiern/alle",
           "primary": false,
           "first_seen": "2026-12-22",
-          "last_seen": "2026-12-22"
+          "last_seen": "2026-12-23"
         },
         {
           "url": "https://www.pg-schongau.com/wp-content/uploads/2026/12/Pfarrbrief-Winter-2026-final-Homepage.pdf",
@@ -5919,6 +5954,12 @@
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/schongau/nachhaltiger-faschingsspass-fuer-alle-in-schongau-e5ac05abc2974e3b61683ac333cbd7489.html",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://veranstaltungen.meinestadt.de/schongau",
           "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
@@ -6037,6 +6078,18 @@
         },
         {
           "url": "https://oazis.app/en/venue/ralf-s-grillwerk",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://veranstaltungen.meinestadt.de/peiting/kinderveranstaltungen/alle",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://veranstaltungen.meinestadt.de/peiting/kurse-seminare/alle",
           "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
@@ -6171,11 +6224,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-19",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2027-01-19-ehrenamt-mitglieder-gewinnen-halten-motivieren-schongau",
@@ -6468,6 +6521,54 @@
       "last_verified": "2026-12-23"
     },
     {
+      "id": "2027-01-23-braukurs-im-schongauer-brauhaus",
+      "parent_id": null,
+      "title": {
+        "de": "Braukurs im Schongauer Brauhaus",
+        "en": "Brewing course at Schongauer Brauhaus"
+      },
+      "description": {
+        "de": "Bierbraukurs von 11 bis etwa 17 Uhr. Buchung über einen Gutschein, Anmeldung zum Termin per E-Mail beim Brauhaus.",
+        "en": "Beer brewing course from 11:00 to about 17:00. Booked with a voucher; register for a date by email with the brewery."
+      },
+      "venue": {
+        "name": "Schongauer Brauhaus",
+        "place": "Schongau",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2027-01-23",
+        "end_date": "2027-02-13",
+        "start_time": "11:00",
+        "end_time": "17:00",
+        "all_day": false,
+        "dates": [
+          "2027-01-23",
+          "2027-01-30",
+          "2027-02-13"
+        ],
+        "opening_hours": null
+      },
+      "primary_tag": "food-drink",
+      "tags": [
+        "food-drink",
+        "talk-workshop"
+      ],
+      "status": "scheduled",
+      "kind": "course",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://brauhaus-schongau.de/braukurse/",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23"
+    },
+    {
       "id": "2027-01-23-fotografischer-sonntagsspaziergang-bilder-und-altenstadt",
       "parent_id": null,
       "title": {
@@ -6548,11 +6649,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2027-01-23-faschingsball-der-kolpingsfamilie-schongau",
@@ -6776,7 +6877,7 @@
         "religion"
       ],
       "status": "scheduled",
-      "kind": "event",
+      "kind": "routine",
       "postponed_to": null,
       "sources": [
         {
@@ -6842,6 +6943,56 @@
         }
       ],
       "first_seen": "2026-12-14",
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "2027-01-27-punzierte-lederschnittarbeiten-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Punzierte Lederschnittarbeiten",
+        "en": "Tooled and Carved Leatherwork"
+      },
+      "description": {
+        "de": "vhs-Kurs in Peiting zum Gestalten von Leder mit Lederschnitt und Punziertechnik.",
+        "en": "Adult education course in Peiting on decorating leather by carving and stamping it."
+      },
+      "venue": {
+        "name": null,
+        "place": "Peiting",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2027-01-27",
+        "end_date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "talk-workshop",
+      "tags": [
+        "talk-workshop",
+        "art-culture"
+      ],
+      "status": "scheduled",
+      "kind": "course",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting/vhs/vhs-peiting/v/wb210-400/f/1",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
       "last_verified": "2026-12-23"
     },
     {
@@ -7063,7 +7214,7 @@
         "talk-workshop"
       ],
       "status": "scheduled",
-      "kind": "routine",
+      "kind": "event",
       "postponed_to": null,
       "sources": [
         {
@@ -7529,6 +7680,56 @@
       "last_verified": "2026-12-23"
     },
     {
+      "id": "2027-02-01-progressive-muskelentspannung-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Progressive Muskelentspannung",
+        "en": "Progressive Muscle Relaxation"
+      },
+      "description": {
+        "de": "vhs-Kurs in Peiting zum Erlernen der Progressiven Muskelentspannung.",
+        "en": "Adult education course in Peiting for learning progressive muscle relaxation."
+      },
+      "venue": {
+        "name": null,
+        "place": "Peiting",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2027-02-01",
+        "end_date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "talk-workshop",
+      "tags": [
+        "talk-workshop",
+        "sports"
+      ],
+      "status": "scheduled",
+      "kind": "course",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting/vhs/vhs-peiting/v/wb301-101/f/1",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23"
+    },
+    {
       "id": "2027-02-02-was-waechst-schon-essbare-pflanzen-im-vorfruehling-peiting",
       "parent_id": null,
       "title": {
@@ -7576,6 +7777,56 @@
         }
       ],
       "first_seen": "2026-12-07",
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "2027-02-02-airfryer-fuer-einsteiger-knusprig-gesund-genial-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Airfryer für Einsteiger: Knusprig, gesund & genial einfach!",
+        "en": "Air Fryer for Beginners: Crispy, Healthy and Easy"
+      },
+      "description": {
+        "de": "vhs-Kochkurs in Peiting für alle, die das Kochen mit der Heißluftfritteuse kennenlernen möchten.",
+        "en": "Adult education cooking course in Peiting introducing cooking with an air fryer."
+      },
+      "venue": {
+        "name": null,
+        "place": "Peiting",
+        "address": null
+      },
+      "schedule": {
+        "start_date": "2027-02-02",
+        "end_date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "food-drink",
+      "tags": [
+        "food-drink",
+        "talk-workshop"
+      ],
+      "status": "scheduled",
+      "kind": "course",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://www.vhs-pfaffenwinkel.de/vhs-peiting/vhs/vhs-peiting/v/wb305-200/f/1",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
       "last_verified": "2026-12-23"
     },
     {
@@ -7973,11 +8224,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-19",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2027-02-17-vorstandsmitglieder-dringend-gesucht-impulse-und-schongau",
@@ -8134,11 +8385,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2027-02-20-90er-fete-vollmond-saunanacht-schongau",
@@ -8276,11 +8527,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2027-02-21-glockenzug-und-glockenweihe-mariae-himmelfahrt-schongau",
@@ -8417,17 +8668,17 @@
       "id": "2027-02-26-klamottenkiste-basar-schongau-west",
       "parent_id": null,
       "title": {
-        "de": "Klamottenkiste – Basar",
-        "en": "Klamottenkiste clothing bazaar"
+        "de": "Klamottenkiste: Basar rund ums Kind in Verklärung Christi",
+        "en": "Klamottenkiste: children's second-hand sale at Verklärung Christi"
       },
       "description": {
-        "de": "Basar „Klamottenkiste“ im Pfarrheim Verklärung Christi.",
-        "en": "“Klamottenkiste” bazaar at the Verklärung Christi parish hall."
+        "de": "Second-Hand-Verkauf von Frühjahrs- und Sommerkleidung für Kinder und Teenies und allem rund ums Kind. Am Freitagabend Einkauf für Schwangere und Menschen mit Behinderung.",
+        "en": "Second-hand sale of spring and summer clothes for children and teens and other children's items. Friday evening session for pregnant women and people with disabilities."
       },
       "venue": {
-        "name": "Pfarrheim Verklärung Christi",
+        "name": "Pfarrei Verklärung Christi",
         "place": "Schongau West",
-        "address": null
+        "address": "Schönlinderstr. 39, 86956 Schongau"
       },
       "schedule": {
         "start_date": "2027-02-26",
@@ -8435,8 +8686,22 @@
         "start_time": null,
         "end_time": null,
         "all_day": false,
-        "dates": null,
-        "opening_hours": null
+        "dates": [
+          "2027-02-26",
+          "2027-02-27"
+        ],
+        "opening_hours": [
+          {
+            "days": "2027-02-26",
+            "from": "18:00",
+            "to": "19:00"
+          },
+          {
+            "days": "2027-02-27",
+            "from": "09:00",
+            "to": "12:00"
+          }
+        ]
       },
       "primary_tag": "market-festival",
       "tags": [
@@ -8451,6 +8716,18 @@
         {
           "url": "https://www.pg-schongau.com/wp-content/uploads/2026/12/Pfarrbrief-Winter-2026-final-Homepage.pdf",
           "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://altlandkreis.biz/events/klamottenkiste-verklaerung-christi-schongau-west/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://altlandkreis.biz/events/klamottenkiste-fuer-schwangere-u-behinderte-pfarrei-verklaerung-christi-schongau-west/",
+          "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
         }
@@ -8508,22 +8785,22 @@
       "id": "2027-02-28-konzert-in-der-passion-altenstadt",
       "parent_id": null,
       "title": {
-        "de": "Konzert in der Passion",
-        "en": "Concert in the Passion"
+        "de": "Konzert in der Passionszeit",
+        "en": "Passiontide concert"
       },
       "description": {
-        "de": "Konzert der Reihe Festlicher Sommer in der Wies in der Basilika Altenstadt (Vorschau 2027).",
-        "en": "Concert of the Festlicher Sommer in der Wies series in the Altenstadt basilica (2027 preview)."
+        "de": "Chor und Orchester der Stadt Schongau unter Markus Bauer mit Vokal- und Orchesterwerken aus verschiedenen Epochen. Einlass 16:30 Uhr, Eintritt frei, Spenden erbeten.",
+        "en": "The Schongau town choir and orchestra under Markus Bauer perform vocal and orchestral works from various eras. Doors 16:30, free entry, donations welcome."
       },
       "venue": {
         "name": "Basilika Altenstadt",
         "place": "Altenstadt",
-        "address": null
+        "address": "St.-Michael-Str. 4, 86972 Altenstadt"
       },
       "schedule": {
         "start_date": "2027-02-28",
         "end_date": null,
-        "start_time": null,
+        "start_time": "17:00",
         "end_time": null,
         "all_day": false,
         "dates": null,
@@ -8542,6 +8819,12 @@
           "primary": true,
           "first_seen": "2026-11-29",
           "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://altlandkreis.biz/events/konzert-in-der-passionszeit/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-29",
@@ -8555,13 +8838,13 @@
         "en": "Peiting farmers' market"
       },
       "description": {
-        "de": "Monatlicher Bauernmarkt auf dem Hauptplatz bei der Pfarrkirche St. Michael.",
-        "en": "Monthly farmers' market on the main square by St. Michael's parish church."
+        "de": "Traditioneller Bauernmarkt am oberen Hauptplatz, von März bis Dezember jeweils am ersten Freitag im Monat.",
+        "en": "Traditional farmers' market on the upper Hauptplatz, held on the first Friday of each month from March to December."
       },
       "venue": {
         "name": "Hauptplatz bei der Pfarrkirche St. Michael",
         "place": "Peiting",
-        "address": "Hauptplatz, 86971 Peiting"
+        "address": "86971 Peiting"
       },
       "schedule": {
         "start_date": "2027-03-05",
@@ -8730,7 +9013,7 @@
           "url": "https://allevents.in/schongau/kai-and-funky-von-ton-steine-scherben-featbirte-volta-in-schongau-im-reaktor/200031133762518",
           "primary": false,
           "first_seen": "2026-12-10",
-          "last_seen": "2026-12-10"
+          "last_seen": "2026-12-23"
         },
         {
           "url": "https://www.kivondo.de/Scherben-akustisch/",
@@ -8779,11 +9062,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-19",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2027-03-13-the-last-drop-peiting",
@@ -8822,11 +9105,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2027-03-16-gedaechtnistraining-mit-senioren-schongau",
@@ -9014,27 +9297,27 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2027-03-25-peitinger-bauernmarkt-ostermarkt-am",
       "parent_id": null,
       "title": {
-        "de": "Peitinger Ostermarkt am Gründonnerstag",
-        "en": "Peiting Easter market on Maundy Thursday"
+        "de": "Peitinger Bauernmarkt – Ostermarkt am Gründonnerstag",
+        "en": "Peiting farmers' market – Easter market on Maundy Thursday"
       },
       "description": {
-        "de": "Österliche Ausgabe des Bauernmarkts auf dem Hauptplatz.",
-        "en": "Easter edition of the farmers' market on the main square."
+        "de": "Österliche Ausgabe des Peitinger Bauernmarkts am Gründonnerstag am oberen Hauptplatz.",
+        "en": "Easter edition of the Peiting farmers' market on Maundy Thursday on the upper Hauptplatz."
       },
       "venue": {
         "name": "Hauptplatz bei der Pfarrkirche St. Michael",
         "place": "Peiting",
-        "address": "Hauptplatz, 86971 Peiting"
+        "address": "86971 Peiting"
       },
       "schedule": {
         "start_date": "2027-03-25",
@@ -9260,11 +9543,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2027-04-10-zoom-tasting-peiting",
@@ -9303,11 +9586,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-19",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-19",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2027-04-11-tag-der-offenen-tuer-feuerwehr-schongau",
@@ -9376,17 +9659,17 @@
       "id": "2027-04-13-harry-g-obacht-peiting",
       "parent_id": null,
       "title": {
-        "de": "Harry G: Obacht",
-        "en": "Harry G: Obacht"
+        "de": "Harry G – Obacht",
+        "en": "Harry G – Obacht"
       },
       "description": {
-        "de": "Comedy-Programm von Harry G in der Schlossberghalle.",
-        "en": "Comedy show by Harry G at the Schlossberghalle."
+        "de": "Der Kabarettist Harry G tritt mit seinem Programm „Obacht“ in der Schlossberghalle auf.",
+        "en": "Comedian Harry G performs his show \"Obacht\" at the Schlossberghalle."
       },
       "venue": {
-        "name": "Schloßberghalle",
+        "name": "Schlossberghalle",
         "place": "Peiting",
-        "address": "Münchener Straße 13, 86971 Peiting"
+        "address": null
       },
       "schedule": {
         "start_date": "2027-04-13",
@@ -9486,6 +9769,12 @@
         },
         {
           "url": "https://veranstaltungen.pfaffen-winkel.de/peiting/harry-g-obacht-ebde901202930a47c12d6cd724bb5e3fd.html",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://veranstaltungen.meinestadt.de/peiting/konzerte/alle",
           "primary": false,
           "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
@@ -9821,7 +10110,7 @@
           "url": "https://veranstaltungen.meinestadt.de/schongau/kurse-seminare/alle",
           "primary": false,
           "first_seen": "2026-12-22",
-          "last_seen": "2026-12-22"
+          "last_seen": "2026-12-23"
         },
         {
           "url": "https://veranstaltungen.meinestadt.de/peiting/kurse-seminare/alle",
@@ -9870,6 +10159,12 @@
           "url": "https://allevents.in/schongau/all",
           "primary": true,
           "first_seen": "2026-12-14",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://allevents.in/schongau/willy-astor-reimart-und-lachkunde-prädikat-wortvoll/200031155759241",
+          "primary": false,
+          "first_seen": "2026-12-23",
           "last_seen": "2026-12-23"
         }
       ],
@@ -9977,11 +10272,11 @@
         "en": "Tom & Basti – Zwoaschneidig"
       },
       "description": {
-        "de": "Konzert von Tom & Basti in der Schlossberghalle Peiting, Sitzplätze.",
-        "en": "Concert by Tom & Basti at the Schlossberghalle in Peiting, seated."
+        "de": "Auftritt von Tom & Basti mit ihrem Programm „Zwoaschneidig“ in Peiting.",
+        "en": "Tom & Basti perform their programme \"Zwoaschneidig\" in Peiting."
       },
       "venue": {
-        "name": "Schlossberghalle",
+        "name": null,
         "place": "Peiting",
         "address": null
       },
@@ -9994,10 +10289,10 @@
         "dates": null,
         "opening_hours": null
       },
-      "primary_tag": "concert",
+      "primary_tag": "theatre-cinema",
       "tags": [
-        "concert",
-        "theatre-cinema"
+        "theatre-cinema",
+        "concert"
       ],
       "status": "scheduled",
       "kind": "event",
@@ -10007,17 +10302,23 @@
           "url": "https://www.eventim.de/cityd/peiting-3451/",
           "primary": true,
           "first_seen": "2026-12-07",
-          "last_seen": "2026-12-07"
+          "last_seen": "2026-12-23"
         },
         {
           "url": "https://www.eventfinder.de/peiting/konzerte/april/",
           "primary": false,
           "first_seen": "2026-12-14",
           "last_seen": "2026-12-14"
+        },
+        {
+          "url": "https://veranstaltungen.meinestadt.de/schongau/konzerte/konzerte-allgemein",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-12-07",
-      "last_verified": "2026-12-14"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2027-04-26-imkerei-schongau",
@@ -10232,11 +10533,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-13",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-13",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2027-05-13-politisch-lied-in-bayern-politische-lieder-aus-schwabniederhofen",
@@ -10424,11 +10725,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2027-05-22-whisky-dinner-peiting",
@@ -10467,11 +10768,11 @@
           "url": "https://xaver-peiting.de/events/",
           "primary": true,
           "first_seen": "2026-11-23",
-          "last_seen": "2026-12-21"
+          "last_seen": "2026-12-23"
         }
       ],
       "first_seen": "2026-11-23",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "2027-06-04-fliegender-teppich-gruberich-schwabniederhofen",
@@ -10673,6 +10974,105 @@
         }
       ],
       "first_seen": "2026-12-17",
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "2027-06-18-warm-up-tasting-zur-oldtimer-rundfahrt-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Warm-up-Tasting zur Oldtimer-Rundfahrt",
+        "en": "Warm-up tasting for the vintage bus tour"
+      },
+      "description": {
+        "de": "Whisky-Tasting mit sechs Diageo-Whiskys, moderiert von Markus Le Carpentier, als Auftakt zum Oldtimer-Wochenende. Anmeldung erforderlich.",
+        "en": "Whisky tasting with six Diageo whiskies hosted by Markus Le Carpentier, opening the vintage bus weekend. Registration required."
+      },
+      "venue": {
+        "name": "Xaver Bar & Lounge",
+        "place": "Peiting",
+        "address": "Ammergauer Straße 11+16, 86971 Peiting"
+      },
+      "schedule": {
+        "start_date": "2027-06-18",
+        "end_date": null,
+        "start_time": "20:00",
+        "end_time": "23:00",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "food-drink",
+      "tags": [
+        "food-drink"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.xaver-peiting.de/event/warm-up-tasting-zur-oldtimer-rundfahrt/",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
+      "last_verified": "2026-12-23"
+    },
+    {
+      "id": "2027-06-19-whisky-tagesausflug-im-1968er-doppeldecker-bus-peiting",
+      "parent_id": null,
+      "title": {
+        "de": "Whisky-Tagesausflug im 1968er Doppeldecker-Bus",
+        "en": "Whisky day trip in a 1968 double-decker bus"
+      },
+      "description": {
+        "de": "Tagesfahrt durch Oberbayern im Neoplan Skyliner mit Besuch der SLYRS-Destillerie und Whisky-Verkostung. 139 € ohne Mittagessen, mit Anmeldung.",
+        "en": "Day trip through Upper Bavaria in a Neoplan Skyliner with a visit to the SLYRS distillery and a whisky tasting. €139 without lunch, registration needed."
+      },
+      "venue": {
+        "name": "Xaver Bar & Lounge (Treffpunkt)",
+        "place": "Peiting",
+        "address": "Ammergauer Straße 11+16, 86971 Peiting"
+      },
+      "schedule": {
+        "start_date": "2027-06-19",
+        "end_date": null,
+        "start_time": "10:00",
+        "end_time": "18:30",
+        "all_day": false,
+        "dates": null,
+        "opening_hours": null
+      },
+      "primary_tag": "food-drink",
+      "tags": [
+        "food-drink",
+        "outdoor"
+      ],
+      "status": "scheduled",
+      "kind": "event",
+      "postponed_to": null,
+      "sources": [
+        {
+          "url": "https://www.xaver-peiting.de/event/whisky-tasting-tagesausflug-mit-dem-1968er-neoplan-skyliner-doppeldecker-bus/",
+          "primary": true,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        },
+        {
+          "url": "https://xaver-peiting.de/events/",
+          "primary": false,
+          "first_seen": "2026-12-23",
+          "last_seen": "2026-12-23"
+        }
+      ],
+      "first_seen": "2026-12-23",
       "last_verified": "2026-12-23"
     }
   ]
