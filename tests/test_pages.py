@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 from collections.abc import Callable
-from datetime import timedelta
+from datetime import date, timedelta
 from pathlib import Path
 from typing import Any
 
@@ -303,3 +303,26 @@ def test_seen_events_change_only_what_was_reported(setup: tuple[Any, Path]) -> N
     assert seen.status.value == "cancelled" and seen.schedule.start_time == "20:00"
     assert seen.schedule.start_date.isoformat() == "2026-11-21" and seen.id == event.id
     assert [s.url for s in seen.sources] == [WHITELIST]
+
+
+def test_seen_night_event_moves_with_its_end(setup: tuple[Any, Path]) -> None:
+    """A party until 04:00 is a single-day event: a new date moves its end along."""
+    config, _ = setup
+    event = crawl.to_event(
+        crawl.Candidate.model_validate(_event("Kabarett", "2026-11-20", WHITELIST)),
+        config=config,
+        places=crawl.PlaceIndex(
+            [crawl.Place(name="Schongau", osm_id="node/1", place_type="town", lat=47.8, lon=10.9)]
+        ),
+        blocked=[],
+        today=TODAY,
+    )
+    night = event.schedule.model_copy(
+        update={"start_time": "21:00", "end_time": "04:00", "end_date": date(2026, 11, 21)}
+    )
+    event = event.model_copy(update={"schedule": night})
+    items = [{"id": event.id, "status": "scheduled", "start_date": "2026-11-27"}]
+    found, _ = crawl.seen_events(items, {event.id: event}, config=config, blocked=[], today=TODAY)
+    moved = found[0].schedule
+    assert (moved.start_date, moved.end_date) == (date(2026, 11, 27), date(2026, 11, 28))
+    assert moved.last_date == date(2026, 11, 27)

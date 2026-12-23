@@ -77,7 +77,9 @@ def event_ld(
             "address": address,
         },
     }
-    end_day = s.end_date or (s.start_date if s.end_time else None)
+    end_day = s.end_date if s.end_date != s.start_date else None
+    if end_day is None and s.end_time:
+        end_day = s.end_day(s.start_date)
     data["endDate"] = _iso(end_day, s.end_time, tz) if end_day else s.start_date.isoformat()
     primary = next(src.url for src in event.sources if src.primary)
     data["sameAs"] = primary
@@ -161,7 +163,7 @@ def ics(site: Site, lang: str) -> str:
             if s.start_time and first == last:
                 lines.append(f"DTSTART:{_utc(first, s.start_time, tz)}")
                 if s.end_time:
-                    lines.append(f"DTEND:{_utc(first, s.end_time, tz)}")
+                    lines.append(f"DTEND:{_utc(s.end_day(first), s.end_time, tz)}")
             else:
                 lines.append(f"DTSTART;VALUE=DATE:{first:%Y%m%d}")
                 lines.append(f"DTEND;VALUE=DATE:{last + timedelta(days=1):%Y%m%d}")

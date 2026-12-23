@@ -638,7 +638,7 @@ def seen_events(
             continue
         s = event.schedule
         update: dict[str, Any] = {}
-        if not s.dates and s.end_date in (None, s.start_date):  # only single days move
+        if not s.dates and s.last_date == s.start_date:  # only single days move
             if re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", str(item.get("start_time") or "")):
                 update["start_time"] = item["start_time"]
             try:
@@ -646,7 +646,9 @@ def seen_events(
             except ValueError:
                 day = None
             if day is not None and today <= day <= store_end:
-                update |= {"start_date": day, "end_date": None}
+                overnight = s.end_date is not None and s.end_date > s.start_date
+                end = day + timedelta(days=1) if overnight else None
+                update |= {"start_date": day, "end_date": end}
         status = event.status
         if item.get("status") == "cancelled":
             status = EventStatus.CANCELLED

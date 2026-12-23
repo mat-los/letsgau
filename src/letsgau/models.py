@@ -12,7 +12,7 @@ the last run in ``State``.
 
 from __future__ import annotations
 
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from enum import StrEnum
 from typing import Annotated, Any, Literal
 
@@ -182,6 +182,11 @@ class OpeningHours(_DataModel):
         return super().model_dump(**kwargs)  # type: ignore[arg-type]
 
 
+NIGHT_ENDS = "06:00"
+"""An event that ends by this time (inclusive) belongs to the evening before, not to the day it
+ends on: a party from 21:00 to 04:00 is a single-day event."""
+
+
 class Schedule(_DataModel):
     start_date: date
     end_date: date | None = None
@@ -204,7 +209,22 @@ class Schedule(_DataModel):
 
     @property
     def last_date(self) -> date:
-        return self.end_date or self.start_date
+        """The last day the event counts for. ``end_date``, or the day before if the event ends
+        in the night (see :data:`NIGHT_ENDS`). Listed ``dates`` and ``opening_hours`` name their
+        days themselves, so they are never shortened."""
+        if self.end_date is None or self.end_date == self.start_date:
+            return self.start_date
+        ends_at_night = self.end_time is not None and self.end_time <= NIGHT_ENDS
+        if ends_at_night and not (self.all_day or self.dates or self.opening_hours):
+            return self.end_date - timedelta(days=1)
+        return self.end_date
+
+    def end_day(self, day: date) -> date:
+        """The calendar day on which the event of ``day`` ends (for feeds): the next day if it
+        runs past midnight."""
+        if self.start_time and self.end_time and self.end_time < self.start_time:
+            return day + timedelta(days=1)
+        return day
 
 
 class EventSource(_DataModel):
