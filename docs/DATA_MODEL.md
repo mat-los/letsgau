@@ -189,6 +189,10 @@ Merge rules (Phase 3, `src/letsgau/merge.py`):
   the merge model) are dropped or removed and logged; events whose German title
   matches `excluded_title_patterns` are removed without asking the AI, and
   entries the crawl calls `offer` or `course_series` are removed.
+- **Weekly meetings:** a `routine` or `course` stored only with its first and last
+  date, both on the same weekday, gets one date per week in `schedule.dates`, so it
+  is listed on that weekday instead of every day (school and public holidays are
+  not known). Entries with `dates` or `opening_hours`, and every `event`, stay.
 - **Occasions:** acts announced one by one at the same venue on the same day
   that the merge model calls one occasion get a main event added by the merge
   (its title and description from the model), with the acts as its program

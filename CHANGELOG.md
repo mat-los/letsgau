@@ -24,6 +24,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- A weekly meeting stored only with its first and last date (a dance group from September to
+  January) is listed on its weekday with its next dates, no longer on every day.
 - Courses over several sessions that are booked as a whole (language, yoga, swimming, weekend
   courses) are no longer listed, whoever offers them; talks and single-day workshops stay. The
   crawl reports them as the new kind `course_series`, which is dropped like `offer`; an
