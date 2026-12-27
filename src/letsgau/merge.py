@@ -753,6 +753,21 @@ def group_occasion(events: dict[str, Event], occasion: Occasion) -> tuple[str, l
     return main.id, [m.id for m in items]
 
 
+def weekly_dates(event: Event) -> list[date] | None:
+    """The single days of a weekly meeting stored only as a date range, or None.
+
+    Without ``dates`` a range counts for every day. A ``routine`` or ``course`` that starts and
+    ends on the same weekday, weeks apart, and has no opening hours meets on that weekday; an
+    ``event`` (an exhibition, a market) may well run daily and is never changed."""
+    s = event.schedule
+    span = (s.last_date - s.start_date).days
+    if event.kind not in (EventKind.ROUTINE, EventKind.COURSE) or s.dates or s.opening_hours:
+        return None
+    if span < 7 or span % 7:
+        return None
+    return [s.start_date + timedelta(days=n) for n in range(0, span + 1, 7)]
+
+
 def classify(event: Event, kind: str | None, primary: str | None) -> Event:
     """Set an unclassified event's kind and move ``primary`` to the front of its tags (at most
     :data:`MAX_TAGS`); a demoted :data:`NARROW_TAG` is dropped."""
@@ -973,6 +988,13 @@ def apply(
             new_tag = events[key].primary_tag
             report.retagged.append((key, before.primary_tag, new_tag))
             _log(f"{before.title.de!r}: primary tag {before.primary_tag} -> {new_tag}")
+
+    for key, event in events.items():  # after the classification: the rule needs the kind
+        dates = weekly_dates(event)
+        if dates:
+            schedule = event.schedule.model_copy(update={"dates": dates})
+            events[key] = event.model_copy(update={"schedule": schedule})
+            _log(f"{event.title.de!r}: weekly, {len(dates)} dates instead of every day")
 
     for key in found:
         status = events[key].status

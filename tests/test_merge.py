@@ -789,6 +789,31 @@ def test_a_known_course_series_is_removed() -> None:
     assert report.excluded == {spanish.id: merge.COURSE_SERIES}
 
 
+def test_a_weekly_meeting_gets_its_dates() -> None:
+    def make(title: str, end: str, kind: str, **schedule: Any) -> Event:
+        base = {"start_date": "2026-11-11", "end_date": end, "start_time": "09:30"}
+        return ev(title, "2026-11-11", kind=kind, schedule=base | schedule)
+
+    hours = [{"days": "mon-fri", "from": "14:00", "to": "16:00"}]
+    dance = make("Gesellige Tänze", "2026-12-02", "routine")
+    others = [
+        make("Ausstellung", "2026-12-02", "event"),
+        make("Publikumslauf", "2026-12-02", "routine", opening_hours=hours),
+        make("Ferienlager", "2026-11-14", "routine"),
+        make("Lesekreis", "2026-12-02", "routine", dates=["2026-11-11", "2026-12-02"]),
+    ]
+    stored = EventsFile(updated_at="2026-11-09T00:00:00Z", events=[dance, *others])
+    merged, _ = run(stored, [], DAY1)
+    result = by_title(merged)
+    assert result["Gesellige Tänze"].schedule.dates == [
+        date(2026, 11, 11),
+        date(2026, 11, 18),
+        date(2026, 11, 25),
+        date(2026, 12, 2),
+    ]
+    assert all(result[e.title.de].schedule == e.schedule for e in others)
+
+
 def test_the_topic_check_sees_the_dates() -> None:
     spanish = ev("Spanisch A2", "2026-11-23", end="2027-01-27")
     prompt = merge.render_prompt([], [spanish], ["Courses"], [], [], [])
