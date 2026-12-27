@@ -185,7 +185,7 @@ These are in the calendar already. When you find one of them again, do not write
 "events": list it in "known_seen" with its id (the first value of the line), "status" scheduled or
 cancelled, "start_date" or "start_time" only if they changed (otherwise null), "source_url" the
 page where you saw it{% if mode == "pages" %} ("file": the page){% endif %}, and its "kind" (see the rules; "offer"
-removes it from the calendar). "parent_ref": the id of a known multi-day event (listed in the
+and "course_series" remove it from the calendar). "parent_ref": the id of a known multi-day event (listed in the
 rules) if the source says this event is a part of it, otherwise null. Write out in "events" only events that are
 not in this list, and a postponed one (with status "postponed" and "postponed_to_date", plus a
 separate entry at its new date).
@@ -205,10 +205,15 @@ separate entry at its new date).
 ## Rules
 
 - Only events with a concrete date in one of the municipalities above. Invent nothing.
-- Courses, workshops and talks that anyone can book (adult education centre/vhs, music school,
-  library, clubs) are events: one entry per course, with all its dates in "dates" or its first
-  and last date, the start time and the place. A course list with several pages: read every page
-  up to the end of the window.
+- Talks and single-day courses or workshops that anyone can book (adult education centre/vhs,
+  music school, library, clubs, companies) are events; if the same single-day workshop is offered
+  on several days to choose from, that is one entry with "dates". A course over several sessions
+  that is booked as a whole (language, yoga, fitness, dance, swimming; also a weekend or compact
+  course) is not listed, whoever offers it: do not report a new one, and give a known one the
+  kind "course_series". A course list often shows only the first date: the number of sessions,
+  the duration ("10x", "10 Abende", "ab 11.1.") or the course page tells which it is. If that
+  stays unclear, treat it as a course over several sessions. A course list with several pages:
+  read every page up to the end of the window.
 - Regular church services (Sunday or weekday masses, regular worship) are not events. Special
   services and religious occasions are: e.g. St. Martin's procession, Advent or Taizé prayers,
   pilgrimages, patronal and parish festivals, special services for an occasion (Christmette, a
@@ -220,7 +225,10 @@ separate entry at its new date).
   - "routine": the same thing every week or month without a programme of its own (prayer groups,
     Bible study, weekly club, youth or senior groups such as a games afternoon or a lunch,
     regular training, public skating hours, lower-league, reserve and youth matches).
-  - "course": a course or workshop that needs a booking (cooking, language, yoga, vhs).
+  - "course": a course or workshop on a single day or evening that can be booked on its own
+    (a cooking or barbecue evening, a craft workshop, a guided plant walk).
+  - "course_series": a course over several sessions, booked as a whole (see above); it is not
+    listed.
   - "offer": not an event (a menu special or theme dinner without a programme, a discount or
     free entry, opening hours of a museum, pool or sauna, an appointment such as a badge test, a
     collection, helpers preparing an event). Report it with "kind": "offer"; it is not listed.

@@ -176,7 +176,8 @@ python -m letsgau run --job events --dry-run --limit-places 3
   primary tag `seniors` (kind, primary tag; a demoted `seniors` is dropped) cost
   one call to the merge model (Haiku) per run; if that call fails, unclear
   pairs stay separate and nothing is reclassified. Only the crawl model removes
-  entries as offers (`removed '…': not an event (offer)`): it read the source,
+  entries as offers or course series (`removed '…': not an event (offer)`,
+  `removed '…': course over several sessions (course_series)`): it read the source,
   the merge model sees one line per event. Each unclear pair is logged with the
   model's answer (`tie-break N: 'A' / 'B' (date): same event|different`); a pair of two
   programme items of the same main event names that event in the prompt.

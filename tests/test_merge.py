@@ -779,6 +779,22 @@ def test_the_merge_model_classifies_and_retags_but_never_removes() -> None:
     assert {e.id: e.kind for e in again.events}[old.id] is EventKind.ROUTINE
 
 
+def test_a_known_course_series_is_removed() -> None:
+    spanish = ev("Spanisch A2", "2026-11-23", end="2027-01-27", kind="course")
+    grill = ev("Wintergrillkurs", "2026-11-20", kind="course")
+    stored = EventsFile(updated_at="2026-11-09T00:00:00Z", events=[spanish, grill])
+    seen = spanish.model_copy(update={"kind": EventKind.COURSE_SERIES})
+    merged, report = run(stored, [seen, grill], DAY1)
+    assert [e.title.de for e in merged.events] == ["Wintergrillkurs"]
+    assert report.excluded == {spanish.id: merge.COURSE_SERIES}
+
+
+def test_the_topic_check_sees_the_dates() -> None:
+    spanish = ev("Spanisch A2", "2026-11-23", end="2027-01-27")
+    prompt = merge.render_prompt([], [spanish], ["Courses"], [], [], [])
+    assert f"- {spanish.id} | Spanisch A2 | 2026-11-23 to 2027-01-27 |" in prompt
+
+
 def test_a_classified_event_with_the_seniors_tag_is_checked_again() -> None:
     # tagged "seniors" by one extraction and kept by known_seen confirmations since
     market = ev(

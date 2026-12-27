@@ -484,6 +484,10 @@ OFFER = "not an event (offer)"
 """Reason for a known event the crawl found again and called an offer (``MergeReport.excluded``).
 Only the crawl model, which read the source, removes entries as offers: the merge model sees one
 line per event and, in the live test, called a Christmas market and themed sauna nights offers."""
+COURSE_SERIES = "course over several sessions (course_series)"
+"""Reason for a course that is booked as a whole series; also only reported by the crawl model."""
+DROPPED_KINDS = {EventKind.OFFER: OFFER, EventKind.COURSE_SERIES: COURSE_SERIES}
+"""Kinds that are never listed or stored, with the reason."""
 KINDS = ("event", "routine", "course")
 
 
@@ -940,9 +944,9 @@ def apply(
         del events[key]
         found.discard(key)
 
-    for key in [k for k, e in events.items() if e.kind is EventKind.OFFER]:
-        report.excluded[key] = OFFER
-        _log(f"removed {events[key].title.de!r}: {OFFER}")
+    for key in [k for k, e in events.items() if e.kind in DROPPED_KINDS]:
+        report.excluded[key] = DROPPED_KINDS[events[key].kind]
+        _log(f"removed {events[key].title.de!r}: {report.excluded[key]}")
         del events[key]
         found.discard(key)
 
