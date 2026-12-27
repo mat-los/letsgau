@@ -241,6 +241,14 @@ the obvious cases (`'\bJahreshauptversammlung\b'`, `'\bProbe\b'`); everything
 else is left to `excluded_topics`. Write patterns in single quotes in YAML. An
 invalid pattern is a configuration error. Default: none.
 
+## `excluded_course_domains`
+
+List of domains (subdomains included; default: empty). An event of kind `course`
+with a source on one of them is removed by the merge, new and stored ones,
+without asking the AI. Other events from the same site (talks, readings) stay,
+and so do courses of other organizers. For example, `vhs-pfaffenwinkel.de` keeps
+the weekly courses of an adult education centre out of the calendar.
+
 ## `tags`
 
 Fixed list of `{id, de, en}`. IDs are lowercase kebab-case and unique; the AI

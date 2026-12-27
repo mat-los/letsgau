@@ -24,6 +24,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- New option `excluded_course_domains`: events of kind `course` with a source on one of
+  these domains are never listed. Bundled instance: the courses of the vhs Pfaffenwinkel
+  are excluded (also as an `excluded_topics` entry); stored ones are removed on the next
+  events run. Talks and other one-off vhs events and courses of other organizers stay.
 - Bundled instance: a club's plain meal or get-together in its own clubhouse
   (Weißwurstessen im Trachtenheim) counts as a members' event and is excluded; stored ones
   are removed on the next events run.

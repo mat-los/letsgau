@@ -1718,6 +1718,7 @@ def run(
         ),
         report=report,
         excluded_title=config.excluded_title,
+        course_domains=config.excluded_course_domains,
     )
     result.merge = report
     result.before = list(existing.events) if existing is not None else []

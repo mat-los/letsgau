@@ -79,6 +79,7 @@ excluded_topics:                        # topic blacklist: never include such ev
   - "Self-help and support groups and their meetings: Selbsthilfegruppe (e.g. for multiple sclerosis, cancer, addiction), Anonyme Alkoholiker, grief groups (Trauergruppe, Trauercafé), groups for relatives (Angehörigengruppe) and similar discussion circles for people affected"
   - "Church services and worship of any kind, also special ones: masses, Gottesdienst, Wortgottesfeier, Christmette, Rorate, devotions (Andacht, Maiandacht), rosary, Eucharistic adoration, prayer services, confession times. Church concerts, processions such as the St. Martin's procession, pilgrimages, parish festivals and Christmas markets are not excluded, nor is an event that only has a short devotion or blessing as one part of its programme (an Advent walk with an Andacht, a market opened with a blessing)"
   - "Bible and faith meetings, also ecumenical ones: Bible talks and Bible study (Bibelgespräch, Bibelkreis, Bibelstunde), Bible days for children (Kinderbibeltag), prayer groups (Gebetskreis), house groups (Hauskreis) and faith courses (Glaubenskurs, Alpha-Kurs). This is about the content, not the organizer: a parish's concert, talk on a general topic, party, games evening, walk, or children's, seniors' or craft group is not excluded"
+  - "Courses of the adult education centre (Volkshochschule, vhs Pfaffenwinkel with its branches in Schongau and Peiting): language, yoga, fitness, dance, cooking, craft and similar courses and workshops with registration, also single-day ones. Talks, readings, concerts and other one-off events of the vhs are not excluded, nor are courses of other organizers"
   - "Events in strip clubs, swinger clubs and erotic events"
   - "Events by far-right parties and groups"
   - "Events only for members or a closed group: annual general meetings (Jahreshauptversammlung, Hauptversammlung), a club's own year-end, Christmas, St. Nicholas or New Year's Eve party (Jahresabschlussfeier, Weihnachtsfeier, Nikolausfeier, Silvesterfeier eines Vereins, also of its youth group), a club's commemoration day, members' outings such as company visits, internal club evenings, a club's plain meal or get-together in its own clubhouse with nothing that invites guests (Weißwurstessen im Trachtenheim; keep a Frühschoppen with a band, a ball or a festival), members' shooting practice, club shooting contests and their prize-giving, rehearsals (Probe) and preparation meetings of a choir or nativity play, confirmation classes (Konfirmandenunterricht), helpers' work sessions, invitations to a specific group (baptism families, care-home residents) and training sessions not open to the public"
@@ -124,6 +125,9 @@ excluded_title_patterns:                # regexes (case-insensitive) on the Germ
   - '\b(2\.|zweite|3\.|dritte)\s*Mannschaft\b'
   - '\breserve\b'
   - '\b(männer|herren|frauen|damen)\s+[2-9]\b'   # "Herren 2", a lower team
+
+excluded_course_domains:                # courses (kind "course") with a source on these domains are never listed; talks etc. stay
+  - "vhs-pfaffenwinkel.de"
 
 tags:                                   # fixed list, the AI must not invent new ones
   - { id: concert,         de: "Konzert",            en: "Concert" }

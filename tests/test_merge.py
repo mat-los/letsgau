@@ -499,6 +499,26 @@ def test_new_events_on_excluded_topics_are_dropped() -> None:
     assert report.excluded == {course.id: "First-aid courses and similar mandatory courses"}
 
 
+def test_courses_from_excluded_domains_are_dropped() -> None:
+    vhs = "https://www.vhs-example.de/"
+    stored = ev("Yoga", "2026-11-20", url=vhs + "yoga", kind="course")
+    talk = ev("Vortrag Rauhnächte", "2026-11-21", url=vhs + "talk", kind="event")
+    brewing = ev("Braukurs", "2026-11-22", url="https://brewery.example/", kind="course")
+    new = ev("Spanisch A2", "2026-11-23", url=vhs + "spanish")  # classified by the merge
+
+    def decide(pairs: Sequence[Pair], _new: Sequence[Event], _classify: Any = ()) -> Decisions:
+        return Decisions(kinds={new.id: "course"})
+
+    before = EventsFile(updated_at="2026-11-09T00:00:00Z", events=[stored, talk, brewing])
+    report = MergeReport()
+    merged = apply(
+        before, [new], today=DAY1, decide=decide, report=report, course_domains=["vhs-example.de"]
+    )
+    assert set(by_title(merged)) == {"Vortrag Rauhnächte", "Braukurs"}
+    assert report.excluded == dict.fromkeys([stored.id, new.id], "course from vhs-example.de")
+    assert report.added == []
+
+
 # --- AI decider with the merge prompt ----------------------------------------------------
 
 

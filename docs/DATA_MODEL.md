@@ -187,7 +187,8 @@ Merge rules (Phase 3, `src/letsgau/merge.py`):
   event was dropped; only an explicit cancellation or new date changes the status.
 - **Topic check:** new and stored events matching `excluded_topics` (judged by
   the merge model) are dropped or removed and logged; events whose German title
-  matches `excluded_title_patterns` are removed without asking the AI, and
+  matches `excluded_title_patterns` are removed without asking the AI, courses
+  with a source on one of the `excluded_course_domains` are removed, and
   entries the crawl calls `offer` are removed.
 - **Occasions:** acts announced one by one at the same venue on the same day
   that the merge model calls one occasion get a main event added by the merge
