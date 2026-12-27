@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T09:12:49Z",
+  "updated_at": "2026-12-27T21:35:14Z",
   "accounts": {
     "loewenhof_schongau": {
       "origin": "whitelist",
@@ -11738,6 +11738,381 @@
       "username": "xaverlounge",
       "permalink": "https://www.instagram.com/p/DhXWorAKdNW/",
       "posted": "2026-12-25",
+      "version": 1,
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "events": []
+    },
+    "18109962227021052": {
+      "username": "pgaltenstadt",
+      "permalink": "https://www.instagram.com/p/DhclykGEa8h/",
+      "posted": "2026-12-27",
+      "version": 1,
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "events": []
+    },
+    "18128229163943601": {
+      "username": "stadt.schongau",
+      "permalink": "https://www.instagram.com/p/DhdajcUj7bl/",
+      "posted": "2026-12-27",
+      "version": 1,
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "events": []
+    },
+    "18137715529828967": {
+      "username": "ea_schongau",
+      "permalink": "https://www.instagram.com/p/DhcxmOujh1G/",
+      "posted": "2026-12-27",
+      "version": 1,
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "events": [
+        {
+          "ref": "e1",
+          "parent_ref": null,
+          "title": {
+            "de": "Internationales U9-Eishockeyturnier",
+            "en": "International U9 ice hockey tournament"
+          },
+          "description": {
+            "de": "Internationales Eishockeyturnier für U9-Mannschaften im Schongauer Eisstadion. Der Publikumslauf entfällt an diesem Tag.",
+            "en": "International ice hockey tournament for under-9 teams at the Schongau ice stadium. There is no public skating that day."
+          },
+          "venue": {
+            "name": "Eisstadion Schongau",
+            "place": "Schongau",
+            "address": "Lechuferstraße"
+          },
+          "schedule": {
+            "start_date": "2026-12-28",
+            "end_date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "sports",
+          "tags": [
+            "sports",
+            "family-kids"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DhcxmOujh1G/",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e2",
+          "parent_ref": null,
+          "title": {
+            "de": "Publikumslauf im Eisstadion Schongau",
+            "en": "Public ice skating at Schongau ice stadium"
+          },
+          "description": {
+            "de": "Öffentliches Eislaufen in der Ferienwoche im Stadion an der Lechuferstraße.",
+            "en": "Public skating sessions during the holiday week at the stadium on Lechuferstraße."
+          },
+          "venue": {
+            "name": "Eisstadion Schongau",
+            "place": "Schongau",
+            "address": "Lechuferstraße"
+          },
+          "schedule": {
+            "start_date": "2026-12-29",
+            "end_date": "2027-01-03",
+            "start_time": null,
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2026-12-29",
+              "2026-12-30",
+              "2026-12-31",
+              "2027-01-01",
+              "2027-01-02",
+              "2027-01-03"
+            ],
+            "opening_hours": [
+              {
+                "days": "2026-12-29,2026-12-30",
+                "from": "13:40",
+                "to": "13:40"
+              },
+              {
+                "days": "2026-12-31,2027-01-03",
+                "from": "14:00",
+                "to": "14:00"
+              },
+              {
+                "days": "2027-01-01",
+                "from": "17:20",
+                "to": "17:20"
+              },
+              {
+                "days": "2027-01-02",
+                "from": "15:30",
+                "to": "15:30"
+              }
+            ]
+          },
+          "primary_tag": "sports",
+          "tags": [
+            "sports",
+            "family-kids"
+          ],
+          "status": "scheduled",
+          "kind": "routine",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DhcxmOujh1G/",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e3",
+          "parent_ref": null,
+          "title": {
+            "de": "Discolauf im Eisstadion Schongau",
+            "en": "Disco skating at Schongau ice stadium"
+          },
+          "description": {
+            "de": "Abendliches Eislaufen mit Disco-Atmosphäre im Stadion an der Lechuferstraße.",
+            "en": "Evening ice skating with a disco atmosphere at the stadium on Lechuferstraße."
+          },
+          "venue": {
+            "name": "Eisstadion Schongau",
+            "place": "Schongau",
+            "address": "Lechuferstraße"
+          },
+          "schedule": {
+            "start_date": "2027-01-02",
+            "end_date": null,
+            "start_time": "19:40",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "party",
+          "tags": [
+            "party",
+            "sports"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DhcxmOujh1G/",
+              "primary": true
+            }
+          ]
+        },
+        {
+          "ref": "e4",
+          "parent_ref": null,
+          "title": {
+            "de": "Eishockey: EA Schongau Mammuts – Kempten",
+            "en": "Ice hockey: EA Schongau Mammuts vs Kempten"
+          },
+          "description": {
+            "de": "Heimspiel der Schongauer Mammuts gegen Kempten im Stadion an der Lechuferstraße.",
+            "en": "Home game of the Schongau Mammuts against Kempten at the stadium on Lechuferstraße."
+          },
+          "venue": {
+            "name": "Eisstadion Schongau",
+            "place": "Schongau",
+            "address": "Lechuferstraße"
+          },
+          "schedule": {
+            "start_date": "2027-01-03",
+            "end_date": null,
+            "start_time": "17:30",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "sports",
+          "tags": [
+            "sports"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DhcxmOujh1G/",
+              "primary": true
+            }
+          ]
+        }
+      ]
+    },
+    "18096882386698226": {
+      "username": "ecpeiting",
+      "permalink": "https://www.instagram.com/p/DhdUm8quFrk/",
+      "posted": "2026-12-27",
+      "version": 1,
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "events": [
+        {
+          "ref": "e5",
+          "parent_ref": null,
+          "title": {
+            "de": "Eishockey: EC Peiting – Passau Black Hawks",
+            "en": "Ice hockey: EC Peiting vs Passau Black Hawks"
+          },
+          "description": {
+            "de": "Letztes Heimspiel des Jahres unter dem Motto „Eiskalt verliebt“: Wer als Paar an die Kasse kommt, zahlt nur einen Eintritt.",
+            "en": "Last home game of the year under the motto \"Eiskalt verliebt\": couples arriving together at the box office pay for only one ticket."
+          },
+          "venue": {
+            "name": "Eisstadion Peiting",
+            "place": "Peiting",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2026-12-30",
+            "end_date": null,
+            "start_time": "19:30",
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "sports",
+          "tags": [
+            "sports"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DhdUm8quFrk/",
+              "primary": true
+            }
+          ]
+        }
+      ]
+    },
+    "18040168691666414": {
+      "username": "fapeiting",
+      "permalink": "https://www.instagram.com/p/DhcrrI2OREi/",
+      "posted": "2026-12-27",
+      "version": 1,
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "events": [
+        {
+          "ref": "e6",
+          "parent_ref": null,
+          "title": {
+            "de": "Altpapiersammlung des TSV Peiting Fußball",
+            "en": "Waste paper collection by TSV Peiting football"
+          },
+          "description": {
+            "de": "Annahme von Altpapier (keine Kartonagen) am Vereinsheim.",
+            "en": "Drop-off for waste paper (no cardboard) at the clubhouse."
+          },
+          "venue": {
+            "name": "Vereinsheim TSV-Platz",
+            "place": "Peiting",
+            "address": "Münchener Straße 13"
+          },
+          "schedule": {
+            "start_date": "2026-12-30",
+            "end_date": null,
+            "start_time": "15:00",
+            "end_time": "17:00",
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "market-festival",
+          "tags": [
+            "market-festival"
+          ],
+          "status": "scheduled",
+          "kind": "offer",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DhcrrI2OREi/",
+              "primary": true
+            }
+          ]
+        }
+      ]
+    },
+    "18366013465216792": {
+      "username": "knatra_peiting",
+      "permalink": "https://www.instagram.com/p/DhdQWRcCGEz/",
+      "posted": "2026-12-27",
+      "version": 1,
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "events": [
+        {
+          "ref": "e7",
+          "parent_ref": null,
+          "title": {
+            "de": "Neujahrsanblasen der Knappschafts- und Trachtenkapelle Peiting",
+            "en": "New Year's music rounds by the Knappschafts- und Trachtenkapelle Peiting"
+          },
+          "description": {
+            "de": "Die Kapelle zieht an zwei Tagen zum traditionellen Neujahrsanblasen durch den Ort.",
+            "en": "On two days the band goes around town for its traditional New Year's brass music greetings."
+          },
+          "venue": {
+            "name": null,
+            "place": "Peiting",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-02",
+            "end_date": "2027-01-03",
+            "start_time": null,
+            "end_time": null,
+            "all_day": false,
+            "dates": [
+              "2027-01-02",
+              "2027-01-03"
+            ],
+            "opening_hours": null
+          },
+          "primary_tag": "concert",
+          "tags": [
+            "concert",
+            "market-festival"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DhdQWRcCGEz/",
+              "primary": true
+            }
+          ]
+        }
+      ]
+    },
+    "17925550692245306": {
+      "username": "stadt.schongau",
+      "permalink": "https://www.instagram.com/p/DhclpT0DrNC/",
+      "posted": "2026-12-27",
       "version": 1,
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",

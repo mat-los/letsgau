@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T09:12:49Z",
+  "updated_at": "2026-12-27T21:35:14Z",
   "pages": {
     "https://www.schongau.de/veranstaltungen": {
       "mode": "agent",
@@ -363,7 +363,7 @@
     "https://lagerhauskino.pfaffenwinkel.net": {
       "mode": "text",
       "reason": "",
-      "sha256": "69001cce2507c690338c3798b7586a9235d424679018a2614f4ee91071c9d39d",
+      "sha256": "0c3c1b1e5339b9ebd80264f5bfc2aca152e59c36e1e85862def6beafe52f93b2",
       "version": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-12-27",
@@ -450,146 +450,12 @@
     "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982": {
       "mode": "text",
       "reason": "",
-      "sha256": "75df9daf2f77f49b18eec08fb9de0b9b2e7f3af43c9ee579322f6310972d73e3",
+      "sha256": "eb6789ce7efca88632cea6803933a4cb81a47f0c299d3eaa3c4c58fff120e7b1",
       "version": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-12-27",
       "last_changed": "2026-12-27",
-      "events": [
-        {
-          "ref": "e1",
-          "parent_ref": null,
-          "title": {
-            "de": "Jugendtreff an der Christuskirche Peiting",
-            "en": "Youth meet-up at Christuskirche Peiting"
-          },
-          "description": {
-            "de": "Treffen für Jugendliche im Gruppenraum der evangelischen Christuskirche Peiting.",
-            "en": "Meet-up for young people in the group room of the Protestant Christuskirche in Peiting."
-          },
-          "venue": {
-            "name": "Gruppenraum in der Christuskirche",
-            "place": "Peiting",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2027-01-22",
-            "end_date": null,
-            "start_time": "18:30",
-            "end_time": "20:00",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "family-kids",
-          "tags": [
-            "family-kids",
-            "religion"
-          ],
-          "status": "scheduled",
-          "kind": "routine",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
-              "primary": true
-            },
-            {
-              "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8117860.html?popup=3",
-              "primary": false
-            }
-          ]
-        },
-        {
-          "ref": "e2",
-          "parent_ref": null,
-          "title": {
-            "de": "Jugendtreff Spezial: Blind Dinner",
-            "en": "Youth meet-up special: Blind Dinner"
-          },
-          "description": {
-            "de": "Abendessen im Dunkeln als besondere Erfahrung für den Jugendtreff, verbunden mit Neuwahlen des Jugendausschusses.",
-            "en": "Dinner in the dark as a special experience at the youth meet-up, combined with elections for the youth committee."
-          },
-          "venue": {
-            "name": "Evang. Gemeindehaus Schongau (Saal)",
-            "place": "Schongau",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2027-01-29",
-            "end_date": null,
-            "start_time": "18:00",
-            "end_time": "21:00",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "family-kids",
-          "tags": [
-            "family-kids",
-            "food-drink",
-            "religion"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
-              "primary": true
-            },
-            {
-              "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8294205.html?popup=3",
-              "primary": false
-            }
-          ]
-        },
-        {
-          "ref": "e3",
-          "parent_ref": null,
-          "title": {
-            "de": "(R)Auszeit: Eine Stunde Morgenrunde",
-            "en": "(R)Auszeit: one-hour morning walk"
-          },
-          "description": {
-            "de": "Rund einstündige Morgenrunde auf Wald- und Feldwegen, Treffpunkt am Parkplatz Forchetwald. Etwas Kondition ist nötig.",
-            "en": "Morning walk of about an hour on forest and field paths, starting at the Forchetwald car park. Basic fitness needed."
-          },
-          "venue": {
-            "name": "Parkplatz Forchetwald",
-            "place": "Schongau",
-            "address": "Ecke Säulingstr./Zugspitzstr."
-          },
-          "schedule": {
-            "start_date": "2027-01-30",
-            "end_date": null,
-            "start_time": "09:00",
-            "end_time": null,
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "outdoor",
-          "tags": [
-            "outdoor",
-            "religion"
-          ],
-          "status": "scheduled",
-          "kind": "event",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
-              "primary": true
-            },
-            {
-              "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8303493.html?popup=3",
-              "primary": false
-            }
-          ]
-        }
-      ],
+      "events": [],
       "seen": [
         {
           "id": "2026-12-29-singkreis-schongau",
@@ -602,6 +468,33 @@
         },
         {
           "id": "2027-01-21-gemeindenachmittag-diakonie-ganz-nah-schongau",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
+          "kind": "event",
+          "parent_ref": null
+        },
+        {
+          "id": "2027-01-22-jugendtreff-an-der-christuskirche-peiting",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
+          "kind": "routine",
+          "parent_ref": null
+        },
+        {
+          "id": "2027-01-29-jugendtreff-spezial-blind-dinner-schongau",
+          "status": "scheduled",
+          "start_date": null,
+          "start_time": null,
+          "source_url": "https://www.evangelische-termine.de/Veranstalter/index.php?vid=1982",
+          "kind": "event",
+          "parent_ref": null
+        },
+        {
+          "id": "2027-01-30-r-auszeit-morgenrunde-im-forchetwald",
           "status": "scheduled",
           "start_date": null,
           "start_time": null,
@@ -1022,11 +915,11 @@
     "https://www.schongau-mammuts.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "5ba709aedd7a4e8dc829185c59e81baefbc4d7469474df4b8086e39cd498f9b0",
+      "sha256": "40d2b9e301cdf90b3d130114d5c9754bc0146d16a3ef04cd957e2f308c151f29",
       "version": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-12-27",
-      "last_changed": "2026-12-22",
+      "last_changed": "2026-12-27",
       "events": [],
       "seen": [
         {
@@ -1792,7 +1685,7 @@
     "https://meine-flohmarkt-termine.de/": {
       "mode": "text",
       "reason": "",
-      "sha256": "37859aed7ab85317dc56dd9123b1ba545585061c6c195cdf185528e129916568",
+      "sha256": "554e6f341db41ae41b5dcc1ba4b12d1d5da538b736df24375a8476b1c2e6609e",
       "version": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-12-27",
@@ -2541,57 +2434,12 @@
     "https://www.evangelische-termine.de/veranstaltungen?vid=1940": {
       "mode": "text",
       "reason": "",
-      "sha256": "deb973462b48b8962e0b8062ec20c0c4f0e3d680233cb9d948ec6ac0c6c93850",
+      "sha256": "65077bca820a5bcf95adaf172e2497cf2a0f45bd225e627f086dddc9185ecdef",
       "version": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-12-27",
       "last_changed": "2026-12-27",
-      "events": [
-        {
-          "ref": "e2",
-          "parent_ref": null,
-          "title": {
-            "de": "Jugendtreff der Christuskirche Peiting",
-            "en": "Youth Meet-up at Christuskirche Peiting"
-          },
-          "description": {
-            "de": "Treffen für Jugendliche im Gruppenraum der evangelischen Christuskirche mit Diakon Alex Irmer-von-Hayek.",
-            "en": "Get-together for young people in the group room of the Protestant Christuskirche with deacon Alex Irmer-von-Hayek."
-          },
-          "venue": {
-            "name": "Gruppenraum in der Christuskirche",
-            "place": "Peiting",
-            "address": null
-          },
-          "schedule": {
-            "start_date": "2027-01-22",
-            "end_date": null,
-            "start_time": "18:30",
-            "end_time": "20:00",
-            "all_day": false,
-            "dates": null,
-            "opening_hours": null
-          },
-          "primary_tag": "family-kids",
-          "tags": [
-            "family-kids",
-            "religion"
-          ],
-          "status": "scheduled",
-          "kind": "routine",
-          "postponed_to_date": null,
-          "sources": [
-            {
-              "url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-              "primary": true
-            },
-            {
-              "url": "https://www.evangelische-termine.de/veranstaltung_im_detail8117860.html?popup=3",
-              "primary": false
-            }
-          ]
-        }
-      ],
+      "events": [],
       "seen": [
         {
           "id": "2027-01-12-seniorentreff-mit-jahresbeginn-peiting",
@@ -2599,7 +2447,7 @@
           "start_date": null,
           "start_time": null,
           "source_url": "https://www.evangelische-termine.de/veranstaltungen?vid=1940",
-          "kind": "routine",
+          "kind": "event",
           "parent_ref": null
         }
       ]
@@ -3137,12 +2985,145 @@
     "https://www.trachtenverein-peiting.de/aktuelle-termine-2/": {
       "mode": "text",
       "reason": "",
-      "sha256": "85dcaf0d3ceacd19722818a0e75df8f8a3e320790dd0bc4d0326853d44fd14ef",
+      "sha256": "80cab1ebf3ada35c4f5c868d78a7851292e1d7bedf361db187b5edd3a666f41b",
       "version": 1,
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-27",
       "last_changed": "2026-12-27",
-      "events": [],
+      "events": [
+        {
+          "ref": "e1",
+          "parent_ref": null,
+          "title": {
+            "de": "Dreikönigssingen des Trachtenvereins Peiting",
+            "en": "Epiphany singing by the Peiting costume club"
+          },
+          "description": {
+            "de": "Dreikönigssingen an der Lourdes Grotte, veranstaltet vom Trachtenverein Peiting.",
+            "en": "Epiphany singing at the Lourdes Grotto, organised by the Peiting traditional costume club."
+          },
+          "venue": {
+            "name": "Lourdes Grotte",
+            "place": "Peiting",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-06",
+            "end_date": null,
+            "start_time": null,
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "market-festival",
+          "tags": [
+            "market-festival",
+            "concert"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
+              "primary": true
+            },
+            {
+              "url": "https://www.trachtenverein-peiting.de/events/dreikoenigssingen-2027/",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "e2",
+          "parent_ref": null,
+          "title": {
+            "de": "Musikalischer Dämmerschoppen im Trachtenheim",
+            "en": "Musical early-evening drinks at the Trachtenheim"
+          },
+          "description": {
+            "de": "Geselliger Dämmerschoppen mit Musik im Trachtenheim „zum Buchberger“, veranstaltet vom Trachtenverein Peiting.",
+            "en": "Sociable early-evening get-together with music at the Trachtenheim „zum Buchberger“, hosted by the Peiting costume club."
+          },
+          "venue": {
+            "name": "Trachtenheim „zum Buchberger“",
+            "place": "Peiting",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-01-06",
+            "end_date": null,
+            "start_time": null,
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "concert",
+          "tags": [
+            "concert",
+            "food-drink"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
+              "primary": true
+            },
+            {
+              "url": "https://www.trachtenverein-peiting.de/events/musikalischer-daemmershoppen-2027-01/",
+              "primary": false
+            }
+          ]
+        },
+        {
+          "ref": "e3",
+          "parent_ref": null,
+          "title": {
+            "de": "Trachtengungl des Trachtenvereins Peiting",
+            "en": "Trachtengungl costume ball in Peiting"
+          },
+          "description": {
+            "de": "Trachtengungl, ein Ball des Trachtenvereins Peiting im Trachtenheim „zum Buchberger“.",
+            "en": "Trachtengungl, a traditional ball held by the Peiting costume club at the Trachtenheim „zum Buchberger“."
+          },
+          "venue": {
+            "name": "Trachtenheim „zum Buchberger“",
+            "place": "Peiting",
+            "address": null
+          },
+          "schedule": {
+            "start_date": "2027-02-05",
+            "end_date": null,
+            "start_time": null,
+            "end_time": null,
+            "all_day": false,
+            "dates": null,
+            "opening_hours": null
+          },
+          "primary_tag": "party",
+          "tags": [
+            "party",
+            "market-festival"
+          ],
+          "status": "scheduled",
+          "kind": "event",
+          "postponed_to_date": null,
+          "sources": [
+            {
+              "url": "https://www.trachtenverein-peiting.de/aktuelle-termine-2/",
+              "primary": true
+            },
+            {
+              "url": "https://www.trachtenverein-peiting.de/events/trachtenball-2027/",
+              "primary": false
+            }
+          ]
+        }
+      ],
       "seen": []
     },
     "https://www.trachtenverein-peiting.de": {
@@ -3248,6 +3229,17 @@
       "mode": "agent",
       "reason": "download failed: The read operation timed out",
       "sha256": "",
+      "version": 1,
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "last_changed": "2026-12-27",
+      "events": [],
+      "seen": []
+    },
+    "https://www.ec-neuried-ev.de/": {
+      "mode": "text",
+      "reason": "",
+      "sha256": "66a2cfa49e4c93f32976e5c838a3115b6e426d32d19cebeaaab4eef9f16da35c",
       "version": 1,
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
