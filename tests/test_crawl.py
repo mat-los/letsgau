@@ -1074,13 +1074,19 @@ def test_events_from_social_posts_are_not_rechecked(tmp_path: Path, data_dir: Pa
 # --- kind of entry, venues file ---------------------------------------------------------
 
 
+KINDS = ["event", "routine", "course", "course_series", "offer"]
+
+
 def test_kind_is_taken_and_offers_are_dropped(config: Config) -> None:
     assert _to_event(config, _candidate()).kind is None  # answers cached before the field
     assert _to_event(config, _candidate(kind="routine")).kind is EventKind.ROUTINE
     with pytest.raises(ValueError, match=r"not an event \(offer\)"):
         _to_event(config, _candidate(kind="offer"))
+    assert _to_event(config, _candidate(kind="course")).kind is EventKind.COURSE
+    with pytest.raises(ValueError, match="course over several sessions"):
+        _to_event(config, _candidate(kind="course_series"))
     schema = crawl.answer_schema(["sports"])["properties"]["events"]["items"]
-    assert schema["properties"]["kind"]["enum"] == ["event", "routine", "course", "offer"]
+    assert schema["properties"]["kind"]["enum"] == KINDS
     assert "kind" in schema["required"]
 
 
@@ -1179,7 +1185,7 @@ def test_known_events_found_again_carry_their_kind(config: Config) -> None:
     )
     assert found[0].kind is EventKind.EVENT
     seen = crawl.answer_schema(["sports"])["properties"]["known_seen"]["items"]
-    assert seen["properties"]["kind"]["enum"] == ["event", "routine", "course", "offer"]
+    assert seen["properties"]["kind"]["enum"] == KINDS
 
 
 def test_known_events_with_an_excluded_title_are_not_added_again(config: Config) -> None:

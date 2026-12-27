@@ -361,7 +361,7 @@ def answer_schema(tag_ids: Sequence[str], files: Sequence[str] = ()) -> dict[str
             "primary_tag": tag,
             "tags": {"type": "array", "items": tag},
             "status": {"type": "string", "enum": ["scheduled", "cancelled", "postponed"]},
-            "kind": {"type": "string", "enum": ["event", "routine", "course", "offer"]},
+            "kind": {"type": "string", "enum": [k.value for k in EventKind]},
             "postponed_to_date": _nullable(day),
             "sources": {
                 "type": "array",
@@ -383,7 +383,7 @@ def answer_schema(tag_ids: Sequence[str], files: Sequence[str] = ()) -> dict[str
             "start_date": _nullable(day),
             "start_time": _nullable({"type": "string"}),
             "source_url": _nullable({"type": "string"}),
-            "kind": {"type": "string", "enum": ["event", "routine", "course", "offer"]},
+            "kind": {"type": "string", "enum": [k.value for k in EventKind]},
             "parent_ref": _nullable({"type": "string"}),
             **({"file": {"type": "string", "enum": list(files)}} if files else {}),
         }
@@ -416,7 +416,7 @@ class Candidate(BaseModel):
     primary_tag: str
     tags: list[str]
     status: EventStatus = EventStatus.SCHEDULED
-    kind: Literal["event", "routine", "course", "offer"] | None = None
+    kind: Literal["event", "routine", "course", "course_series", "offer"] | None = None
     """``None`` in answers cached before the field existed."""
     postponed_to_date: date | None = None
     sources: list[CandidateSource] = []
@@ -455,8 +455,8 @@ def to_event(
     pattern = config.excluded_title(candidate.title.de)
     if pattern is not None:
         raise ValueError(f"excluded title pattern {pattern!r}")
-    if candidate.kind == "offer":
-        raise ValueError("not an event (offer)")
+    if candidate.kind in merge.DROPPED_KINDS:
+        raise ValueError(merge.DROPPED_KINDS[candidate.kind])
     schedule = candidate.schedule
     if schedule.last_date < today:
         raise ValueError(f"already over ({schedule.last_date})")
@@ -1718,7 +1718,6 @@ def run(
         ),
         report=report,
         excluded_title=config.excluded_title,
-        course_domains=config.excluded_course_domains,
     )
     result.merge = report
     result.before = list(existing.events) if existing is not None else []
@@ -1773,7 +1772,7 @@ def run(
 
 
 FOLDABLE_KINDS = (EventKind.EVENT, EventKind.ROUTINE, EventKind.COURSE)
-"""The kinds a stored event can have (``offer`` is removed by the merge)."""
+"""The kinds a stored event can have (the merge removes ``offer`` and ``course_series``)."""
 
 
 def kind_shares(events: Sequence[Event], today: date, days: int, offers: int = 0) -> str:

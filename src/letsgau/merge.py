@@ -45,7 +45,7 @@ from letsgau.models import (
     OpeningHours,
     Schedule,
 )
-from letsgau.util import PROMPTS_DIR, UMLAUTS, domain_of, is_blocked, logger, prompt_env
+from letsgau.util import PROMPTS_DIR, UMLAUTS, logger, prompt_env
 
 CLEAR = 0.85
 """Title similarity from which a pair is merged without asking the AI."""
@@ -484,6 +484,10 @@ OFFER = "not an event (offer)"
 """Reason for a known event the crawl found again and called an offer (``MergeReport.excluded``).
 Only the crawl model, which read the source, removes entries as offers: the merge model sees one
 line per event and, in the live test, called a Christmas market and themed sauna nights offers."""
+COURSE_SERIES = "course over several sessions (course_series)"
+"""Reason for a course that is booked as a whole series; also only reported by the crawl model."""
+DROPPED_KINDS = {EventKind.OFFER: OFFER, EventKind.COURSE_SERIES: COURSE_SERIES}
+"""Kinds that are never listed or stored, with the reason."""
 KINDS = ("event", "routine", "course")
 
 
@@ -771,12 +775,10 @@ def apply(
     decide: Decide = no_ai,
     report: MergeReport | None = None,
     excluded_title: Callable[[str], str | None] | None = None,
-    course_domains: Sequence[str] = (),
 ) -> EventsFile:
     """Return the new ``events.json`` content.
 
     ``excluded_title`` returns the matching title pattern of an event title, if any.
-    Courses with a source on one of ``course_domains`` are removed, new and stored ones.
     """
     report = report if report is not None else MergeReport()
     stored = {e.id: e for e in (existing.events if existing else [])}
@@ -942,9 +944,9 @@ def apply(
         del events[key]
         found.discard(key)
 
-    for key in [k for k, e in events.items() if e.kind is EventKind.OFFER]:
-        report.excluded[key] = OFFER
-        _log(f"removed {events[key].title.de!r}: {OFFER}")
+    for key in [k for k, e in events.items() if e.kind in DROPPED_KINDS]:
+        report.excluded[key] = DROPPED_KINDS[events[key].kind]
+        _log(f"removed {events[key].title.de!r}: {report.excluded[key]}")
         del events[key]
         found.discard(key)
 
@@ -971,21 +973,6 @@ def apply(
             new_tag = events[key].primary_tag
             report.retagged.append((key, before.primary_tag, new_tag))
             _log(f"{before.title.de!r}: primary tag {before.primary_tag} -> {new_tag}")
-
-    # after the classification, so that entries without a kind until now are covered too
-    for key in [k for k, e in events.items() if e.kind is EventKind.COURSE]:
-        domains = {
-            domain_of(s.url) for s in events[key].sources if is_blocked(s.url, course_domains)
-        }
-        if not domains:
-            continue
-        report.excluded[key] = f"course from {', '.join(sorted(domains))}"
-        _log(f"removed {events[key].title.de!r}: {report.excluded[key]}")
-        del events[key]
-        found.discard(key)
-        for ids in (report.added, report.updated):
-            if key in ids:
-                ids.remove(key)
 
     for key in found:
         status = events[key].status

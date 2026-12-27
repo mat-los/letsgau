@@ -159,7 +159,7 @@ start date, start time and id.
 | `primary_tag` | exactly one; drives grouping by category |
 | `tags` | 1–3 from the fixed list, includes `primary_tag` |
 | `status` | `scheduled`, `postponed` or `cancelled`. Files from before the removal of `unconfirmed` load with it read as `scheduled` and without the old `misses` field; the next events run writes them without both (that is the migration) |
-| `kind` | `event` (one-off or special occasion), `routine` (regular worship and prayer groups, weekly club or senior groups, training, lower-league and youth matches) or `course` (needs a booking); the site lists all kinds alike. `null` = not classified yet: files from before the field load unchanged; the crawl reports the kind of every known event it finds again (`known_seen`), and the merge model classifies the rest on the next events run (that is the migration). An entry the crawl calls `offer` (menu specials, discounts, opening hours, appointments) is dropped, or removed by the merge if it was stored; the merge model never removes anything |
+| `kind` | `event` (one-off or special occasion), `routine` (regular worship and prayer groups, weekly club or senior groups, training, lower-league and youth matches) or `course` (a single-day course or workshop that can be booked on its own); the site lists all kinds alike. `null` = not classified yet: files from before the field load unchanged; the crawl reports the kind of every known event it finds again (`known_seen`), and the merge model classifies the rest on the next events run (that is the migration). An entry the crawl calls `offer` (menu specials, discounts, opening hours, appointments) or `course_series` (a course over several sessions booked as a whole) is dropped, or removed by the merge if it was stored; the merge model never removes anything |
 | `sources` | all occurrences; exactly one is `primary`, preferably the organizer's page |
 
 Status lifecycle: see [ARCHITECTURE.md](ARCHITECTURE.md#event-status-lifecycle).
@@ -187,9 +187,8 @@ Merge rules (Phase 3, `src/letsgau/merge.py`):
   event was dropped; only an explicit cancellation or new date changes the status.
 - **Topic check:** new and stored events matching `excluded_topics` (judged by
   the merge model) are dropped or removed and logged; events whose German title
-  matches `excluded_title_patterns` are removed without asking the AI, courses
-  with a source on one of the `excluded_course_domains` are removed, and
-  entries the crawl calls `offer` are removed.
+  matches `excluded_title_patterns` are removed without asking the AI, and
+  entries the crawl calls `offer` or `course_series` are removed.
 - **Occasions:** acts announced one by one at the same venue on the same day
   that the merge model calls one occasion get a main event added by the merge
   (its title and description from the model), with the acts as its program

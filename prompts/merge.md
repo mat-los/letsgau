@@ -47,7 +47,7 @@ The calendar never lists events on these topics:
 List in "excluded" every event below that clearly falls under one of these topics, with its id
 and the topic. Only clear cases; when in doubt, keep the event.
 {% for event in new_events %}
-- {{ event.id }} | {{ event.title.de }} | {{ event.venue.name or "" }}, {{ event.venue.place }} | {{ event.description.de }}
+- {{ event.id }} | {{ event.title.de }} | {{ event.schedule.start_date }}{% if event.schedule.end_date and event.schedule.end_date != event.schedule.start_date %} to {{ event.schedule.end_date }}{% endif %}{% if event.schedule.dates %} ({{ event.schedule.dates | length }} dates){% endif %} | {{ event.venue.name or "" }}, {{ event.venue.place }} | {{ event.description.de }}
 {%- endfor %}
 {%- else %}
 
@@ -69,8 +69,7 @@ For every entry below, answer in "classified" with its id:
     worship, prayer groups, Bible study, Eucharistic adoration, weekly club, youth or senior
     groups (games afternoons, lunch, handicrafts), regular training, public skating hours,
     lower-league, reserve and youth matches.
-  - "course": a course or workshop that needs a booking (cooking, brewing, language, yoga,
-    painting, vhs courses), also with several dates.
+  - "course": a course or workshop that needs a booking (cooking, brewing, painting, crafts).
   When in doubt, "event". A Christmas market, a themed night or a party is an event.
 - "primary_tag": the main category, one of: {{ tag_ids | join(", ") }}. Keep the given one
   unless it is clearly wrong. "seniors" only for events made specifically for older people.

@@ -257,9 +257,6 @@ class Config(_Strict):
     excluded_title_patterns: list[str] = []
     """Case-insensitive regular expressions; an event whose German title matches one is
     dropped without asking the AI (the obvious members-only events)."""
-    excluded_course_domains: list[str] = []
-    """Domains (with their subdomains) whose courses are never listed: the merge removes
-    events of kind ``course`` with a source there. Other events from these sites stay."""
     tags: list[Tag] = Field(min_length=1)
 
     @field_validator("excluded_title_patterns")

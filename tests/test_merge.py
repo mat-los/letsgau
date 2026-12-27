@@ -499,26 +499,6 @@ def test_new_events_on_excluded_topics_are_dropped() -> None:
     assert report.excluded == {course.id: "First-aid courses and similar mandatory courses"}
 
 
-def test_courses_from_excluded_domains_are_dropped() -> None:
-    vhs = "https://www.vhs-example.de/"
-    stored = ev("Yoga", "2026-11-20", url=vhs + "yoga", kind="course")
-    talk = ev("Vortrag Rauhnächte", "2026-11-21", url=vhs + "talk", kind="event")
-    brewing = ev("Braukurs", "2026-11-22", url="https://brewery.example/", kind="course")
-    new = ev("Spanisch A2", "2026-11-23", url=vhs + "spanish")  # classified by the merge
-
-    def decide(pairs: Sequence[Pair], _new: Sequence[Event], _classify: Any = ()) -> Decisions:
-        return Decisions(kinds={new.id: "course"})
-
-    before = EventsFile(updated_at="2026-11-09T00:00:00Z", events=[stored, talk, brewing])
-    report = MergeReport()
-    merged = apply(
-        before, [new], today=DAY1, decide=decide, report=report, course_domains=["vhs-example.de"]
-    )
-    assert set(by_title(merged)) == {"Vortrag Rauhnächte", "Braukurs"}
-    assert report.excluded == dict.fromkeys([stored.id, new.id], "course from vhs-example.de")
-    assert report.added == []
-
-
 # --- AI decider with the merge prompt ----------------------------------------------------
 
 
@@ -797,6 +777,22 @@ def test_the_merge_model_classifies_and_retags_but_never_removes() -> None:
     again = apply(result, [], decide=decide, today=DAY1)
     assert asked[-1] == {old.id}
     assert {e.id: e.kind for e in again.events}[old.id] is EventKind.ROUTINE
+
+
+def test_a_known_course_series_is_removed() -> None:
+    spanish = ev("Spanisch A2", "2026-11-23", end="2027-01-27", kind="course")
+    grill = ev("Wintergrillkurs", "2026-11-20", kind="course")
+    stored = EventsFile(updated_at="2026-11-09T00:00:00Z", events=[spanish, grill])
+    seen = spanish.model_copy(update={"kind": EventKind.COURSE_SERIES})
+    merged, report = run(stored, [seen, grill], DAY1)
+    assert [e.title.de for e in merged.events] == ["Wintergrillkurs"]
+    assert report.excluded == {spanish.id: merge.COURSE_SERIES}
+
+
+def test_the_topic_check_sees_the_dates() -> None:
+    spanish = ev("Spanisch A2", "2026-11-23", end="2027-01-27")
+    prompt = merge.render_prompt([], [spanish], ["Courses"], [], [], [])
+    assert f"- {spanish.id} | Spanisch A2 | 2026-11-23 to 2027-01-27 |" in prompt
 
 
 def test_a_classified_event_with_the_seniors_tag_is_checked_again() -> None:

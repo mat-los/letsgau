@@ -26,7 +26,8 @@ class EventStatus(StrEnum):
 
 
 class EventKind(StrEnum):
-    """What kind of entry an event is (reported by the crawl; ``offer`` entries are dropped)."""
+    """What kind of entry an event is (reported by the crawl; ``offer`` and
+    ``course_series`` entries are dropped)."""
 
     EVENT = "event"
     """A one-off or special occasion: concert, festival, market, performance, talk."""
@@ -34,7 +35,10 @@ class EventKind(StrEnum):
     """Recurring routine: regular worship and prayer groups, weekly club or senior groups,
     training, lower-league and youth matches."""
     COURSE = "course"
-    """A course or workshop that needs a booking."""
+    """A course or workshop on a single day that can be booked on its own."""
+    COURSE_SERIES = "course_series"
+    """A course over several sessions booked as a whole (language, yoga, swimming), also a weekend
+    course. Like ``offer`` it is only an answer of the crawl and never stored."""
     OFFER = "offer"
     """Not an event (menu special, discount, opening hours, appointment): set by the crawl on a
     known event it finds again; the merge removes such events, so it is never stored."""

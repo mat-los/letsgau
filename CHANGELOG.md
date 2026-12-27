@@ -24,10 +24,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- New option `excluded_course_domains`: events of kind `course` with a source on one of
-  these domains are never listed. Bundled instance: the courses of the vhs Pfaffenwinkel
-  are excluded (also as an `excluded_topics` entry); stored ones are removed on the next
-  events run. Talks and other one-off vhs events and courses of other organizers stay.
+- Courses over several sessions that are booked as a whole (language, yoga, swimming, weekend
+  courses) are no longer listed, whoever offers them; talks and single-day workshops stay. The
+  crawl reports them as the new kind `course_series`, which is dropped like `offer`; an
+  `excluded_topics` entry of the bundled instance removes the stored ones on the next events
+  run. The topic check of the merge now sees the dates of each event.
 - Bundled instance: a club's plain meal or get-together in its own clubhouse
   (Weißwurstessen im Trachtenheim) counts as a members' event and is excluded; stored ones
   are removed on the next events run.
