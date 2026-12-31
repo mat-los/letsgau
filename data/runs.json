@@ -1,7 +1,365 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T10:03:37Z",
+  "updated_at": "2026-12-31T09:31:49Z",
   "runs": [
+    {
+      "job": "events",
+      "started": "2026-12-31T09:02:57Z",
+      "ok": true,
+      "error": "",
+      "seconds": 1731.678606,
+      "usage": {
+        "requests": 22,
+        "web_searches": 31,
+        "web_fetches": 0,
+        "input_tokens": 5572150,
+        "output_tokens": 484871,
+        "cost_usd": 5.1255999999999995,
+        "duration_s": 1456.2
+      },
+      "events_total": 225,
+      "added": [
+        {
+          "id": "2027-01-01-film-lieblingsmenschen-die-aussergewoehnliche-schongau",
+          "title": {
+            "de": "Film: Lieblingsmenschen – Die außergewöhnliche Freundschaft von Agnes und Amir",
+            "en": "Film: Lieblingsmenschen – Die außergewöhnliche Freundschaft von Agnes und Amir"
+          },
+          "date": "2027-01-01"
+        },
+        {
+          "id": "2027-01-01-film-schoene-seelen-schongau",
+          "title": {
+            "de": "Film: Schöne Seelen",
+            "en": "Film: Schöne Seelen"
+          },
+          "date": "2027-01-01"
+        },
+        {
+          "id": "2027-01-01-neujahrs-abendlauf-im-eisstadion-schongau",
+          "title": {
+            "de": "Neujahrs-Abendlauf im Eisstadion Schongau",
+            "en": "New Year's Day evening skating at Schongau ice rink"
+          },
+          "date": "2027-01-01"
+        },
+        {
+          "id": "2027-01-04-mini-disco-auf-dem-eis-schongau",
+          "title": {
+            "de": "Mini-Disco auf dem Eis",
+            "en": "Mini disco on ice"
+          },
+          "date": "2027-01-04"
+        },
+        {
+          "id": "2027-01-05-guadzle-revival-party-peiting",
+          "title": {
+            "de": "Guadzle Revival Party",
+            "en": "Guadzle Revival Party"
+          },
+          "date": "2027-01-05"
+        },
+        {
+          "id": "2027-01-07-filmabend-the-chosen-1-der-kolpingsfamilie-schongau",
+          "title": {
+            "de": "Filmabend „The Chosen 1“ der Kolpingsfamilie",
+            "en": "Film evening \"The Chosen 1\" by the Kolping Family"
+          },
+          "date": "2027-01-07"
+        },
+        {
+          "id": "2027-01-09-bravo-hits-party-mit-djs-sepp-veiti-schongau",
+          "title": {
+            "de": "Bravo Hits Party mit DJs Sepp & Veiti",
+            "en": "Bravo Hits Party with DJs Sepp & Veiti"
+          },
+          "date": "2027-01-09"
+        },
+        {
+          "id": "2027-01-15-bass-und-besser-wissen-musikraetsel-mit-kuenstler-schongau",
+          "title": {
+            "de": "Bass und besser wissen – Musikrätsel mit Künstler-Talk",
+            "en": "Bass und besser wissen – Music Quiz with Artist Talk"
+          },
+          "date": "2027-01-15"
+        },
+        {
+          "id": "2027-01-23-kolpingsball-schongau",
+          "title": {
+            "de": "Kolpingsball",
+            "en": "Kolping Ball"
+          },
+          "date": "2027-01-23"
+        },
+        {
+          "id": "2027-01-29-krimidinner-rache-um-mitternacht-la-vendetta-a-schongau",
+          "title": {
+            "de": "Krimidinner: Rache um Mitternacht – La vendetta a mezzanotte",
+            "en": "Murder mystery dinner: Rache um Mitternacht – La vendetta a mezzanotte"
+          },
+          "date": "2027-01-29"
+        },
+        {
+          "id": "2027-02-11-filmabend-the-chosen-1-der-kolpingsfamilie-schongau",
+          "title": {
+            "de": "Filmabend „The Chosen 1“ der Kolpingsfamilie",
+            "en": "Film evening \"The Chosen 1\" by the Kolping Family"
+          },
+          "date": "2027-02-11"
+        },
+        {
+          "id": "2027-03-05-krimidinner-rache-um-mitternacht-la-vendetta-a-schongau",
+          "title": {
+            "de": "Krimidinner: Rache um Mitternacht – La vendetta a mezzanotte",
+            "en": "Murder mystery dinner: Rache um Mitternacht – La vendetta a mezzanotte"
+          },
+          "date": "2027-03-05"
+        },
+        {
+          "id": "2027-03-13-hobby-eishockeyturnier-der-ea-schongau",
+          "title": {
+            "de": "Hobby-Eishockeyturnier der EA Schongau",
+            "en": "EA Schongau hobby ice hockey tournament"
+          },
+          "date": "2027-03-13"
+        },
+        {
+          "id": "2027-03-17-langsamer-walzer-und-cha-cha-cha-tanz-crash-kurs-schongau",
+          "title": {
+            "de": "Langsamer Walzer und Cha Cha Cha – Tanz-Crash-Kurs",
+            "en": "Slow waltz and cha-cha-cha – dance crash course"
+          },
+          "date": "2027-03-17"
+        },
+        {
+          "id": "2027-03-17-jive-und-tango-tanz-crash-kurs-schongau",
+          "title": {
+            "de": "Jive und Tango – Tanz-Crash-Kurs",
+            "en": "Jive and tango – dance crash course"
+          },
+          "date": "2027-03-17"
+        },
+        {
+          "id": "2027-03-17-tanzmuffel-tanz-crash-kurs-schongau",
+          "title": {
+            "de": "Tanzmuffel – Tanz-Crash-Kurs",
+            "en": "Reluctant dancers – dance crash course"
+          },
+          "date": "2027-03-17"
+        }
+      ],
+      "cancelled": [],
+      "postponed": [],
+      "updated": 172,
+      "deleted": 7,
+      "merged": [
+        "Silvester-Publikumslauf im Eisstadion Schongau -> Publikumslauf im Eisstadion Schongau",
+        "Neujahrsanblasen der Knappschafts- und Trachtenkapelle Peiting -> Neujahrsanblasen der Knappschafts- und Trachtenkapelle Peiting",
+        "Eishockey: EA Schongau Mammuts – Kempten -> Eishockey: EA Schongau Mammuts – Kempten",
+        "Dobranotch – jüdische und balkanische Musik -> Dobranotch – Musik im Brauhaus",
+        "Nachhaltiger Faschingsspaß für alle – Secondhand-Kostümmarkt -> Nachhaltiger Faschingsspaß für alle – Secondhand-Kostümmarkt",
+        "Braukurs im Schongauer Brauhaus (Februar) -> Braukurs im Schongauer Brauhaus",
+        "Vortrag: Schilddrüse & Hashimoto – verstehen, was im Körper passiert -> Vortrag: Schilddrüse & Hashimoto – verstehen, was im Körper passiert",
+        "Genussvoll kochen mit Übergewicht und Diabetes Typ 2 -> Genussvoll kochen mit Übergewicht und Diabetes Typ 2",
+        "Kai & Funky von Ton Steine Scherben feat. Birte Volta – Keine Macht für Niemand -> Ton Steine Scherben – Keine Macht für Niemand",
+        "Flohmarkt am Festplatz für Jedermann -> Flohmarkt in Schongau am Festplatz",
+        "Tag der offenen Tür der Feuerwehr Schongau -> Tag der offenen Tür Feuerwehr Schongau",
+        "Flohmarkt am Festplatz für Jedermann -> Flohmarkt in Schongau am Festplatz",
+        "Flohmarkt in der Schongauer Altstadt für Jedermann -> Flohmarkt in Schongau Altstadt für Jedermann",
+        "Flohmarkt am Festplatz für Jedermann -> Flohmarkt in Schongau am Festplatz"
+      ],
+      "excluded": [],
+      "rejected": [
+        {
+          "title": "2027-01-02-skikurs-hohenfurch",
+          "reason": "known_seen: unknown id"
+        },
+        {
+          "title": "2026-11-20-mit-wein-weib-und-wacht-durch-die-schongauer-nacht",
+          "reason": "known_seen: unknown id"
+        },
+        {
+          "title": "2026-12-06-stadtfuehrung-im-advent-schongau",
+          "reason": "known_seen: unknown id"
+        },
+        {
+          "title": "2026-12-11-stadtfuehrung-romantischer-advent-schongau",
+          "reason": "known_seen: unknown id"
+        },
+        {
+          "title": "Jahreskonzert Blaskapelle Hohenfurch",
+          "reason": "already over (2026-11-21)"
+        },
+        {
+          "title": "Weihnachtsmarkt Schongau (Auftritt Blaskapelle Hohenfurch)",
+          "reason": "already over (2026-12-13)"
+        },
+        {
+          "title": "2026-12-20-ein-weihnachtsoratorium-festlich-barocke-schongau",
+          "reason": "known_seen: unknown id"
+        },
+        {
+          "title": "2027-01-02-skikurs-hohenfurch",
+          "reason": "known_seen: unknown id"
+        },
+        {
+          "title": "Maskiertes Kegeln der Kolpingsfamilie",
+          "reason": "excluded title pattern '\\\\bkegeln\\\\b'"
+        },
+        {
+          "title": "Mammuts Eislaufschule: 50 % Rabatt auf den Badbesuch",
+          "reason": "not an event (offer)"
+        },
+        {
+          "title": "Abnahmetermin Jugendschwimmabzeichen",
+          "reason": "not an event (offer)"
+        },
+        {
+          "title": "Sternsinger-Aktion der Pfarreiengemeinschaft Schongau",
+          "reason": "not an event (offer)"
+        },
+        {
+          "title": "Sternsinger unterwegs in Schongau",
+          "reason": "not an event (offer)"
+        },
+        {
+          "title": "Burgerabend im Café und Wirtshaus Herzog",
+          "reason": "not an event (offer)"
+        },
+        {
+          "title": "Halbes Hendl im Café und Wirtshaus Herzog",
+          "reason": "not an event (offer)"
+        },
+        {
+          "title": "Burger-Abend im Café & Wirtshaus Herzog",
+          "reason": "not an event (offer)"
+        },
+        {
+          "title": "Klamottenkiste: Listenausgabe in Schongau West",
+          "reason": "not an event (offer)"
+        },
+        {
+          "title": "1. und 2. Weihnachtsfeiertag im Brauhaus",
+          "reason": "already over (2026-12-26)"
+        },
+        {
+          "title": "Bier-Braukurs mit Braumeister Stephan Albrecht",
+          "reason": "already over (2026-12-12)"
+        },
+        {
+          "title": "Dine & Crime – Tödliche Familienbande",
+          "reason": "already over (2026-12-11)"
+        },
+        {
+          "title": "Menü mit Romeo & Julia",
+          "reason": "already over (2026-11-18)"
+        },
+        {
+          "title": "RaceCats – Rockabilly mit Benzin im Blut",
+          "reason": "already over (2026-11-20)"
+        },
+        {
+          "title": "Der singende Stammtisch",
+          "reason": "already over (2026-12-01)"
+        },
+        {
+          "title": "Comedy Lounge mit Florian Simbeck",
+          "reason": "already over (2026-12-04)"
+        },
+        {
+          "title": "Brau.HOUSE mit DJ CrisTiano",
+          "reason": "already over (2026-12-05)"
+        },
+        {
+          "title": "Spitz auf Knopf",
+          "reason": "already over (2026-12-18)"
+        },
+        {
+          "title": "Frauenwanderung der Kolpingsfamilie mit geistlichen Stationen",
+          "reason": "already over (2026-12-29)"
+        },
+        {
+          "title": "Sternsinger-Sammelaktion in Schongau",
+          "reason": "not an event (offer)"
+        },
+        {
+          "title": "Nikolausfeier der Trachtenjugend",
+          "reason": "excluded title pattern '\\\\b(Weihnachts|Nikolaus|Jahresabschluss)feier\\\\b.*\\\\b\\\\w*(verein|vereins|jugend)\\\\b'"
+        },
+        {
+          "title": "Weihnachtsfeier des Trachtenvereins",
+          "reason": "excluded title pattern '\\\\b(Weihnachts|Nikolaus|Jahresabschluss)feier\\\\b.*\\\\b\\\\w*(verein|vereins|jugend)\\\\b'"
+        },
+        {
+          "title": "Abendmesse mit dem Trachtenverein",
+          "reason": "excluded title pattern '\\\\b\\\\w*(vorabend|sonntags|abend|früh|feld|berg|wallfahrts|rorate|pfarr|jugend|schüler|requiem|seelen|toten)messe\\\\b'"
+        },
+        {
+          "title": "Volkstrauertag der Veteranen",
+          "reason": "already over (2026-11-15)"
+        },
+        {
+          "title": "Dinner & Dance – Christmas Edition mit DJ VYBZ",
+          "reason": "already over (2026-12-26)"
+        },
+        {
+          "title": "Internationales U9-Eishockeyturnier",
+          "reason": "excluded title pattern '\\\\bU\\\\s?(1[0-9]|2[0-3]|[7-9])\\\\b'"
+        },
+        {
+          "title": "Eishockey: EA Schongau Mammuts – EHC Königsbrunn",
+          "reason": "already over (2026-12-27)"
+        },
+        {
+          "title": "Weihnachts-Frühschoppen mit Xafranzl Musi",
+          "reason": "already over (2026-12-24)"
+        },
+        {
+          "title": "Eishockey: EC Peiting – Passau Black Hawks",
+          "reason": "already over (2026-12-30)"
+        },
+        {
+          "title": "Altpapiersammlung des TSV Peiting Fußball",
+          "reason": "not an event (offer)"
+        },
+        {
+          "title": "Kesselfleischessen vom Buffet",
+          "reason": "not an event (offer)"
+        },
+        {
+          "title": "Vorglühen im Reaktor mit DJ Veiti",
+          "reason": "already over (2026-12-19)"
+        },
+        {
+          "title": "Stefanstanz Schongau",
+          "reason": "already over (2026-12-26)"
+        },
+        {
+          "title": "Let it Swing – Weihnachtskonzert der SOG-Bigband",
+          "reason": "already over (2026-12-19)"
+        },
+        {
+          "title": "Bootshaus Welcome Home – Weihnachtsparty",
+          "reason": "already over (2026-12-25)"
+        }
+      ],
+      "sources_read": 71,
+      "sources_with_events": 60,
+      "sources_unreachable": [
+        "https://musikschule-pfaffenwinkel.de/",
+        "https://musikschule-pfaffenwinkel.de/termine/",
+        "https://www.eventim.de/",
+        "https://www.eventim.de/cityd/peiting-3451/"
+      ],
+      "warnings": [
+        "flyers: https://www.hohenfurch.de/fileadmin/Gemeinden/Hohenfurch/Schoenach-Kurier/Ausgabe_71_Internet.pdf: HTTP Error 404: Not Found"
+      ],
+      "notes": [
+        "batch 1: [pages 1] No new events: everything on these pages up to 2027-06-29 is already known. The known entry 2027-04-13 is titled \"Comedy-Abend mit Paul Panzer und Harry G\", but the source lists only \"Harry G: Obacht\" and does not mention Paul Panzer, so please check that title. Page 4's main list starts on 2027-08-01, after the window; only its highlights list repeats in-window events.\n[pages 2] Cinema: the January showings of \"Lieblingsmenschen\" and \"Schöne Seelen\" are written out as new entries, because the known entries for these films end on 29 and 30 December. Merge them if your system extends existing film entries.\n\nLeft out for you to check:\n- Kolping \"Silvesterparty für Familien mit Kindern\" (31.12.2026, 17:00): treated as a club's own New Year's Eve party. No venue is given and details are still to follow.\n- \"Themen Elternabend\" (31.01.2027, 18:00-20:00, Evang. Gemeindehaus Schongau): the source does not say whether it is open to the public.\n\nAtempause (22.02.2027): the Kolping page shows a broken end date (\"30.11.99\"), so it is unclear whether this is a single session or a series.\n\nHarry G (13.04.2027): the page lists only Harry G, while the known entry's title also names Paul Panzer. Please check that title.\n\nThe two Peiting URLs (os=36 and os=48) show the same highlights list, and os=48 has no regular listings of its own.\n[pages 3] The church services on pg-schongau.com (31.12., 02.01., 06.01.) were left out under the no-services rule. The Glockenweihe is mentioned there without a date. The Plantsch text was cut off after the event list, in the price section. The known entry \"Traum- und Duftreise\" ends on 2027-01-11, but the page also lists 13.01., 25.01., 27.01. and later dates.\n[pages 4] No new events; only known ones were found. Knappschaftskapelle: the Neujahrsanblasen starts from 08:00 on 2 January and from 10:00 on 3 January 2027. Its \"nächste Termine\" widget (Konzertmeister) was not loaded in the text; https://www.knappschaftskapelle.de/termine/ may list more dates.\n[pages 5] The Silvester Milonga on 2026-12-31 (sold out, waiting list only) was left out because the page names no venue or town. The Milonga at the Ballenhaus Schongau on 2027-10-23 is after 2027-06-29, so it was not reported. The page text was cut off at the end, in the section on past events.\n[pages 6] The oberland.de Christmas market page covers 2026 markets only. The ones it lists for this area (Peiting 27–29 Nov, Schongau Weihnachtszauber 3–22 Dec) are over before the window starts. The calendar teasers (e.g. Neujahrsführung, Ferienkurse, Nagel und Faden) name no location in the target municipalities, so they were not reported.\n[pages 7] Neither page lists events in the covered municipalities. Page 1 is a nationwide flea market list (start page and the 09.–10.01.2027 search), and the supplied text of the search page is cut off, so later entries could not be checked. Page 2 (oazis.app) showed only events in France.\n[sources 1] schongau.de calendar pages load by JavaScript and showed no entries. The Pfaffenwinkel Schongau page was used as well; its page 2 only listed dates after June 2027. The Hohenfurch page reports 0 events, and one web search found no current alternative. Juze has no dates. vhs: page 2 of the Schongau filter (up to 12.02.) covered the window. Online-only offers (vhs online talks, Fibromyalgie Zoom evening on 21.01.) were left out. Multi-session courses (Aquarellkunst 4x, Nähkurs 4x, Yoga feat. Kinesiologie 12x, Greek dance 6x) were not listed.\n[sources 2] PG Schongau: the PDFs (Kirchenanzeiger, Kinderkalender, Pfarrbrief, Termine Winter 2026) could not be read, so parish events listed only there (e.g. senior afternoons, concerts) may be missing. Check them by hand. The Pfarrbrief PDF exceeds the 10 MB fetch limit. The homepage shows a poster for a bell consecration (Glockenweihe) at Mariae Himmelfahrt; its file name suggests 2027-02-21, which is unconfirmed, so it was not added.\n\nvhs Peiting: the page for 'Bäume im Winter' gives 06.01.2027 as the start but 13.01.2027 in the appointment table (13:00-16:00, Sportplatz Birkland). The known date of 06.01 was left unchanged; please verify it with the vhs.\n\nThe known Wintergrillkurs on 2027-01-22 did not appear on the vhs list pages read, so it is not marked as seen.\n\nKulZe: the 2027 programme is now online at /programm/ with three known events and says more will follow. The Kinderkino page still shows only 2026 dates.\n[sources 3] The Herzogsägmühle Weihnachtsmarkt page returned 404. The current overview is https://www.herzogsaegmuehle.de/erleben/veranstaltungen. It lists the next Christmas market for 26–28 Nov 2027, plus Dorffest (4 Jul 2027) and Serenade (24 Jul 2027), which are outside the reporting range.\n\nvhs: the listed cHash pagination links returned the whole Pfaffenwinkel catalogue, not the Schongau list. I used the category pages instead: the first pages of Gesellschaft and Kultur already reach past 28 January, and the second page of Gesundheit (URL without cHash, in checked_sources) does too. Later pages were not read.\n\nNew courses over several sessions were left out. The Braukurs also has a date on 30 Jan 2027, covered by the known entry. The start times for Jive/Tango and Tanzmuffel on 17 Mar 2027 come from the course list; their detail pages were not opened, so the venue is left empty. Their source URLs are the detail links shown in the list.\n\nThe Seniorenbeirat page has no dates. Items without a determinable date or place (Begegnungscafé, Meditatives Tanzen, Café Schatzinsel) were not added.\n[sources 4] Brauhaus Schongau: its own calendar and event page show nothing. Current dates are on https://www.reservix.de/schongau/venue/schongauer-brauhaus/v45113, and brewing courses on /braukurse/. The old Reservix shop link redirects to a page that returns 403.\n\nKnappschaftskapelle Peiting: dates still load only after a consent click, so none could be read.\n\nPlease verify the known Willy Astor entry (2027-04-23): the allevents listing gives the address as Hauptstrasse 27, 82433 Bad Kohlgrub, not Schongau.\n\nKnown Ton Steine Scherben entry: allevents says 19:00, the calendar has 20:00. The time was left unchanged, as 19:00 may be doors opening (not confirmed).\n\nLeft out: The Wild Painters at Café Löwenzahn (Reichling), and the Grüne Sonne and Maderbichl listings, which are outside the municipalities.\n[sources 5] meinestadt.de: only the first batch of each list (usually 20 entries) could be loaded, because the \"Mehr laden\" button has no page URLs. Category pages were checked to narrow the lists, but some entries may still be missing. Church services listed there were left out.\nReaktor: the homepage gives no dates. \"Vorglühen mit DJ Veiti\", \"Queen-Party 2026\" and a \"DiscounterParty\" image have none that could be read (the poster images were not readable), so they are not reported. The 12.03.2027 date for the Ton Steine Scherben show was confirmed on kivondo.de.\nMusikschule Pfaffenwinkel: /termine/ shows only December 2026 dates before the window.\nThe known events Singkreis (29.12.) and Silvesterfest im Brauhaus (31.12.) were not seen on these sources.\n[sources 6] Eventim Peiting timed out on every try, so nothing was taken from it. A search snippet suggested Harry G (13 April 2027) and Giora Feidman (date unknown) in Peiting; neither is verified or in the known list, so check them.\n\naltlandkreis.biz/veranstaltungskalender/ shows no entries when fetched. The listings are at /event-type/altlandkreis/ and /event-type-2/<town>/.\n\nmeinestadt showed only 20 of 52 entries (the rest sit behind a 'load more' button); the visible ones reach 4 March 2027.\n\nvhs: the paginated category links seem to drop the category filter. I read the pages covering 4–30 January and the first category pages, not all 46 pages, so later events may be missing. Courses over several sessions were left out.\n\nThe known Schongau duplicates of 'Bäume im Winter' and the Betreuung course, and the Schongau 'Ehrenamt' talk on 19 January, did not appear for Schongau on the pages read (only the Peiting or Peißenberg versions).\n\n'Faschings-Secondhand-Kleidermarkt' (15 January, Jakob-Pfeiffer-Haus) was matched to the known 'Nachhaltiger Faschingsspaß'.\n[sources 7] - brauhaus-schongau.de's own calendar and event page show no upcoming events. The Brauhaus dates come from the Reservix venue page (https://www.reservix.de/schongau/venue/schongauer-brauhaus/v45113), which lists only Silvesterfest and Dobranotch.\n- The Brauhaus Reservix shop returned 403, and the Reservix city and category pages tried returned 410. Reservix coverage for Peiting, Altenstadt and Hohenfurch is therefore incomplete.\n- pretix.eu is only the software vendor's site and has no event directory.\n- The two new entries (Krimidinner, 29.01. and 05.03.2027) fall after the 28.01. window and are included for later. A search summary named a different play for 29.01., but the organiser's page says \"Rache um Mitternacht\".\n- The brewing course page lists 23.01., 30.01. and 13.02.2027, about 11:00-17:00.\n- Xaver also lists events on 8 and 9 July 2027, after the 29.06. cut-off, so they are omitted.\n- Not verified or reported: a search snippet mentioned Harry G in Peiting on 13.04.2027 (Eventim/Eventfinder), for the researcher doing the general search.\n[sources 8] No events found for 2026-12-31 to 2027-01-28 on the two assigned sources. This does not show that Eventim has none: every direct eventim.de fetch timed out, so Eventim was only checked through search results, which showed no confirmed January 2027 event in these municipalities. Please re-check Eventim later. One search summary mentioned Star Wars in Concert on 2027-01-02/03 on a Peiting page, with no venue; it could not be verified and was not reported.\n\nmusikschule-pfaffenwinkel.de: the list view says there are no upcoming events, and the month view fetched showed December 2026. The two guessed January URLs returned 404. The \"Tanz für Kids\" dates are only in an image that could not be read. The Tuesday harp try-out is a bookable trial lesson, not an event.\n[flyers] The Punkrock poster (files/01.jpg) names no venue. Reaktor, Schongau was assigned because the poster comes from Reaktor's website; please verify if needed. Its year is also not printed; 5 January 2027 matches the printed weekday (Tuesday).\n[flyers] The last \"The Chosen\" date is printed as 28.03.27, which is Easter Sunday and breaks the Thursday pattern. It may be a typo, but it is reported as printed. The dates after 28 January are in a separate entry (e2).\n\nLeft out: church services (including the Epiphany Festgottesdienst on 06.01. with the choir singing Kempter's \"Pastoralmesse in G\"), rosary and adoration, home communion, confirmation registration, the Sternsinger door-to-door collection (03.–05.01.), library opening hours (03.01.) and the Kolpingsball ticket sale (mentioned in the ball's description).\n[recheck 1] Could not confirm 2026-12-28-vortrag-geheimnisvolle-rauhnaechte-deutung-und-schongau, so it is not in known_seen. This does not mean it was cancelled or postponed; I found no sign of either. Its date is already past and before the search window.\n\nThe source URL now returns HTTP 404. Page 1 (of 7) of the vhs Schongau page and page 1 (of 46) of the general course search did not show the talk; I did not read the other pages. The two programme PDFs could not be read as text.\n\nA web search summary said the vhs Schongau page listed the talk on Mon 28.12. at 19:00 in Schongau. I could not verify that on the page itself. Search summaries also gave other dates for a talk with this title (06.10.26, 19.11.26, 17.02.27). These are unverified and were not added.\n[recheck 2] Bäume im Winter (VB109-202) needs a manual check. The course page gives the start as 06.01.2027, 13:00-16:00, but its appointment table lists 13.01.2027 at the same time. The vhs Peiting list also shows 06.01. No cancellation or postponement note was seen, so the date is left unchanged. Contact given on the page: vhs Peiting, 08861 599-62.\n\nThe same course is a vhs Peiting course, held at Sportplatz Birkland (Birkland, part of Peiting), not in Schongau as the known entry says. The place should be corrected to Birkland. The source has moved from the vhs Schongau overview to the course page. Only page 1 of the Schongau list was read, and the course was not on it.\n[instagram] Post 4 (Blaskapelle Altenstadt) shows photos captioned \"Neujahranblasen 2026\" and announces no date. Post 6 gives no start time or venue name for the 6 January home game. Post 5 does not name the venue; \"Eisstadion Schongau\" is inferred from the ice hockey tournament and the address. For post 1, the venue is likewise inferred from the account's ice rink.\n[instagram] Die Posts nennen keinen Ort für den Musikklub Reaktor; Schongau wurde aus dem Accountnamen (@reaktor_sog) abgeleitet, bitte prüfen. Beim Bravo-Hits-Post ist auch der Veranstaltungsort selbst nicht genannt und wurde dem Account zugeordnet. Die @xaverlounge-Posts sind Angebote (Online-Adventskalender mit Whisky-Samples) mit Daten vor dem Zeitfenster."
+      ],
+      "sources_added": [],
+      "instagram_added": []
+    },
     {
       "job": "events",
       "started": "2026-12-28T09:29:00Z",
@@ -3271,337 +3629,6 @@
       ],
       "notes": [
         "batch 1: [pages 1] Kindermette (24.12., Altenstadt) skipped as worship. Events after 2027-06-19 not reported. Public skating reported as one routine entry; Museum im Klösterle opening reported as offer.\n[pages 2] Page 3 (os=48) showed no event listings. In the vhs list, online courses were skipped because they take place outside the listed municipalities. Church services, rehearsals, the grief group and youth or away matches were excluded under the rules. Calendar entries after 2027-06-19 were not reported. In page 11's source URL I mistyped one parameter segment, so the vhs listing URL on the Tanzkurs Grundkurs 1 entry differs slightly from the page URL.\n[pages 3] All Plantsch events in the window were already known. The Kinder-Schwimmkurs now shows 14:00 (the calendar has 15:15). Jugendschwimm-Abzeichen dates are badge tests, so they were left out. The parish page lists only church services, which are excluded, and the Sternsinger dates are in a PDF I didn't have. The Weihnachtszauber ended on 2026-12-20.\n[pages 4] Skipped as out of scope: church services, the Trauergruppe, EA Schongau 1b/junior/youth matches, club general meetings, and the Epfach event (Epfach is not in this batch). Events after 2027-06-19 were not reported. The Mammuts page shows the 30.12 match at EV Dingolfing, an away game, so I did not report it. The known Mammuts home games on 03.01, 08.01 and 15.01 are not on that page's text, so I did not list them as seen.\n[pages 5] All in-scope events on the page were already known. Steingaden, Lechbruck and Diessen are outside the municipalities. The Peitinger Bürgerfest in July 2027 is after the window.\n[pages 6] The wieskonzerte.de text was cut off. It lists the 2027 preview without years, and I only took the Altenstadt and Schongau concerts that were already known. The Wieskirche concerts are in Steingaden, so I left them out. The two bayregio pages only had events outside the area. The VHS online courses (5 and 10 Jan) were skipped because they aren't held in Schongau. The Peiting Feuerwehr youth Christmas party and internal meetings were skipped as closed events.\n[pages 7] Page 1 lists the Schongau Weihnachtszauber as 3.–22.12. The known entry says 4.–20.12., so I left the dates unchanged. The other events on page 1 are outside these municipalities. On page 2, the Peiting fire brigade's youth Weihnachtsfeier (21.12.) and its Verwaltungsratssitzung (07.01.) are internal, so I left them out. On page 5, the Herzogsägmühle Weihnachtsmarkt article gives no date in the text. The Gärtnerei Advent item is an offer, not an event.\n[pages 8] Not reported: the Willy Zielke exhibition (7.12.2026–29.01.2027) is at the kbo-Isar-Amper-Klinikum. The text gives no town, and the clinic is probably outside the listed municipalities. The SC Hohenfurch ski tours on 16.01.2027 and 23/24.01.2027 are for members only. The RC72 Peiting 2027 schedule is only a PDF, which I could not read. The vhs Weilheim courses are outside this batch.\n[pages 9] The text shows only nationwide listings for 2026-12-21 and 2027-01-02 (cut off at PLZ 54xxx). None of the listed entries are in the target municipalities. The known Schongau Flohmarkt (2027-03-27) did not appear in the visible text.\n[sources 1] The Schongau city calendar is loaded with JavaScript and showed nothing. The Hohenfurch calendar and the Juze page had no events. The Lagerhaus-Kino lists only two films, Lieblingsmenschen and Schöne Seelen. Both are already known, and no January 2027 films are listed yet. I did not run any web searches.\n[sources 2] The Xaver Bar page lists only known events in the window, plus Jun–Jul 2027 items that I did not report because they fall after 2027-06-19 (the Jun 18/19 items are within range but I left them out; the 2027-06-18 warm-up tasting and 2027-06-19 bus trip tasting were seen). KulZe has only the three known 2027 events so far. The PG Schongau Kirchenanzeiger and Termine PDFs could not be read (compressed PDFs), so special parish events such as Sternsinger and concerts are not covered. The Hohenfurch club directory has no dates; I did not follow the individual club sites.\n[sources 3] Only allevents.in and the Seniorenbeirat page were fetched. I did not open the Herzogsägmühle Weihnachtsmarkt page (its dates, 27–29 Nov 2026, are outside the window) or the Wochenmarkt page. The Wochenmarkt entries were already known. The Seniorenbeirat page lists weekly offers with no specific dates, so I created no new entries from it. The Spielenachmittag matched a known entry. On allevents.in, the Willy Astor show is listed in Bad Kohlgrub (the known entry places it in Schongau), and the Grüne Sonne Festival is in Hohenpeißenberg, so both are outside this batch.\n[sources 4] Ausgabe_71 of the Schönach-Kurier returned 404. I did not fetch the Knappschaftskapelle page, because it needs consent. The Hohenfurch parish calendar is JavaScript-only. On allevents.in the Willy Astor show (2027-04-23) is listed in Bad Kohlgrub, not Schongau, so I did not mark the known entry as seen. I used no web searches.\n[sources 5] The EC Peiting home games load from the gamepitch widget and could not be read, so none are reported. The Schönach-Kurier PDF came back as binary and could not be read, so it needs a manual check. The Altenstadt club page lists no dates. The Protestant parish page is empty, so I used the evangelische-termine feed instead. Nearly all of its entries are regular or special worship services, which are excluded.\n[sources 6] Only the Brauhaus page was opened. It shows no upcoming events, and its programme is in brochure images. I did not open the regioactive pages or the Pfarrverband site, so those are marked unreachable by assumption (regioactive returned 403 earlier). I did not open the Brauhaus calendar page (brauhaus-schongau.de/kalender/) or the Reservix shop. The research is incomplete, and no known events were re-seen.\n[sources 7] The Reaktor page shows only titles (Vorglühen, Queen-Party, Ton Steine Scherben); dates are in images, so I found no new events there. The meinestadt list loaded only the first 20 entries (21–22 Dec). I did not open https://veranstaltungen.meinestadt.de/schongau. The Ökumenischer Gottesdienst and the Andacht on 22.12 are worship, so I left them out.\n[flyers] Regular and special church services (Christmettes, Festgottesdienste) were left out per the rules.\n[recheck 1] All three known events were in the past (12 and 17 December 2026), before today (21 December). Neither source page still shows them. The Lagerhaus-Kino page now covers only 21–31 December. The Musikschule page returned \"0 Veranstaltungen\". I could not confirm any of them, so known_seen is empty. I found no cancellation or postponement notice. I did no web searches.\n[recheck 2] I couldn't confirm any of the three known events, so known_seen is empty. All three dates are before today (2026-12-21). The Brauhaus Schongau page says \"Es gibt keine bevorstehenden Veranstaltungen\". The Xaver Peiting page lists only 9 Jan–9 Jul 2027 and doesn't show the 18 Dec Whisky-Tasting or the 19 Dec \"The Last Drop\". It lists no cancellation or postponement of any of them. I didn't run web searches. I reported nothing else, because the instructions limit the report to events on the known list.\n[search] I ran only 4 of the 13 allowed searches, and the checklist is far from complete. The results were mostly aggregator pages with nothing for the window in these municipalities. The eventfinder.de and regioactive.de pages returned 403. I found no verifiable events outside the known sources.\n[instagram] Stefanstanz venue and time not stated. Bootshaus Christmas party linked to the known multi-day Bootshaus event as a part. The Stadtrat meeting (22 Dec) was skipped as a non-event.\n[instagram] Post 2 (Henkersblut reading, 2027-07-24) is outside the window up to 2027-06-19. The Xaver Lounge posts are online advent calendar sample-set sales, not events."
-      ],
-      "sources_added": [],
-      "instagram_added": []
-    },
-    {
-      "job": "events",
-      "started": "2026-12-17T08:10:12Z",
-      "ok": true,
-      "error": "",
-      "seconds": 730.944563,
-      "usage": {
-        "requests": 17,
-        "web_searches": 0,
-        "web_fetches": 0,
-        "input_tokens": 917763,
-        "output_tokens": 71928,
-        "cost_usd": 2.1195999999999997,
-        "duration_s": 341.9000000000001
-      },
-      "events_total": 185,
-      "added": [
-        {
-          "id": "2026-12-17-a-capella-chor-cantarella-der-musikschule-schongau",
-          "title": {
-            "de": "A-Capella Chor Cantarella der Musikschule Pfaffenwinkel",
-            "en": "A-cappella choir Cantarella of the Musikschule Pfaffenwinkel"
-          },
-          "date": "2026-12-17"
-        },
-        {
-          "id": "2026-12-17-fanstammtisch-ec-peiting",
-          "title": {
-            "de": "Fanstammtisch EC Peiting",
-            "en": "EC Peiting Fan Meetup"
-          },
-          "date": "2026-12-17"
-        },
-        {
-          "id": "2026-12-19-kostenlose-kutschfahrten-und-kunstschmieden-holl-schongau",
-          "title": {
-            "de": "Kostenlose Kutschfahrten und Kunstschmieden Holl live",
-            "en": "Free carriage rides and live blacksmith art Holl"
-          },
-          "date": "2026-12-19"
-        },
-        {
-          "id": "2026-12-19-maennerchor-schlossbergler-mit-blaesergruppe-der-schongau",
-          "title": {
-            "de": "Männerchor Schlossbergler mit Bläsergruppe der Stadtkapelle",
-            "en": "Men's choir Schlossbergler with brass group of the Stadtkapelle"
-          },
-          "date": "2026-12-19"
-        },
-        {
-          "id": "2026-12-19-steve-bohem-schongau",
-          "title": {
-            "de": "Steve Bohem",
-            "en": "Steve Bohem"
-          },
-          "date": "2026-12-19"
-        },
-        {
-          "id": "2026-12-26-dinner-dance-christmas-edition-mit-dj-vybz-schongau",
-          "title": {
-            "de": "Dinner & Dance – Christmas Edition mit DJ VYBZ",
-            "en": "Dinner & Dance – Christmas Edition with DJ VYBZ"
-          },
-          "date": "2026-12-26"
-        },
-        {
-          "id": "2026-12-31-feuerwerk-der-freiwilligen-feuerwehr-altenstadt",
-          "title": {
-            "de": "Feuerwerk der Freiwilligen Feuerwehr Altenstadt",
-            "en": "Fireworks by the Altenstadt Volunteer Fire Brigade"
-          },
-          "date": "2026-12-31"
-        },
-        {
-          "id": "2027-01-13-workshop-warum-hat-meine-kamera-so-furchtbar-altenstadt",
-          "title": {
-            "de": "Workshop: Warum hat meine Kamera so furchtbar viele Knöpfe?!",
-            "en": "Workshop: Why does my camera have so many buttons?!"
-          },
-          "date": "2027-01-13"
-        },
-        {
-          "id": "2027-01-14-mittagessen-fuer-senioren-im-gasthof-keppeler-peiting",
-          "title": {
-            "de": "Mittagessen für Senioren im Gasthof Keppeler",
-            "en": "Lunch for seniors at Gasthof Keppeler"
-          },
-          "date": "2027-01-14"
-        },
-        {
-          "id": "2027-01-15-aquafitness-kurs-freitag-schongau",
-          "title": {
-            "de": "AquaFITNESS-Kurs Freitag",
-            "en": "Aqua fitness course Friday"
-          },
-          "date": "2027-01-15"
-        },
-        {
-          "id": "2027-01-20-workshop-bildbearbeitung-mit-gimp-und-rawtherapee-altenstadt",
-          "title": {
-            "de": "Workshop: Bildbearbeitung mit GIMP und Rawtherapee",
-            "en": "Workshop: Image editing with GIMP and Rawtherapee"
-          },
-          "date": "2027-01-20"
-        },
-        {
-          "id": "2027-01-23-fotografischer-sonntagsspaziergang-bilder-und-altenstadt",
-          "title": {
-            "de": "Fotografischer Sonntagsspaziergang: Bilder und Leuchtobjekte ausleuchten",
-            "en": "Photo Sunday walk: lighting pictures and illuminated objects"
-          },
-          "date": "2027-01-23"
-        },
-        {
-          "id": "2027-01-27-bilderschau-der-fotogruppe-altenstadt",
-          "title": {
-            "de": "Bilderschau der Fotogruppe",
-            "en": "Photo group picture show"
-          },
-          "date": "2027-01-27"
-        },
-        {
-          "id": "2027-04-23-grenzerfahrungen-multivision-show-von-gerhard-schwabniederhofen",
-          "title": {
-            "de": "Grenzerfahrungen – Multivision-Show von Gerhard Czerner",
-            "en": "Grenzerfahrungen – multivision show by Gerhard Czerner"
-          },
-          "date": "2027-04-23"
-        },
-        {
-          "id": "2027-05-13-politisch-lied-in-bayern-politische-lieder-aus-schwabniederhofen",
-          "title": {
-            "de": "'Politisch Lied' in Bayern – Politische Lieder aus 500 Jahren",
-            "en": "'Politisch Lied' in Bayern – political songs from 500 years"
-          },
-          "date": "2027-05-13"
-        },
-        {
-          "id": "2027-06-04-fliegender-teppich-gruberich-schwabniederhofen",
-          "title": {
-            "de": "Fliegender Teppich – Gruberich",
-            "en": "Fliegender Teppich – Gruberich"
-          },
-          "date": "2027-06-04"
-        },
-        {
-          "id": "2027-06-12-flohmarkt-in-peiting-am-eisstadion",
-          "title": {
-            "de": "Flohmarkt in Peiting am Eisstadion",
-            "en": "Flea Market at the Ice Stadium in Peiting"
-          },
-          "date": "2027-06-12"
-        }
-      ],
-      "cancelled": [],
-      "postponed": [],
-      "updated": 148,
-      "deleted": 24,
-      "merged": [
-        "Hoch2 Stelzenkunst -> Hoch2 Stelzenkunst",
-        "Adventsnachmittag der evangelischen Gemeinde mit Musikschule Kirstein -> Gemeindenachmittag im Advent",
-        "Großes Weihnachtskonzert der Musikschule auf dem Weihnachtsmarkt -> Weihnachtsvorspiel der Musikschule Pfaffenwinkel",
-        "Weihnachtsvorspiel der Musikschule Pfaffenwinkel -> Weihnachtsvorspiel der Musikschule Pfaffenwinkel",
-        "Irische Weihnacht -> Irische Weihnacht",
-        "Seniorenachmittag auf dem Weihnachtszauber -> Seniorenachmittag auf dem Weihnachtszauber",
-        "Let it Swing – Weihnachtskonzert der SOG-Bigband -> Let it Swing – Weihnachtskonzert der SOG-Bigband",
-        "Vorglühen im Reaktor mit DJ Veiti -> Vorglühen im Reaktor",
-        "Vorglühen im Reaktor -> Vorglühen im Reaktor",
-        "EA Schongau Mammuts vs. Riverrats Geretsried -> EA Schongau Mammuts vs. Riverrats Geretsried",
-        "EC Peiting vs. Selber Wölfe -> Heimspiel EC Peiting – Selber Wölfe",
-        "Weihnachtskonzerte der Knappschafts- und Trachtenkapelle Peiting -> Weihnachtskonzerte der Knappschafts- und Trachtenkapelle Peiting",
-        "Queen-Party -> Queen-Party",
-        "AquaFITNESS-Kurs Donnerstag 19 Uhr -> AquaFITNESS-Kurs Mittwoch 20 Uhr",
-        "Kai & Funky von Ton Steine Scherben feat. Birte Volta – Keine Macht für Niemand -> Ton Steine Scherben – Keine Macht für Niemand",
-        "Ton Steine Scherben – Keine Macht für Niemand -> Ton Steine Scherben – Keine Macht für Niemand"
-      ],
-      "excluded": [],
-      "rejected": [
-        {
-          "title": "2026-11-20-mit-wein-weib-und-wacht-durch-die-schongauer-nacht",
-          "reason": "known_seen: unknown id"
-        },
-        {
-          "title": "2026-12-06-stadtfuehrung-im-advent-schongau",
-          "reason": "known_seen: unknown id"
-        },
-        {
-          "title": "Jahreskonzert Blaskapelle Hohenfurch",
-          "reason": "already over (2026-11-21)"
-        },
-        {
-          "title": "Weihnachtsmarkt Schongau (Auftritt Blaskapelle Hohenfurch)",
-          "reason": "already over (2026-12-13)"
-        },
-        {
-          "title": "Maskiertes Kegeln der Kolpingsfamilie",
-          "reason": "excluded title pattern '\\\\bkegeln\\\\b'"
-        },
-        {
-          "title": "Hard & Heavy mit DJs Sepp & Hubi & Claudio",
-          "reason": "already over (2026-12-11)"
-        },
-        {
-          "title": "Hard & Heavy",
-          "reason": "already over (2026-12-11)"
-        },
-        {
-          "title": "Bier-Braukurs mit Braumeister Stephan Albrecht",
-          "reason": "already over (2026-12-12)"
-        },
-        {
-          "title": "Dine & Crime – Tödliche Familienbande",
-          "reason": "already over (2026-12-11)"
-        },
-        {
-          "title": "Menü mit Romeo & Julia",
-          "reason": "already over (2026-11-18)"
-        },
-        {
-          "title": "RaceCats – Rockabilly mit Benzin im Blut",
-          "reason": "already over (2026-11-20)"
-        },
-        {
-          "title": "Der singende Stammtisch",
-          "reason": "already over (2026-12-01)"
-        },
-        {
-          "title": "Comedy Lounge mit Florian Simbeck",
-          "reason": "already over (2026-12-04)"
-        },
-        {
-          "title": "Brau.HOUSE mit DJ CrisTiano",
-          "reason": "already over (2026-12-05)"
-        },
-        {
-          "title": "Lebendiger Adventskalender: Türchen in der Heilig-Kreuz-Kapelle",
-          "reason": "already over (2026-12-14)"
-        },
-        {
-          "title": "Adventsfeier des Frauenbundes Schongau",
-          "reason": "already over (2026-12-15)"
-        },
-        {
-          "title": "Adventliches Begegnungscafé mit Nikolausbesuch",
-          "reason": "already over (2026-12-07)"
-        },
-        {
-          "title": "Meditatives Tanzen",
-          "reason": "already over (2026-12-08)"
-        },
-        {
-          "title": "Halbe Stunde im Advent – Schulchor meets Advent",
-          "reason": "already over (2026-12-11)"
-        },
-        {
-          "title": "Nikolausfeier der Trachtenjugend",
-          "reason": "excluded title pattern '\\\\b(Weihnachts|Nikolaus|Jahresabschluss)feier\\\\b.*\\\\b\\\\w*(verein|vereins|jugend)\\\\b'"
-        },
-        {
-          "title": "Weihnachtsfeier des Trachtenvereins",
-          "reason": "excluded title pattern '\\\\b(Weihnachts|Nikolaus|Jahresabschluss)feier\\\\b.*\\\\b\\\\w*(verein|vereins|jugend)\\\\b'"
-        },
-        {
-          "title": "Abendmesse mit dem Trachtenverein",
-          "reason": "excluded title pattern '\\\\b\\\\w*(vorabend|sonntags|abend|früh|feld|berg|wallfahrts|rorate|pfarr|jugend|schüler|requiem|seelen|toten)messe\\\\b'"
-        },
-        {
-          "title": "Volkstrauertag der Veteranen",
-          "reason": "already over (2026-11-15)"
-        },
-        {
-          "title": "Rocknacht im Violet",
-          "reason": "already over (2026-12-04)"
-        },
-        {
-          "title": "Derby: EA Schongau Mammuts – Miners",
-          "reason": "already over (2026-12-11)"
-        },
-        {
-          "title": "Discolauf im Stadion",
-          "reason": "already over (2026-12-12)"
-        },
-        {
-          "title": "U7 Turnier",
-          "reason": "excluded title pattern '\\\\bU\\\\s?(1[0-9]|2[0-3]|[7-9])\\\\b'"
-        },
-        {
-          "title": "Publikumslauf",
-          "reason": "already over (2026-12-13)"
-        },
-        {
-          "title": "Salsa Party mit Crashkurs",
-          "reason": "already over (2026-12-12)"
-        },
-        {
-          "title": "Adventszauber des DAV Schongau",
-          "reason": "already over (2026-12-13)"
-        },
-        {
-          "title": "Juze für Alle – 40 Jahre Jugendzentrum",
-          "reason": "already over (2026-12-13)"
-        },
-        {
-          "title": "Kernfusion im Reaktor – Die Jugendparty des Jahres Vol. 4",
-          "reason": "already over (2026-12-05)"
-        },
-        {
-          "title": "Sitzung des Bau- und Umweltausschusses",
-          "reason": "already over (2026-12-15)"
-        },
-        {
-          "title": "Eröffnungsrede beim Schongauer Weihnachtszauber",
-          "reason": "already over (2026-12-04)"
-        }
-      ],
-      "sources_read": 70,
-      "sources_with_events": 53,
-      "sources_unreachable": [
-        "http://www.musik-zum-tagesausklang.de",
-        "https://lagerhauskino.pfaffen-winkel.net/",
-        "https://www.kinoprogramm.com/kino/schongau/lagerhauskino/"
-      ],
-      "warnings": [
-        "flyers: https://www.hohenfurch.de/fileadmin/Gemeinden/Hohenfurch/Schoenach-Kurier/Ausgabe_71_Internet.pdf: HTTP Error 404: Not Found"
-      ],
-      "notes": [
-        "batch 1: [pages 1] The Schongau and Peiting calendar pages showed only the first list page (10 of 30 and 10 of 35 events); later list pages were not in the texts. Excluded as worship or members-only: Altenstadt shooting club events, Kindermette, church services, prayers, rehearsals. Museum im Klösterle opening times (23.12 and 30.12) were treated as offers and not listed. The Altenstadt Neujahranblasen also runs on 30.12, and I saw it only under the known entry dated 29.12.\n[pages 2] Plantsch Kinder-Schwimmkurs now listed at 14:00 (known entry had 15:15). The Friday Aquafitness course is titled \"19 Uhr\" but listed 11:15–12:00; I used the listed time. Museum im Klösterle opening days (23.12., 30.12.), badge-test appointments and events after 2027-06-15 were not reported. The Herzogsägmühle calendar page only lists events in Peiting.\n[pages 4] The Schongau flea market dates on 2027-04-24 and 2027-06-26 were treated as part of the known Schongau Festplatz series. The Peitinger Bürgerfest (July 2027) is after the 2027-06-15 cutoff, so I left it out. Steingaden and Lechbruck events are outside the listed municipalities.\n[pages 5] No new events found; all in-area events were already known. Page 1 text was cut off (privacy section), the program part was complete. Other events on the pages were in other municipalities (Steingaden, Habach, Peißenberg etc.) or internal events (fire brigade Christmas parties).\n[pages 6] Oberland.de calendar excerpt lists only events outside the batch municipalities. Its Christkindlmarkt table gives Schongau Weihnachtszauber as 3.–22.12., while the known entry says 4.–20.12. The Peiting fire brigade Weihnachtsfeiern (19.12., 21.12.) are internal and were skipped. The vhs page shows no new events in the batch municipalities.\n[pages 7] The page text contained no events in the listed municipalities. The text was cut off partway through the 27.12.2026 entries. The known Schongau Flohmarkt (2027-03-27) did not appear in the text.\n[sources 1] Only the cinema page had content, and all four films on it were already known. The Hohenfurch calendar, the Juze page and the Schongau city page showed no events. The city page loads its calendar with JavaScript, so its entries may not appear in a plain fetch. I did not run any web searches.\n[sources 2] The Kirchenanzeiger PDFs (50_So-37-dritter-Advent.pdf) and Termine-Winter-2026.pdf could not be read: the fetch tool returned compressed binary and no text extraction was available. Parish dates are therefore missing. The Herzogsägmühle Weihnachtsmarkt page was not fetched; it is dated 27–29 Nov 2026, before the window. Xaver: all events in the window are already known. The only unreported ones are 18–26 Jun 2027, after the 2027-06-15 cut-off. allevents.in: the other entries are outside the municipalities (Bad Kohlgrub, Hohenpeißenberg, Steingaden) and were skipped.\n[sources 3] The Seniorenbeirat page lists weekly offers with no concrete dates, so I reported none of them. The Repair Café (last Friday of the month) has no occurrence in the window with a confirmed date. The allevents.in Willy Astor entry is in Bad Kohlgrub, not Schongau; the known entry was kept as is. Grüne Sonne Festival (Hohenpeißenberg) and Mittelalterspektakel Maderbichl (Steingaden) are outside the municipalities. I did not open the Knappschaftskapelle page; the start page already names the known Christmas concerts.\n[sources 4] kinoprogramm.com returned HTTP 403. musik-zum-tagesausklang.de failed the SSL handshake. Neither could be read, so no film or concert dates were taken from them. The two Altenstadt club directory pages list no dated events.\n[sources 5] Brauhaus and Reaktor pages give no dates (brochure images/ticket links). The pg-altenstadt.org Termine section is empty; the Weihnachtspfarrbrief PDF was not read. Only 4 sources were opened; no web searches were made.\n[sources 6] The Lagerhaus-Kino site could not be reached (domain not found), so no films were reported. The meinestadt.de lists loaded only the first 20 entries, all on 17–18 December. \"Mehr laden\" could not be used, so later dates were not covered.\n[recheck 1] Neither listed event could be confirmed. Both dates (2026-12-11 and 2026-12-14) are before today, and neither source page still shows the event. The Lagerhaus-Kino page covers 17–31 Dec only and doesn't list Wild Horse Nine. The Musikschule calendar doesn't mention the Welfen-Gymnasium Adventskonzert. The page shows \"Heute keine Vorstellung\" (no show) for 17 Dec 20:00, 23 Dec 17:30, 24 Dec 17:30 and 31 Dec 17:30, without naming a film. I didn't open sources for the other known multi-day events, because the task gave no URLs for them.\n[instagram] Images were not opened; captions only. The M23 location is assumed to be Peiting, and the EC Peiting hall is not named. Post 3 is a reserve team (1b) and was excluded. The Waldkraiburg match is away and was excluded.\n[instagram] Xaver Lounge posts are online advent calendar and a vodka-week promotion (offers), so not listed."
       ],
       "sources_added": [],
       "instagram_added": []
