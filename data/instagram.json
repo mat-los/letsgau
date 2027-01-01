@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T09:30:28Z",
+  "updated_at": "2027-01-01T09:52:29Z",
   "accounts": {
     "loewenhof_schongau": {
       "origin": "whitelist",
@@ -740,6 +740,56 @@
       "status": "active",
       "first_seen": "2026-12-28",
       "last_checked": "2026-12-31",
+      "last_error": ""
+    },
+    "historischer_markt": {
+      "origin": "mined",
+      "places": [
+        "Schongau"
+      ],
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_checked": null,
+      "last_error": ""
+    },
+    "thw_jugend_schongau": {
+      "origin": "mined",
+      "places": [
+        "Schongau"
+      ],
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_checked": null,
+      "last_error": ""
+    },
+    "faschongau": {
+      "origin": "mined",
+      "places": [
+        "Schongau"
+      ],
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_checked": null,
+      "last_error": ""
+    },
+    "nepalinitiative_schongau": {
+      "origin": "mined",
+      "places": [
+        "Schongau"
+      ],
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_checked": null,
+      "last_error": ""
+    },
+    "blaskapelle_hohenfurch": {
+      "origin": "mined",
+      "places": [
+        "Hohenfurch"
+      ],
+      "status": "new",
+      "first_seen": "2027-01-01",
+      "last_checked": null,
       "last_error": ""
     }
   },
@@ -12284,6 +12334,11 @@
       "checked": "2026-12-01",
       "reason": "profile does not name the place",
       "name": "Hotel-Restaurant Zum Dragoner"
+    },
+    "schongauer_prinzengarde": {
+      "checked": "2027-01-01",
+      "reason": "not_business",
+      "name": "Schongauer Faschingsgesellschaft / Prinzengarde"
     }
   },
   "venues": {
@@ -12293,15 +12348,15 @@
       ],
       "website": "https://www.reaktor-sog.de/",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-10"
+      "last_seen": "2027-01-01"
     },
     "Schongauer Brauhaus": {
       "places": [
         "Schongau"
       ],
-      "website": "https://brauhaus-schongau.de",
+      "website": "https://brauhaus-schongau.de/",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-10"
+      "last_seen": "2027-01-01"
     },
     "Ballenhaus": {
       "places": [
@@ -12309,7 +12364,7 @@
       ],
       "website": "https://ballenhaus-schongau.de/",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-01"
+      "last_seen": "2027-01-01"
     },
     "Löwenhof Bar": {
       "places": [
@@ -12333,7 +12388,7 @@
       ],
       "website": "https://ballenhaus-schongau.de/",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12"
+      "last_seen": "2027-01-01"
     },
     "Bistro & Café Ballenhaus": {
       "places": [
@@ -12349,7 +12404,7 @@
       ],
       "website": "https://loewenhof.bar",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-10"
+      "last_seen": "2027-01-01"
     },
     "Unverpacktladen und Café Herr Lose": {
       "places": [
@@ -12405,7 +12460,7 @@
       ],
       "website": "",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-10"
+      "last_seen": "2027-01-01"
     },
     "Lagerhaus": {
       "places": [
@@ -12493,7 +12548,7 @@
       ],
       "website": "https://www.pg-altenstadt.org",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12"
+      "last_seen": "2027-01-01"
     },
     "Schützenheim Jägerhaus": {
       "places": [
@@ -12549,7 +12604,7 @@
       ],
       "website": "https://www.cafe-konditorei-sweetheart.de",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Café Bistro Lion's": {
       "places": [
@@ -12561,11 +12616,11 @@
     },
     "Gasthof Janser": {
       "places": [
-        "Altenstadt"
+        "Schwabniederhofen"
       ],
       "website": "http://www.gasthof-janser.de",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-10"
+      "last_seen": "2027-01-01"
     },
     "Pizzeria Trattoria La Locanda": {
       "places": [
@@ -12573,7 +12628,7 @@
       ],
       "website": "http://www.lalocanda-altenstadt.de",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Sportgaststätte TSV Altenstadt": {
       "places": [
@@ -12581,7 +12636,7 @@
       ],
       "website": "https://www.tsv-altenstadt.de",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Sportheim TSV Schwabniederhofen": {
       "places": [
@@ -12589,7 +12644,7 @@
       ],
       "website": "",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Diskothek Kutsche": {
       "places": [
@@ -12661,7 +12716,7 @@
       ],
       "website": "https://www.cafebistrolions.de",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Strumpfmuseum Altenstadt (Bistro, Eiscafé)": {
       "places": [
@@ -12693,7 +12748,7 @@
       ],
       "website": "",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Wirtshaus Fischerstubn": {
       "places": [
@@ -12733,7 +12788,7 @@
       ],
       "website": "",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Restaurant Olympia": {
       "places": [
@@ -12829,7 +12884,7 @@
       ],
       "website": "https://juze-peiting.de/",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Sparkassensaal Peiting": {
       "places": [
@@ -12885,7 +12940,7 @@
       ],
       "website": "",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-16"
+      "last_seen": "2027-01-01"
     },
     "Gasthof „Zum Dragoner“ / Hotel Dragoner": {
       "places": [
@@ -12901,7 +12956,7 @@
       ],
       "website": "http://www.gasthof-lamprecht.de",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01"
+      "last_seen": "2027-01-01"
     },
     "Gasthof Zechenschenke": {
       "places": [
@@ -12909,7 +12964,7 @@
       ],
       "website": "http://www.zechenschenke.de",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01"
+      "last_seen": "2027-01-01"
     },
     "Restaurant Zauberhütte": {
       "places": [
@@ -12917,15 +12972,15 @@
       ],
       "website": "http://www.zauberhuette.com",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01"
+      "last_seen": "2027-01-01"
     },
     "Bäckerei und Cafe-bar Sesar": {
       "places": [
         "Peiting"
       ],
-      "website": "https://sesar-baeck.de",
+      "website": "https://sesar-baeck.de/index.html",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01"
+      "last_seen": "2027-01-01"
     },
     "Central – Cafe Bistro Bar": {
       "places": [
@@ -12933,7 +12988,7 @@
       ],
       "website": "http://www.central-bar-cafe.de",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-16"
+      "last_seen": "2027-01-01"
     },
     "„HERZOG“-Cafe Wirtshaus (Herzogsägmühle)": {
       "places": [
@@ -12949,7 +13004,7 @@
       ],
       "website": "",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01"
+      "last_seen": "2027-01-01"
     },
     "Saliterhof Hofstüberl (Alpakas Saliterhof)": {
       "places": [
@@ -12971,9 +13026,9 @@
       "places": [
         "Peiting"
       ],
-      "website": "https://xaver-peiting.de",
+      "website": "https://xaver-peiting.de/",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01"
+      "last_seen": "2027-01-01"
     },
     "Stroblwirt": {
       "places": [
@@ -13045,7 +13100,7 @@
       ],
       "website": "https://www.negele-zeus.de",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Oafach Schea Deko Café": {
       "places": [
@@ -13053,7 +13108,7 @@
       ],
       "website": "https://www.oafach-schea.de",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-16"
+      "last_seen": "2027-01-01"
     },
     "Ballenhaus (Bistro & Café)": {
       "places": [
@@ -13069,15 +13124,15 @@
       ],
       "website": "",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Bootshaus am Schongauer See": {
       "places": [
         "Schongau"
       ],
-      "website": "",
+      "website": "https://bootshaus-schongau.de",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Cafe Express": {
       "places": [
@@ -13085,7 +13140,7 @@
       ],
       "website": "",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "City Cafe": {
       "places": [
@@ -13101,7 +13156,7 @@
       ],
       "website": "",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Lagerhaus Cocktailbar": {
       "places": [
@@ -13109,7 +13164,7 @@
       ],
       "website": "https://www.lagerhaus-schongau.de",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Lagerhaus Restaurant": {
       "places": [
@@ -13117,7 +13172,7 @@
       ],
       "website": "https://www.lagerhaus-schongau.de",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Löwenhof (Bar)": {
       "places": [
@@ -13141,7 +13196,7 @@
       ],
       "website": "",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Lechwirt": {
       "places": [
@@ -13149,7 +13204,7 @@
       ],
       "website": "",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Restaurant Opatija zum Lindauer": {
       "places": [
@@ -13157,7 +13212,7 @@
       ],
       "website": "",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Gasthaus Hack": {
       "places": [
@@ -13173,39 +13228,39 @@
       ],
       "website": "https://www.schongauer-maerchenwald.de",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Café und Wirtshaus Herzog": {
       "places": [
         "Herzogsägmühle"
       ],
-      "website": "https://www.herzogsaegmuehle.de/einkehren",
+      "website": "https://www.herzogsaegmuehle.de/einkaufen-und-einkehren/cafe-und-wirtshaus-herzog",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-10"
+      "last_seen": "2027-01-01"
     },
     "Rainer-Endisch-Saal": {
       "places": [
-        "Peiting"
+        "Herzogsägmühle"
       ],
       "website": "https://www.herzogsaegmuehle.de/erleben/veranstaltungen",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01"
+      "last_seen": "2027-01-01"
     },
     "Schlossberghalle": {
       "places": [
         "Peiting"
       ],
-      "website": "",
+      "website": "https://www.peiting.de/freizeit/sport-und-freizeitinformationen/veranstaltungshalle/",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-10"
+      "last_seen": "2027-01-01"
     },
     "Martinskirche Herzogsägmühle": {
       "places": [
         "Herzogsägmühle"
       ],
-      "website": "https://www.herzogsaegmuehle.de",
+      "website": "https://www.herzogsaegmuehle.de/erleben/martinskirche",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01"
+      "last_seen": "2027-01-01"
     },
     "Café ANDERL": {
       "places": [
@@ -13269,15 +13324,15 @@
       ],
       "website": "http://www.hotel-dragoner.de",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "„HERZOG“-Cafe Wirtshaus": {
       "places": [
-        "Herzogsägmühle"
+        "Peiting"
       ],
       "website": "http://www.herzogsaegmuehle.de",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2027-01-01"
     },
     "Saliterhof Hofstüberl": {
       "places": [
@@ -13285,7 +13340,7 @@
       ],
       "website": "https://www.alpakas-saliterhof.de/",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-01"
+      "last_seen": "2027-01-01"
     },
     "Gasthof Piroska": {
       "places": [
@@ -13355,9 +13410,9 @@
       "places": [
         "Altenstadt"
       ],
-      "website": "https://www.kulze.info",
+      "website": "https://www.kulze.info/programm/",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-10"
+      "last_seen": "2027-01-01"
     },
     "Lagerhaus Schongau": {
       "places": [
@@ -13477,7 +13532,7 @@
       ],
       "website": "https://www.herzogsaegmuehle.de/erleben/martinskirche",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16"
+      "last_seen": "2027-01-01"
     },
     "Hotel Negele / Restaurant Zeus (Gasthof Zeus)": {
       "places": [
@@ -13493,7 +13548,7 @@
       ],
       "website": "",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-10"
+      "last_seen": "2027-01-01"
     },
     "Jeanscafé": {
       "places": [
@@ -13505,11 +13560,11 @@
     },
     "Valentin Schwabniederhofen": {
       "places": [
-        "Altenstadt"
+        "Schwabniederhofen"
       ],
       "website": "",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-10"
+      "last_seen": "2027-01-01"
     },
     "AWO-Seniorenzentrum Peiting": {
       "places": [
@@ -13533,7 +13588,7 @@
       ],
       "website": "https://tai-phuc.de/",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01"
+      "last_seen": "2027-01-01"
     },
     "Central Cafe Bistro Bar": {
       "places": [
@@ -13549,7 +13604,7 @@
       ],
       "website": "",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01"
+      "last_seen": "2027-01-01"
     },
     "Moon32": {
       "places": [
@@ -13557,7 +13612,7 @@
       ],
       "website": "",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01"
+      "last_seen": "2027-01-01"
     },
     "Cafe und Wirtshaus Herzog": {
       "places": [
@@ -13589,7 +13644,7 @@
       ],
       "website": "https://www.oafach-schea.de",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-10"
+      "last_seen": "2027-01-01"
     },
     "Oafach-Schea Deko-Café": {
       "places": [
@@ -13621,7 +13676,7 @@
       ],
       "website": "",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2027-01-01"
     },
     "Herr Lose (Unverpacktladen und Café)": {
       "places": [
@@ -13709,7 +13764,7 @@
       ],
       "website": "",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10"
+      "last_seen": "2027-01-01"
     },
     "Gasthof Zur Sägemühle (location unconfirmed)": {
       "places": [
@@ -13718,6 +13773,238 @@
       "website": "",
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-10"
+    },
+    "Turmsaal im Münzgebäude": {
+      "places": [
+        "Schongau"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Lechsporthalle": {
+      "places": [
+        "Schongau"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Jakob-Pfeiffer-Haus": {
+      "places": [
+        "Schongau"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Eisstadion Schongau": {
+      "places": [
+        "Schongau"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Plantsch": {
+      "places": [
+        "Schongau"
+      ],
+      "website": "https://www.plantsch.de/",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Gemeindezentrum MIZ": {
+      "places": [
+        "Altenstadt"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Lechsporthalle Schongau": {
+      "places": [
+        "Schongau"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Theaterstadl Schongau": {
+      "places": [
+        "Schongau"
+      ],
+      "website": "https://theaterstadl.jimdofree.com/",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Ballenhaus (Cafe & Bistro)": {
+      "places": [
+        "Schongau"
+      ],
+      "website": "https://ballenhaus-schongau.de/",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Löwenhof": {
+      "places": [
+        "Schongau"
+      ],
+      "website": "https://loewenhof.bar",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Violett": {
+      "places": [
+        "Schongau"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Vegane Zauberei": {
+      "places": [
+        "Schongau"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Diskothek „Kutsche“": {
+      "places": [
+        "Altenstadt"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Kulturzentrum Schwabniederhofen": {
+      "places": [
+        "Schwabniederhofen"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Schloßberghalle Peiting": {
+      "places": [
+        "Peiting"
+      ],
+      "website": "https://www.peiting.de/freizeit/sport-und-freizeitinformationen/veranstaltungshalle/",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Xaver": {
+      "places": [
+        "Peiting"
+      ],
+      "website": "https://www.xaver-peiting.de/",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Neuwirt Birkland": {
+      "places": [
+        "Peiting"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Kirchenstüberl (Kleberweg 5)": {
+      "places": [
+        "Peiting"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Spix": {
+      "places": [
+        "Peiting"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "s' Zuckerl": {
+      "places": [
+        "Peiting"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Gaststätte Buchberger": {
+      "places": [
+        "Peiting"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Gasthof Neuwirt": {
+      "places": [
+        "Peiting"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Kulturzentrum Schwabniederhofen (KulZe)": {
+      "places": [
+        "Schwabniederhofen"
+      ],
+      "website": "http://www.kulze.info/",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Café & Wirtshaus Herzog": {
+      "places": [
+        "Herzogsägmühle"
+      ],
+      "website": "https://www.herzogsaegmuehle.de/einkehren",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Restaurant Zeus (ehemals Negele)": {
+      "places": [
+        "Hohenfurch"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Hotel Restaurant Piroska": {
+      "places": [
+        "Hohenfurch"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Hotel-Gasthof Negele": {
+      "places": [
+        "Hohenfurch"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Hotel-Restaurant Piroska": {
+      "places": [
+        "Hohenfurch"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    "Bauernhofeis und Milchschäferei": {
+      "places": [
+        "Hohenfurch"
+      ],
+      "website": "",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
     }
   }
 }

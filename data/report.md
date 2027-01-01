@@ -1,6 +1,6 @@
 # Let's Gau run report
 
-Generated 2026-12-31 10:31 (Europe/Berlin) from `runs.json`, `state.json`, `sources.json` and `instagram.json`. Rewritten after every events or discovery run.
+Generated 2027-01-01 10:52 (Europe/Berlin) from `runs.json`, `state.json`, `sources.json` and `instagram.json`. Rewritten after every events or discovery run.
 
 ## Needs attention
 
@@ -13,6 +13,7 @@ Generated 2026-12-31 10:31 (Europe/Berlin) from `runs.json`, `state.json`, `sour
 
 | Started | Job | Result | Time | AI calls | Searches | Cost (est.) | Changes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 10:27 | discovery | ok | 1507 s | 9 | 190 | $7.07 | 60 new sources, 5 new Instagram accounts |
 | 2026-12-31 10:02 | events | ok | 1732 s | 22 | 31 | $5.13 | 16 new, 172 updated, 0 cancelled, 0 moved, 7 past deleted, 43 rejected, 0 excluded; 60/71 sources with events |
 | 2026-12-28 10:29 | events | ok | 2078 s | 17 | 48 | $5.53 | 9 new, 175 updated, 1 cancelled, 0 moved, 9 past deleted, 57 rejected, 0 excluded; 58/75 sources with events |
 | 2026-12-27 22:01 | events | ok | 2116 s | 13 | 47 | $4.09 | 14 new, 140 updated, 0 cancelled, 0 moved, 0 past deleted, 38 rejected, 5 excluded; 55/70 sources with events |
@@ -106,7 +107,7 @@ Started 2026-12-31 10:02; 225 events stored.
 
 ## Sources
 
-436 active, 14 blacklisted, 57 dormant.
+609 active, 14 blacklisted, 57 dormant.
 
 ### Unreachable in the latest run
 
@@ -198,38 +199,91 @@ Started 2026-12-31 10:02; 225 events stored.
 
 ### Instagram
 
-71 of 72 accounts active, 612 posts read.
+71 of 77 accounts active, 612 posts read.
 
 - repaircafe_schongau: not_business (Invalid user id (code 110))
 
 ## Waiting for review
 
-- Whitelist suggestions in `suggested.md`: 44
+- Whitelist suggestions in `suggested.md`: 69
 - Instagram candidates not checked yet (`instagram_candidates.yaml`): 0
 
-Latest discovery run (2026-12-10 13:29):
+Latest discovery run (2027-01-01 10:27):
 
-- new source: https://www.landjugend-altenstadt.de
-- new source: https://bayern.vdk.de/vor-ort/ov-pfaffenwinkel/
-- new source: http://www.stadtkapelle-schongau.de
-- new source: https://prinz.de/events/pfadfinder-ferienbus-des-vcp-stamm-lechrain-ev-2026/2026-08-26/
-- new source: https://www.regioactive.de/location/schongau/schongauer-brauhaus-BdzJY7HVVT
-- new source: https://www.altenstadt-obb.de/gemeinde/rathaus/rundbriefe
-- new source: https://www.eventfinder.de/peiting/konzerte/dezember/
-- new source: https://www.trachtenverein-peiting.de/aktuelle-termine-2/
-- new source: https://www.trachtenverein-peiting.de
-- new source: https://www.eventfinder.de/peiting/konzerte/wochenende/
-- new source: https://www.peiting.de/wp-content/uploads/2024/06/2024.06.18-Gemeindemitteilung.pdf
-- new source: https://www.hohenfurch.de/fileadmin/Gemeinden/Hohenfurch/Schoenach-Kurier/Ausgabe_64_Internet.pdf
-- new source: https://www.hohenfurch.de/fileadmin/Gemeinden/Hohenfurch/Schoenach-Kurier/Ausgabe_25_Internet.pdf
-- new source: https://www.peiting.de/wp-content/uploads/2017/03/Landurlaub-im-Pfaffenwinkel-2025-online.pdf
-- new source: https://www.csu-hohenfurch.de
-- new source: https://www.hohenfurch.de/vereine/fischer
-- new source: https://www.hohenfurch.de/vereine/liedertafel/liedertafel
-- new source: https://www.hohenfurch.de/kirche/gottesdienstanzeiger
-- new source: https://giggle.tips/en/hosts/zursaegemuehle
-- new source: https://www.speisekarte.de/hohenfurch/restaurant/hotel_restaurant_piroska_familie_hajnal/speisekarte
-- new source: https://www.cvent.com/venues/de-DE/peiting/hotel/hotel-restaurant-dragoner/venue-38873e5b-7c22-4d70-ae1d-9d14db844539
-- new source: https://www.swipein.restaurant/en/place/hohenfurch/category/cafe
-- new source: https://www.swipein.restaurant/en/place/hohenfurch/category/tavern
-- new source: https://bandsintown.com/de/v/10070612-gasthof-hohensteiger
+- new source: https://www.rce-event.de/output.php?id=1261&mode=L&os=0&send=foo
+- new source: https://altlandkreis.biz/event-type/altlandkreis/
+- new source: https://app.schongau.de/de/Veranstaltungen
+- new source: https://app.schongau.de/de/Tourismus/Stadt-und-Erlebnisfuehrungen/Erlebnisfuehrungen-in-Schongau
+- new source: https://www.altenstadt-obb.de/vereine/verbaende
+- new source: https://www.altenstadt-obb.de/gemeinde/kommunale-einrichtungen
+- new source: https://www.altenstadt-obb.de/gemeinde/pfarreien
+- new source: https://www.altenstadt-obb.de/gemeinde/quartiersmanagement/aktuelles
+- new source: https://www.altenstadt-obb.de/gemeinde/kommunale-einrichtungen/buecherei/archiv-veranstaltungen
+- new source: https://www.schongau.de/de/Mein-Schongau
+- new source: https://www.schongau.de/de/Unser-Rathaus/Wahlen/Staedtische-Einrichtungen
+- new source: https://www.schongau.de/de/Unser-Rathaus/Wahlen/Staedtische-Einrichtungen/Veranstaltungsraeume
+- new source: https://www.schongau.de/de/Unser-Rathaus/Wahlen/Staedtische-Einrichtungen/Behoerden-Institutionen
+- new source: https://www.schongau.de/de/Aktuelles/Amtliche-Bekanntmachungen
+- new source: https://auerbergland.de/auerbergland/feiern-im-auerbergland
+- new source: https://auerbergland.de/gemeinden-1/altenstadt
+- new source: https://ticketpuls.de/ort/altenstadt-weilheim-schongau/
+- new source: https://www.reservistenverband.de/bayern/pfaffenwinkel/
+- new source: https://historischer-markt-schongau.de/
+- new source: https://lechau.de/events/
+- new source: https://www.schongauer-bergsteigerchor.de/termine
+- new source: https://www.turnen.tsv-schongau.de
+- new source: http://www.volleyball-schongau.de
+- new source: http://www.badminton-schongau.de/
+- new source: https://www.schwimmen-schongau.de
+- new source: https://leichtathletik-schongau.jimdoweb.com
+- new source: https://www.taekwondo-schongau.de/termine
+- new source: https://www.kanuabteilung-schongau.de
+- new source: https://www.tsv-schongau.de/sparten/fussball/
+- new source: https://www.tsv-schongau.de/sparten/volleyball/
+- new source: https://www.tsv-schongau.de/sparten/eishockey/
+- new source: https://www.tsv-schongau.de/sparten/turnen/
+- new source: https://www.tsv-schongau.de/sparten/leichtathletik/
+- new source: https://www.tsv-schongau.de/sparten/tischtennis/
+- new source: https://www.tsv-schongau.de/sparten/taekwondo/
+- new source: https://www.tsv-schongau.de/sparten/kanu/
+- new source: https://www.tsv-schongau.de/sparten/schwimmen/
+- new source: https://www.tsv-schongau.de/sparten/boxen/
+- new source: https://www.tsv-schongau.de/sparten/stockschiessen/
+- new source: https://www.tsv-schongau.de/sparten/triathlon/
+- new source: https://www.tsv-schongau.de/sparten/handball/
+- new source: https://www.tsv-schongau.de/sparten/badminton/
+- new source: https://www.tsv-schongau.de/sparten/seniorensport/
+- new source: https://theaterstadl.jimdofree.com/
+- new source: https://www.nepal-initiative.de/aktuelles/
+- new source: https://www.gvw-schongau.de/termine
+- new source: http://www.tierheim-weilheimschongau.de/
+- new source: http://www.gau-schongau.de/index.php?article_id=2
+- new source: http://www.fschjgbund.de/html/museum.html
+- new source: http://www.rolliwelten.de
+- new source: https://www.festivalsindeutschland.de/en/festival/festlicher-sommer-in-der-wies
+- new source: https://seratella.de/veranstaltungen/bayern/fasching
+- new source: https://seratella.de/veranstaltungen/bayern/weihnachtsmaerkte
+- new source: https://oazis.app/en/venue/jakob-pfeiffer-haus-schongau
+- new source: https://meine-flohmarkt-termine.de/de/plz-gebiet/86?page=3
+- new source: https://www.schongau.de/de/Schongau-erleben/Schongau-entdecken/Stadt-und-Erlebnisfuehrungen/Fuehrungen-im-Pfaffenwinkel
+- new source: https://bootshaus-schongau.de
+- new source: https://www.altstadt-schongau.de/
+- new source: https://www.schongau.de/de/Schongau-erleben/Einkaufen-Bummeln
+- new source: https://www.schongau.de/de/Wirtschaft/Wirtschaftsstandort/Wirtschaftsverbaende-und-vereine
+- new Instagram account: historischer_markt
+- new Instagram account: thw_jugend_schongau
+- new Instagram account: faschongau
+- new Instagram account: nepalinitiative_schongau
+- new Instagram account: blaskapelle_hohenfurch
+
+Notes of the AI:
+
+- batch 1 (official): Search budget: I ran about 23 web searches, over the limit of 20.  District calendar: event.weilheim-schongau.de/output.php?id=1261 failed with a certificate error, so I read the same calendar via rce-event.de. I read only two of its result pages. Compare it with the known id=1246 list to avoid duplicate imports.  Name collision: many "Altenstadt" hits are Altenstadt in Hesse or Altenstadt an der Iller. Filter aggregators by postcode 86972.  Not readable: merkur.de (fetch not permitted), rausgegangen.de/schongau (403), gewerbeschau-pfaffenwinkel.de (403), hey.directory district page (503), kreisbote.de/lokales/schongau/veranstaltungen/ (404), altlandkreis.biz/event-type/schongau/ (404).  Leads for other passes (not opened unless noted): - klangzeit.eu - pfaffenwinkel-classic.de (rally, 3 and 4 July 2027, from a search summary) - gewerbeschau-pfaffenwinkel.de (the search summary places it in Peiting) - www.bezirkslandjugendtag-altenstadt.de - Jugendzentrum Schongau: linktr.ee/juze_sog - "Festlicher Sommer in der Wies" includes concerts in Altenstadt and Schongau, per a search summary of festivalsindeutschland.de.
+- batch 1 (clubs): All 20 web searches were used. Only two new sources are worth crawling: lechau.de/events/ (carnival) and schongauer-bergsteigerchor.de/termine. Check by hand: gau-schongau.de (expired certificate), gvw-schongau.de/termine (needs a category selection) and tierheim-weilheimschongau.de (came back empty). www.vnsog.de, listed in the city directory for Vereinte Notärzte, does not resolve. sv-schwabniederhofen.de redirects to the already known sv-snh.jimdoweb.com. Not every entry in the Schongau club directory was opened for a website link (e.g. Wasserwacht, BRK, Förderverein and Imker entries), nor were the TSV Koronar and CrossDefense pages. Seen in search results but not checked, as they belong to the calendar pass: radio-oberland.de/veranstaltungen and hey.bayern, both of which carry the Schongau carnival parade.
+- batch 1 (venues): All 20 searches were used. The yield of new sources is small; most useful pages for this pass were already on the known list.  - Instagram: none of the six site:instagram.com searches returned an Instagram link. bootshaus_schongau comes from a Restaurant Guru listing, stadt.schongau from the city website's footer, and musikhaus_kirstein from a search summary of a Kirstein press release. Look up the venues in venues_seen individually. - Check by hand: Gasthof Janser (site did not respond). The Diskothek Kutsche domain does not resolve, so it may have closed (not confirmed). - Bootshaus announces on Facebook and probably Instagram; its website has no dated programme. - Schongau Stadtfest 2027: a Kreisbote report, seen only as a search summary, says it is planned but gives no date. The organiser named there is Hermann Gleich. - Also seen only in search summaries: an Altstadtflohmarkt on 15.05.2027 and a Krammarkt at the Festplatz on 16.05.2027, both by Flohmarkt-Pfaffenwinkel, via meine-flohmarkt-termine. - Several checklist queries (cinema, museum, library, vhs, music school, pools) were not run separately, mostly because known sources already cover Schongau.
+- batch 2 (official): All 20 searches were used.  Check by hand: - event.weilheim-schongau.de (TLS certificate error). - The Gau Schongau calendar (expired certificate). - The Altlandkreis calendar (no entries in the fetched text). - liccambra.org/events (403, not read; its relevance to Peiting or Altenstadt is unconfirmed).  Blocked: merkur.de could not be fetched. The eventfinder Schwabniederhofen and regioactive Altenstadt pages returned 403.  For the next passes: - The Schwabniederhofen clubs without a linked website are Maibaumfreunde, Feuerwehrverein, Veteranenverein and Nachtschwärmer e.V. - The known peiting.de Vereine page also links club sites that are not in the known list, among them amc-peiting.de, eisstock-peiting.de, damenfap.de, ronin-ev.de, birkland.info, wasserwacht-schongau.de and the Aquarienverein (aquarienvereinpeitingev.hpage.com). I did not open these.  Rehkitzrettung Altenstadt (Instagram rehkitzrettung_altenstadt) and the Altenstadt fire brigade account were left out of the account list because they are Altenstadt organisers, not Schwabniederhofen ones.  Gasthof Janser is assigned to Schwabniederhofen because the local Schützen hold events there; the address was not verified.
+- batch 2 (clubs): Search limit: I ran 22 web searches, 2 more than the 20 allowed.  Known sources: I opened a few already known pages (juze-peiting.de, feuerwehr-peiting.de, knappschaftskapelle.de, tc-peiting.de, sv-snh.jimdoweb.com) to look for Instagram links. They are not re-rated.  Check by hand: - pg-altenstadt.org/gottesdienste/ loaded without its listings. - The parish Christmas Pfarrbrief PDF is over 10 MB and was not read. - The bergwacht, wasserwacht and damenfap links failed on TLS or certificate errors in this environment, so they may still open in a browser.  Leads not followed up: Blaskapelle Altenstadt (its calendar may cover Schwabniederhofen). The Peiting fire brigade's Christbaumversteigerung on 05.01.2027 at 19:30 appeared in a search summary from the already known feuerwehr-peiting.de.  The Peiting club directory (peiting.de/freizeit/vereine/) lists many clubs without any website, among them Kolping, Frauenbund, KAB, Trachtenverein, Heimatfreunde, Theatergemeinde and the Birkland fire brigade and marksmen. Their events are likely to surface only through the parish, municipal or press calendars.
+- batch 2 (venues): Search budget: I ran 21 searches, one over the limit of 20. Several checklist queries were combined, so not every query ran separately for each municipality.  Instagram: none of the six site:instagram.com searches returned any Instagram profile. The only account found is xaverlounge, linked on xaver-peiting.de.  Known sources touched: I opened the Peiting gastronomy directory (already known) to collect venue names, and the xaver-peiting.de home page for its Instagram link. No known source was found to have moved.  To check by hand: - heimat-info.de/gemeinden/peiting lists many Peiting organisations as posters, including the library, vhs, Museum im Klösterle, LiccAmbra, Bauernmarkt and the clubs. It is worth crawling even when few events are showing. - Ticket listings put Harry G (13 Apr 2027) and Tom & Basti (24 Apr 2027) in the Schlossberghalle Peiting. I found no programme page for the hall beyond the known peiting.de page. - Stroblwirt appears as a Peiting venue on some aggregators, but another listing places it in Oberhausen. I left it out of the venues. - Gasthof Janser (Altenstadt), Violet and City Cafe (Schongau) and Café Bar Ragazzi (Peißenberg) are outside the two municipalities and were left out. - The old domain www.liccambra.de does not resolve; I did not find LiccAmbra's current website. - I found no programme for a Peiting carnival club or parade.
+- batch 3 (official): New finds: lechgau.de/termine (Hohenfurch dates), erlebe.bayern/peiting (Herzogsägmühle flea market) and the Lernort 2027 page. The known Lernort /2026 URL should be switched to /2027.  Café & Wirtshaus Herzog also has a page at https://www.herzogsaegmuehle.de/einkaufen-und-einkehren/cafe-und-wirtshaus-herzog with 2027 food events. The home page still links the known /einkehren URL, which I did not open.  Not readable here, so check by hand: - merkur.de (Schongau local section, including the 'Schwarzes Brett' that Hohenfurch's Schönach-Kurier points to for events) could not be fetched. - The eventfinder Herzogsägmühle venue page returned 403. - The veranstaltungen.pfaffen-winkel.de root returned 403. The known village subpages were not opened. - The altlandkreis.biz calendar showed no entries in the fetched text.  The Martinskirche page links a Gottesdienstplan of the Evang.-Luth. Kirchengemeinde Peiting-Herzogsägmühle. I did not follow it; the parish pass should check whether it is the already known evangelische-termine list.  No Instagram accounts of local organisers turned up in the pages or searches.  I ran 21 web searches, one more than the limit of 20.
+- batch 3 (clubs): I ran 21 web searches, one more than the limit of 20.  - **New sources worth crawling:** the BFV and fussball.de pages of the two football clubs. The fixtures are partly preliminary. - **Hohenfurch club dates:** the Schönach-Kurier (already known) appears to be the main place where they are collected. - **Check by hand:** the monthly PV-aktuell calendar PDFs of Pfarrverband Peiting-Hohenpeißenberg (erzbistum-muenchen.de/cms-media/...). I saw them only in search results and did not open them, so I don't know whether they list anything in Herzogsägmühle. - **Not checked:** tennis team fixtures on btv.de, and the SV Hohenfurch newsletters (SVH-Info). - **Osteratsau:** one search found nothing specific. - **Instagram:** no account of a local organiser turned up on the pages read or in search results.
+- batch 3 (venues): All 20 searches were used. The site:instagram.com queries returned no Instagram links; the four accounts come from broader searches and have not been checked against their profiles. The Blaskapelle handle appeared only in the search summary text, not as a result link, so verify it first. No Instagram account was found for any café or inn.  https://www.negele-zeus.de (already known) failed to load with a certificate error ("unable to verify the first certificate"), so check it by hand.  Café Herzog dates need checking: a search summary of the main events page gave a Burgerabend on 12.2.2027, while the café page says 5.2.2027. The café page also gives both 16 and 17 February for Halbes Hendl.  Some categories are marked not_checked (library, pool and leisure, Hohenfurch cinema) because no dedicated search was run.
